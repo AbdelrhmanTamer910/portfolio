@@ -30,6 +30,29 @@ function lookup(obj, keyPath) {
 const sm = body.match(/<script>([\s\S]*?)<\/script>/);
 const jsHash = sm ? crypto.createHash('sha256').update(sm[1], 'utf8').digest('base64') : '';
 
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: content.meta.name,
+  jobTitle: content.hero.role || 'E-commerce Operations Specialist',
+  url: 'https://abdelrhman-diab.pages.dev/',
+  image: 'https://abdelrhman-diab.pages.dev/assets/og.jpg',
+  email: 'mailto:' + content.meta.email,
+  address: { '@type': 'PostalAddress', addressLocality: 'Cairo', addressCountry: 'EG' },
+  sameAs: [content.meta.linkedin],
+  knowsLanguage: ['ar', 'en'],
+  knowsAbout: [
+    'Shopify store operations',
+    'Marketplace operations',
+    'Logistics and carrier negotiation',
+    'Customer experience and support systems',
+    'Event operations',
+    'Content and account coordination'
+  ]
+};
+const ldJson = JSON.stringify(ld);
+const ldHash = crypto.createHash('sha256').update(ldJson, 'utf8').digest('base64');
+
 const withEach = (tpl) => tpl.replace(/\{\{#each ([^}]+)\}\}([\s\S]*?)\{\{\/each\}\}/g, (m, key, inner) => {
   const arr = lookup(content, key.trim());
   if (!Array.isArray(arr)) return '';
@@ -42,6 +65,8 @@ const withEach = (tpl) => tpl.replace(/\{\{#each ([^}]+)\}\}([\s\S]*?)\{\{\/each
 const html = withEach(head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
   if (key === 'CSS') return css;
   if (key === 'JS_HASH') return jsHash;
+  if (key === 'LD_HASH') return ldHash;
+  if (key === 'LD_JSON') return ldJson;
   if (key.startsWith('img:')) {
     const file = path.join(root, key.slice(4));
     const mime = file.endsWith('.png') ? 'image/png' : 'image/jpeg';
