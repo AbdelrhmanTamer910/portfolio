@@ -31,8 +31,8 @@ h1 { font-size: 21pt; margin: 0 0 2px; letter-spacing: -.01em; }
 .contact { font-size: 8.6pt; color: #3a434d; margin: 0; }
 h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: .09em; color: #0f5748; margin: 11px 0 5px; border-bottom: 1px solid #d8d2c6; padding-bottom: 2px; }
 p { margin: 0 0 6px; }
-ul { margin: 0 0 6px; padding-left: 14px; }
-li { margin-bottom: 2px; }
+ul { margin: 0 0 6px; padding-left: 0; list-style: none; }
+li { margin-bottom: 2px; padding-left: 12px; text-indent: -12px; }
 .job { margin-bottom: 8px; page-break-inside: avoid; }
 .job .top { font-weight: 700; font-size: 9.8pt; }
 .job .when { float: none; display: block; font-weight: 400; color: #5f6a75; font-size: 8.8pt; margin: 1px 0 3px; }
@@ -48,7 +48,7 @@ for (const [slug, cv] of Object.entries(data.cvs)) {
       <div class="top">${esc(r.role)}</div>
       <div class="org">${esc(r.org)}</div>
       <div class="when">${esc(fullDate(r.when))}</div>
-      <ul>${r.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
+      <ul>${r.points.map((p) => `<li>• ${esc(p)}</li>`).join('')}</ul>
     </div>`).join('');
 
   const html = `<!DOCTYPE html>
@@ -70,7 +70,7 @@ for (const [slug, cv] of Object.entries(data.cvs)) {
   <p>${esc(cv.skills || "")}</p>
 
   <h2>Key achievements</h2>
-  <ul>${cv.core.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
+  <ul>${cv.core.map((c) => `<li>• ${esc(c)}</li>`).join('')}</ul>
 
   <h2>Experience</h2>
   ${roles}
