@@ -378,6 +378,19 @@
       if (e.key === 'Escape' && t.checked) { t.checked = false; sync(); }
     });
   }
+  var lastCert = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a.cert');
+    if (a) { lastCert = a; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (location.hash.indexOf('#lb-') !== 0) return;
+    e.preventDefault();
+    var back = lastCert || document.querySelector('a.cert');
+    location.hash = '#certificates';
+    if (back) setTimeout(function () { back.focus(); }, 60);
+  });
   function focusOverlay() {
     if (location.hash.indexOf('#lb-') !== 0) return;
     var lb = document.querySelector(location.hash);

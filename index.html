@@ -7,7 +7,7 @@
 <meta name="description" content="E-commerce operations specialist in Cairo: Shopify store operations, GCC logistics and carrier negotiation, customer experience, event operations and content. Available for freelance projects and full-time roles.">
 <meta name="author" content="Abdelrhman Tamer Diab">
 <meta name="theme-color" content="#10151a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-I7kKwhn+UEaQ0OB6rQdvYT7qarrpKTvOHfQS0JfbC9g='; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-FOJNjwL1uyyEQQz7ERpAQjarmdDrOnHi8YF0uIqNKp8='; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Abdelrhman Tamer Diab — E-commerce Operations Specialist">
@@ -543,6 +543,15 @@ dt{font-size:.85rem}
 .btn{white-space:normal;max-width:100%}
 .hero-actions,.contact-actions{flex-wrap:wrap}
 @media (max-width:400px){.btn{width:100%}}
+
+/* 30-persona pass: Windows high contrast, overlay loading state */
+@media (forced-colors: active){
+  .tabs label,.btn,details.cardx,a.cert,.chip,.site-head,.site-foot{border:1px solid ButtonBorder}
+  #svc-1:checked~.tabs label[for=svc-1],#svc-2:checked~.tabs label[for=svc-2],#svc-3:checked~.tabs label[for=svc-3],#svc-4:checked~.tabs label[for=svc-4],#svc-5:checked~.tabs label[for=svc-5],#svc-6:checked~.tabs label[for=svc-6],#svc-7:checked~.tabs label[for=svc-7],#svc-8:checked~.tabs label[for=svc-8]{outline:3px solid Highlight;outline-offset:-3px;border-color:Highlight}
+  .tabs label::before{content:"";}
+  a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-visible{outline:3px solid Highlight}
+}
+.lb img{background:#1b2128 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%231b2128'/%3E%3C/svg%3E") center/40px no-repeat;min-height:120px}
 </style>
 </head><a class="skip" href="#main">Skip to content</a>
 
@@ -924,6 +933,19 @@ dt{font-size:.85rem}
       if (e.key === 'Escape' && t.checked) { t.checked = false; sync(); }
     });
   }
+  var lastCert = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a.cert');
+    if (a) { lastCert = a; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (location.hash.indexOf('#lb-') !== 0) return;
+    e.preventDefault();
+    var back = lastCert || document.querySelector('a.cert');
+    location.hash = '#certificates';
+    if (back) setTimeout(function () { back.focus(); }, 60);
+  });
   function focusOverlay() {
     if (location.hash.indexOf('#lb-') !== 0) return;
     var lb = document.querySelector(location.hash);
