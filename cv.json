@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "name": "Abdelrahman Tamer Diab",
+    "phone": "+201044615914",
+    "email": "abdelrhmandiab209@gmail.com",
+    "linkedin": "linkedin.com/in/abdelrhmantamerdiab",
+    "location": "Cairo, Egypt",
+    "languages": "Arabic (native), English (B2, upper intermediate)"
+  },
+  "shared": {
+    "education": "America 103: Language & Culture Program, The American University in Cairo with the U.S. Embassy in Cairo (2024). Diploma in General Nursing, Health Technical Institute, Cairo (expected 2027).",
+    "awards": "Outstanding Operations & Coordination Contribution Award, Global Entrepreneurship Festival Board (Nov 2026). 2nd place, Global Entrepreneurship Week Competition, AUC and American Center Cairo (2023). Best Organizer Award, ExploreX 2024 and 2025. Best Team Leader, Egypt Science & Technology Conference (2024). Top Logistics Team Leader, BYF (2023-2025)."
+  },
+  "cvs": {
+    "shopify-operations": {
+      "title": "Shopify Store Operations",
+      "headline": "E-commerce Operations Specialist | Shopify Store Administration | Catalog, Pricing & Inventory | Marketplace Sync",
+      "summary": "I run the daily operations of Shopify stores end to end: catalog and variant structure, pricing and inventory accuracy, product page and listing optimisation, marketplace sync with Noon, and the checks that stop bot and fraudulent orders from costing stock. I currently do this for regional brands at 2N Business Management, and I have benchmarked and negotiated the shipping side that sits behind the store.",
+      "core": [
+        "Daily Shopify store administration for two regional brands, Joovley and GrinPure, across Egypt, the UAE and Saudi Arabia",
+        "Product catalog and variant management, pricing updates, and inventory accuracy across the store",
+        "Product page and listing optimisation, with listing audits kept to platform standards",
+        "Noon marketplace sheet kept in sync with the Shopify store",
+        "Bot and fraudulent-order checks that stop stock loss",
+        "Comparative evaluation of Salla Pro against Shopify, and of carrier options, in Excel and Google Sheets"
+      ],
+      "roles": [
+        {"org": "2N Business Management (2N Agency), Cairo", "when": "Dec 2025 - Dec 2026", "role": "E-commerce Operations Specialist", "points": [
+          "Administer daily Shopify store operations, catalog management, inventory updates and product page optimisation for Joovley and GrinPure.",
+          "Implemented bot and fraudulent-order risk mitigation, and run comparative evaluations (Salla Pro vs Shopify, carrier options) using Excel and Google Sheets."
+        ]},
+        {"org": "2N Business Management, Cairo", "when": "Jan 2024 - Dec 2024", "role": "Content Creator & Moderator", "points": [
+          "Planned and published product and social content aligned with brand voice, and moderated live audience interactions."
+        ]},
+        {"org": "Erabi Group, remote", "when": "Dec 2025 - May 2026", "role": "Customer-Facing Digital Channels & Reservations", "points": [
+          "Managed digital customer inquiries and reservations for Pizza Bob and Al-Andalus Seafood, holding sub-15-minute response times."
+        ]}
+      ],
+      "tools": "Shopify, Salla Pro, Noon, Microsoft Excel, Google Sheets, Meta Business Suite, WhatsApp Business, Canva, ChatGPT and Gemini for research and content workflows"
+    },
+    "gcc-market-entry": {
+      "title": "GCC Market Entry and Logistics",
+      "headline": "E-commerce Operations Specialist | GCC Expansion (UAE & KSA) | Carrier Benchmarking & Rate Negotiation | Supplier Sourcing",
+      "summary": "I take a store from \"we should sell in the Gulf\" to a costed carrier and supplier setup. I benchmarked thirteen last-mile and fulfilment carriers across the UAE and Saudi Arabia, shortlisted five, and negotiated the Emirates Post (EMX) domestic rate from AED 30 to AED 15 per shipment with a contract ready to sign. I also ran supplier and distributor sourcing in both markets.",
+      "core": [
+        "Benchmarked 13 last-mile and fulfilment carriers across the UAE and Saudi Arabia and shortlisted 5",
+        "Negotiated the EMX / Emirates Post UAE same-day domestic rate from AED 30 to AED 15 per shipment, contract ready to sign",
+        "Supplier and distributor sourcing across the UAE and KSA for catalog expansion",
+        "Fulfilment and last-mile setup research, including Salla Pro evaluated against the current store setup",
+        "Carrier and pricing comparison reports used by management to make the decision",
+        "Higher-management outreach to regional logistics providers and suppliers"
+      ],
+      "roles": [
+        {"org": "2N Business Management (2N Agency), Cairo", "when": "Dec 2025 - Dec 2026", "role": "E-commerce Operations Specialist, PR, Partnerships & Negotiation", "points": [
+          "Negotiated shipping carrier agreements across the UAE and Saudi Arabia and secured regional supplier sourcing partnerships in both markets.",
+          "Negotiated EMX / Emirates Post rates from AED 30 to AED 15 per domestic shipment, with a ready-to-sign contract.",
+          "Uses AI-assisted research and outreach to reach senior management at regional logistics providers and suppliers."
+        ]}
+      ],
+      "tools": "Microsoft Excel, Google Sheets, Shopify, Salla Pro, Noon, ChatGPT and Gemini for research and outreach preparation"
+    },
+    "customer-experience": {
+      "title": "Customer Experience and Support Systems",
+      "headline": "Customer Experience & Support Operations | Response Playbooks & Escalation | SLA Design | Team Supervision",
+      "summary": "I build the systems behind fast, consistent customer answers: response playbooks, escalation paths, SLA targets and the reporting that shows whether they hold. I have run support as a team lead over ten people, as a single agent for enterprise accounts, and as the owner of digital customer experience for a multi-branch restaurant group, where I turned hundreds of complaints into a documented diagnostic for management.",
+      "core": [
+        "Held sub-15-minute response times across social channels for a multi-branch restaurant group (Pizza Bob, Al-Andalus Seafood)",
+        "Supervised a 10-person support team across phone, WhatsApp and social media, covering 700+ monthly interactions",
+        "Personally resolved 150+ monthly scheduling and application cases alongside daily task distribution",
+        "Supported 120+ clients daily via chat and calls, using Funnels Fusion CRM to register, track and segment clients",
+        "Tier-1 and tier-2 B2B enterprise support at Vodafone Egypt, with CRM and ticketing records kept to SLA",
+        "Wrote a nine-page diagnostic that turned hundreds of raw complaints into eleven documented operational gaps, each with the fix proposed to management"
+      ],
+      "roles": [
+        {"org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood", "when": "Dec 2025 - May 2026", "role": "Customer-Facing Digital Channels & Reservations", "points": [
+          "Applied standardised response workflows and escalation procedures to resolve complaints consistently while holding brand voice.",
+          "Analysed customer feedback and operational patterns to identify service and delivery gaps, and presented the findings to management.",
+          "Handled high-priority escalations and public communications to protect client retention and brand reputation."
+        ]},
+        {"org": "Qpol Fawry, Cairo", "when": "Jun 2025 - Aug 2025", "role": "Customer Service Team Lead", "points": [
+          "Supervised a 10-person team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and service quality KPIs.",
+          "Managed daily task distribution and personally resolved 150+ monthly scheduling and application cases."
+        ]},
+        {"org": "Interior Zone Academy, Cairo", "when": "Aug 2025 - Nov 2025", "role": "Customer Service & Success Guide", "points": [
+          "Supported 120+ clients daily via chat and calls, resolving platform access issues and booking consultation sessions.",
+          "Used Funnels Fusion CRM to register users, track learning progress and segment clients into suitable programs."
+        ]},
+        {"org": "Vodafone Egypt, Cairo", "when": "Jan 2025 - Jun 2025", "role": "Customer Service Representative, Enterprise Account", "points": [
+          "Delivered tier-1 and tier-2 B2B enterprise support across technical, billing and service requests in a high-volume environment.",
+          "Logged and tracked cases in CRM and ticketing workflows to keep records accurate and SLA compliance visible."
+        ]}
+      ],
+      "tools": "Freshdesk, HubSpot, Funnels Fusion CRM, WhatsApp Business, Meta Business Suite, Google Workspace, Microsoft Teams, Trello, Notion"
+    },
+    "social-media-moderation": {
+      "title": "Social Media Moderation and Community",
+      "headline": "Social Media Moderation & Community Management | Inbox and Comment Response | Reservations & Enquiries | De-escalation",
+      "summary": "I handle the inbox and the comment section in the brand's voice, and I treat both as a sales channel rather than a noticeboard: enquiries become reservations and orders, complaints get de-escalated in public, and what customers keep asking gets reported back monthly. I did this for a multi-branch restaurant group and for agency brands, and I have audited where a social presence was losing trust.",
+      "core": [
+        "Daily moderation and response across Facebook, Instagram and WhatsApp for a multi-branch restaurant group",
+        "Held sub-15-minute response times across social channels",
+        "Turned reservations, orders and enquiries arriving in the inbox into booked and delivered sales",
+        "De-escalated complaints in public comments and direct messages while holding brand voice",
+        "Planned and published social content aligned with brand voice guidelines, and moderated live audience interactions",
+        "Diagnosed unanswered public comments as one of eleven operational gaps in the Pizza Bob report, with the response process proposed to management"
+      ],
+      "roles": [
+        {"org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood", "when": "Dec 2025 - May 2026", "role": "Customer-Facing Digital Channels & Reservations", "points": [
+          "Managed digital customer inquiries and reservations across social platforms for a multi-branch operation, holding sub-15-minute response times.",
+          "Handled high-priority customer escalations and public communications to protect client retention and brand reputation."
+        ]},
+        {"org": "2N Business Management, Cairo", "when": "Jan 2024 - Dec 2024", "role": "Content Creator & Moderator", "points": [
+          "Planned and published social media content aligned with brand voice guidelines.",
+          "Moderated real-time audience interactions."
+        ]},
+        {"org": "Radio Tahia Misr", "when": "Jun 2026 - present", "role": "Assistant Manager & Head of Content Creation Committee", "points": [
+          "Leads content creation for the station's committee."
+        ]}
+      ],
+      "tools": "Meta Business Suite, WhatsApp Business, Canva, CapCut, ChatGPT and Gemini for content workflows"
+    },
+    "event-operations": {
+      "title": "Event Operations and On-ground Coordination",
+      "headline": "Event Operations & On-ground Coordination | Registration and Attendee Flow | Volunteer Crews & VIP Protocol | Live Crisis Management",
+      "summary": "I run the ground layer of large events: registration and attendee flow, volunteer crews, VIP protocol, parallel tracks that must not collide, and the live decisions when something breaks. At the Global Entrepreneurship Festival 2026 I led festival operations across 10,000+ delegates and received the Outstanding Operations & Coordination Contribution Award from the festival board.",
+      "core": [
+        "Led festival operations at the Global Entrepreneurship Festival 2026, with 10,000+ delegates on site",
+        "Outstanding Operations & Coordination Contribution Award, Global Entrepreneurship Festival Board (Nov 2026)",
+        "Best Organizer Award, ExploreX 2024 and 2025; Best Team Leader, Egypt Science & Technology Conference 2024; Top Logistics Team Leader, BYF 2023-2025",
+        "Event organizer for ExploreX 2024 (4th edition) and volunteer organizer at the ScholarX Next Scholar Summit (Jul 2026)",
+        "Coordinated logistics, spreadsheet tracking and operational support for educational initiatives including EISTF and the Applied Entrepreneurship & Design Thinking projects",
+        "Early tester for the Engage LMS at Aspire Institute (Oct 2025)"
+      ],
+      "roles": [
+        {"org": "Global Entrepreneurship Festival 2026", "when": "2026", "role": "Festival Operations Lead", "points": [
+          "Led on-ground festival operations for a 10,000+ delegate event.",
+          "Received the Outstanding Operations & Coordination Contribution Award from the festival board."
+        ]},
+        {"org": "ExploreX / ScholarX", "when": "2024 - 2026", "role": "Event Organizer, Volunteer Organizer", "points": [
+          "Organized ExploreX 2024 (4th edition) and volunteered as organizer at the ScholarX Next Scholar Summit."
+        ]},
+        {"org": "Science Land, Cairo", "when": "Mar 2023 - May 2024", "role": "Operations Team Member & Program Coordinator", "points": [
+          "Coordinated logistics, spreadsheet data management and operational support for educational initiatives including EISTF."
+        ]}
+      ],
+      "tools": "Google Sheets, Microsoft Excel, Google Workspace, Microsoft Teams, Trello, Notion, Zoom"
+    },
+    "content-marketing": {
+      "title": "Content, Marketing and Account Coordination",
+      "headline": "Content & Marketing Coordination | Product and Listing Copy | Editorial Planning | Client Onboarding | AI-Assisted Research",
+      "summary": "I write the content that supports an operation rather than sitting beside it: product descriptions and listing copy that match what the customer receives, social content that carries the brand voice, editorial calendars, and the campaign coordination that turns attention into subscriptions. I have done this inside an agency, for restaurant brands, and for a radio station's content committee.",
+      "core": [
+        "Planned and published social media content aligned with brand voice guidelines and moderated live audience interactions",
+        "Product catalog and listing copy across Shopify, Salla Pro and Noon, kept consistent with platform standards",
+        "Campaign coordination and direct outreach that secured 3,700+ individual subscriptions at OBM Education",
+        "Led a 15-person team to 40,000 subscriptions delivered over a six-month cycle",
+        "Client and account communication, onboarding and vendor coordination inside an agency",
+        "AI-assisted research, reporting and outreach preparation using ChatGPT, Gemini and Claude"
+      ],
+      "roles": [
+        {"org": "2N Business Management (2N Agency), Cairo", "when": "Jan 2024 - Dec 2024 and Dec 2025 - Dec 2026", "role": "Content Creator & Moderator; E-commerce Operations Specialist", "points": [
+          "Planned and published social content aligned with brand voice guidelines, and moderated real-time audience interactions.",
+          "Maintains product catalogs, listings and product copy for Joovley and GrinPure across three markets."
+        ]},
+        {"org": "OBM Education", "when": "May 2022 - Feb 2026 (seasonal)", "role": "Sales, Marketing & Data Coordinator", "points": [
+          "Drove digital campaign coordination and direct outreach that secured 3,700+ individual subscriptions.",
+          "Led a 15-person team to 40,000 subscriptions over a six-month cycle."
+        ]},
+        {"org": "Radio Tahia Misr", "when": "Jun 2026 - present", "role": "Assistant Manager & Head of Content Creation Committee", "points": [
+          "Leads the station's content creation committee."
+        ]}
+      ],
+      "tools": "Canva, CapCut, Meta Business Suite, WhatsApp Business, Shopify, Salla Pro, Noon, Google Workspace, ChatGPT, Google Gemini, Claude"
+    }
+  }
+}
