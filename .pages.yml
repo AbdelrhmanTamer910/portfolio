@@ -8,25 +8,51 @@ content:
     type: file
     path: content.json
     fields:
+      - name: meta
+        label: Contact details
+        type: object
+        fields:
+          - {name: name, label: Full name, type: string}
+          - {name: title, label: Job title, type: string}
+          - {name: location, label: Location, type: string}
+          - {name: whatsapp, label: WhatsApp link, type: string}
+          - {name: phone_display, label: Phone as shown, type: string}
+          - {name: email, label: Email, type: string}
+          - {name: linkedin, label: LinkedIn link, type: string}
+          - {name: linkedin_display, label: LinkedIn as shown, type: string}
+
       - name: hero
         label: Top of page
         type: object
         fields:
-          - {name: kicker, label: Kicker, type: string}
+          - {name: kicker, label: Line above the name, type: string}
           - {name: title, label: Name, type: string}
           - {name: role, label: Role line, type: string}
           - {name: lede, label: Intro paragraph, type: text}
-          - {name: photo, label: Profile photo, type: image}
-          - {name: note, label: Small note, type: string}
+          - {name: note, label: Small note under the buttons, type: string}
+
+      - name: stats
+        label: Numbers strip
+        type: object
+        list: true
+        fields:
+          - {name: value, label: Number, type: string}
+          - {name: label, label: What it means, type: string}
+
       - name: about
         label: About
         type: object
         fields:
           - {name: heading, label: Heading, type: string}
-          - name: paragraphs
+          - {name: intro, label: First line, type: text}
+          - name: blocks
             label: Paragraphs
-            type: string
+            type: object
             list: true
+            fields:
+              - {name: label, label: Bold lead-in, type: string}
+              - {name: text, label: Paragraph, type: text}
+
       - name: services
         label: Services
         type: object
@@ -39,8 +65,9 @@ content:
             list: true
             fields:
               - {name: title, label: Title, type: string}
-              - {name: text, label: Text, type: text}
-              - {name: detail, label: Detail, type: string}
+              - {name: blurb, label: One-line summary, type: text}
+              - {name: points, label: Bullet points, type: string, list: true}
+
       - name: work
         label: Selected work
         type: object
@@ -51,10 +78,11 @@ content:
             type: object
             list: true
             fields:
-              - {name: tag, label: Tag, type: string}
+              - {name: tag, label: Tag line, type: string}
               - {name: title, label: Title, type: string}
-              - {name: text, label: Text, type: text}
-              - {name: metric, label: Metric, type: string}
+              - {name: text, label: Description, type: text}
+              - {name: metric, label: Result line, type: string}
+
       - name: experience
         label: Experience
         type: object
@@ -66,9 +94,10 @@ content:
             list: true
             fields:
               - {name: role, label: Role, type: string}
-              - {name: company, label: Company, type: string}
-              - {name: period, label: Period, type: string}
-              - {name: text, label: Text, type: text}
+              - {name: when, label: Period, type: string}
+              - {name: org, label: Company, type: string}
+              - {name: text, label: What I did, type: text}
+
       - name: certificates
         label: Certificates
         type: object
@@ -84,9 +113,38 @@ content:
               - {name: title, label: Title, type: string}
               - {name: detail, label: Detail line, type: string}
               - {name: desc, label: Description, type: text}
+          - {name: also, label: Also completed line, type: text}
+
+      - name: awards
+        label: Awards
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - name: items
+            label: Awards
+            type: object
+            list: true
+            fields:
+              - {name: when, label: Date, type: string}
+              - {name: what, label: Award, type: text}
+
+      - name: education
+        label: Education and skills
+        type: object
+        fields:
+          - name: items
+            label: Education
+            type: object
+            list: true
+            fields:
+              - {name: school, label: School, type: string}
+              - {name: programme, label: Programme, type: string}
+              - {name: text, label: Detail, type: text}
+          - {name: skills, label: Skills, type: string, list: true}
+
       - name: contact
         label: Contact
         type: object
         fields:
           - {name: heading, label: Heading, type: string}
-          - {name: text, label: Text, type: text}
+          - {name: lede, label: Text, type: text}
