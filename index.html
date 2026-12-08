@@ -497,6 +497,13 @@ a{color:#a33b09}
 #contact .btn:hover{background:#f7f5f0;color:var(--ink)}
 #contact .btn-primary{background:var(--ink);color:#fbf9f5;border-color:var(--ink)}
 #contact .btn-primary:hover{background:#2b333b;color:#fff}
+
+/* phone: let the service tabs wrap instead of scrolling out of sight, and keep anchor targets clear of the sticky header */
+section[id]{scroll-margin-top:80px}
+@media (max-width:760px){
+  .tabs{flex-wrap:wrap;overflow:visible;gap:8px;padding-bottom:16px}
+  .tabs label{flex:0 1 auto;min-height:44px;display:inline-flex;align-items:center;white-space:normal;text-align:left;line-height:1.2}
+}
 </style>
 </head><a class="skip" href="#main">Skip to content</a>
 
