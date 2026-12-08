@@ -572,3 +572,5 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .case-cta .btn-primary:hover{background:#2b333b;color:#fff}
 
 .foot-note{max-width:62ch;font-size:.8rem;margin:8px 0 0;opacity:.9}
+
+.svc-ends { font-size: .82rem; color: var(--ink-soft); margin: 2px 0 0; }

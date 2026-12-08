@@ -169,7 +169,8 @@
         "was": "600 EGP",
         "save": "Save 250 EGP",
         "offer": "Christmas offer",
-        "discount": "42% off"
+        "discount": "42% off",
+        "ends": "Ends 10 January 2027"
       }
     ],
     "note": "Not sure which one you need? Send me a message on WhatsApp with what your store or event looks like, and I will tell you honestly whether I am the right person."
@@ -301,7 +302,7 @@
   },
   "certificates": {
     "heading": "Every certificate, with the document itself",
-    "intro": "Tap any certificate to open it full size.",
+    "intro": "Tap any certificate to open it. Where the only copy I have is a low-resolution scan, the card says so and I send the original on request.",
     "items": [
       {
         "img": "assets/certs/alx-founder-academy.jpg",
@@ -386,19 +387,19 @@
       {
         "img": "assets/certs/party-marketing.jpg",
         "title": "Digital Marketing Essentials",
-        "detail": "Nation's Future Party · Jan 2024",
+        "detail": "Nation's Future Party · Jan 2024 · low-resolution copy",
         "desc": "Attended a foundational training program on digital marketing fundamentals, focusing on social media principles, audience targeting, and the basics of executing digital campaigns."
       },
       {
         "img": "assets/certs/science-land-pox.jpg",
         "title": "Applied Entrepreneurship & Design Thinking",
-        "detail": "Science Land · Apr 2023",
+        "detail": "Science Land · Apr 2023 · low-resolution copy",
         "desc": "Completed an applied training program focusing on design thinking methodologies and practical problem-solving. The training involved developing project-based entrepreneurial solutions and understanding user needs."
       },
       {
         "img": "assets/certs/egbank.jpg",
         "title": "Financial Literacy & Entrepreneurship",
-        "detail": "EGBANK · May 2022",
+        "detail": "EGBANK · May 2022 · low-resolution copy",
         "desc": "Participated in an intensive bootcamp covering startup fundamentals and financial literacy, designed to build core competencies in business planning and basic financial management for new ventures."
       },
       {
