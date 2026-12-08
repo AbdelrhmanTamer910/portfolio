@@ -101,7 +101,7 @@
         "blurb": "Day-to-day running of your store, handled end to end.",
         "points": [
           "Product catalog, variants, pricing and inventory accuracy",
-          "Product pages and listing optimisation",
+          "Product pages and listing optimization",
           "Noon marketplace sheet kept in sync with the store",
           "Bot and fraudulent-order checks that stop stock loss"
         ]
@@ -180,7 +180,7 @@
       {
         "tag": "Pizza Bob · CX & PR · Nov 2025 – Jul 2026",
         "title": "Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each",
-        "text": "Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call centre customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.",
+        "text": "Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call center customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.",
         "metric": "11 documented gaps · fix plan per gap",
         "feature": true
       },
@@ -199,7 +199,7 @@
       {
         "tag": "Customer experience · Multi-branch F&B",
         "title": "Pizza Bob and Al-Andalus Seafood",
-        "text": "Owned digital customer experience and reservations for a multi-branch restaurant group. Built a moderator playbook that standardised replies, held a sub-15-minute response time, and turned conversations into table reservations and delivery orders.",
+        "text": "Owned digital customer experience and reservations for a multi-branch restaurant group. Built a moderator playbook that standardized replies, held a sub-15-minute response time, and turned conversations into table reservations and delivery orders.",
         "metric": "Sub-15-minute response · playbook adopted across branches"
       },
       {
@@ -211,7 +211,7 @@
       {
         "tag": "Sales operations · OBM Education",
         "title": "Subscription campaigns and team leadership",
-        "text": "Coordinated digital campaigns and direct outreach that secured 3,700+ individual subscriptions, while leading a 15-person team through a six-month cycle that delivered 40,000 subscriptions. Also handled data organisation and support for the Universities section of the Taleb app.",
+        "text": "Coordinated digital campaigns and direct outreach that secured 3,700+ individual subscriptions, while leading a 15-person team through a six-month cycle that delivered 40,000 subscriptions. Also handled data organization and support for the Universities section of the Taleb app.",
         "metric": "3,700+ individual · 40,000 team subscriptions"
       },
       {
@@ -259,7 +259,7 @@
         "role": "Customer Service & Success Guide",
         "when": "Aug 2025 – Nov 2025",
         "org": "Interior Zone Academy · Cairo",
-        "text": "Supported 120+ clients daily by chat and phone, resolved platform access issues, booked consultations and segmented clients into programmes using Funnels Fusion CRM."
+        "text": "Supported 120+ clients daily by chat and phone, resolved platform access issues, booked consultations and segmented clients into programs using Funnels Fusion CRM."
       },
       {
         "role": "Customer Service Team Lead",
@@ -283,7 +283,7 @@
         "role": "Operations Team Member & Program Coordinator",
         "when": "Mar 2023 – May 2024",
         "org": "Science Land · Cairo",
-        "text": "Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programmes."
+        "text": "Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programs."
       },
       {
         "role": "Sales, Marketing & Data Coordinator",
@@ -513,7 +513,7 @@
       {
         "tag": "Pizza Bob · Customer experience · Nov 2025 – Jul 2026",
         "title": "Eleven documented operational gaps, and the plan proposed for each",
-        "summary": "Hundreds of raw customer complaints from a multi-branch pizza group, read as data instead of handled one at a time: the gap between the ads and what arrives, a call centre customers could not reach, three-hour deliveries against a forty-minute promise, cold food, dough and seafood quality, and public comments going unanswered.",
+        "summary": "Hundreds of raw customer complaints from a multi-branch pizza group, read as data instead of handled one at a time: the gap between the ads and what arrives, a call center customers could not reach, three-hour deliveries against a forty-minute promise, cold food, dough and seafood quality, and public comments going unanswered.",
         "method": "Method: complaints collected from every channel, repeats counted instead of reacted to, the promise compared with the delivery, then each gap written once with its evidence and the fix proposed to executive management.",
         "metric": "11 documented gaps · fix plan per gap",
         "href": "/pizza-bob/",
