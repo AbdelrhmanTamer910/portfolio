@@ -609,6 +609,13 @@ dt{font-size:.85rem}
   .gaps>li,.move,.limits{border:1px solid #999;background:#fff;color:#000;break-inside:avoid}
   .move p,.move h3{color:#000}
 }
+
+/* the case page keeps a visible way back at every width */
+@media (max-width:899px){
+  .case-nav{display:flex!important;gap:4px;margin-left:auto}
+  .case-nav a{font-size:.86rem;padding:10px 10px;min-height:44px;display:inline-flex;align-items:center}
+  .case-nav a:first-child{font-weight:600}
+}
 </style>
 </head>
 <body>
@@ -617,8 +624,8 @@ dt{font-size:.85rem}
 <header class="site-head" id="top">
   <div class="wrap head-inner">
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">AD</span><span class="brand-text">Abdelrhman Tamer Diab</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="/#work">Work</a><a href="/#services">Services</a><a href="/#contact">Contact</a>
+    <nav class="nav case-nav" aria-label="Sections">
+      <a href="/">Portfolio</a><a href="/#work">Work</a><a href="/#contact">Contact</a>
     </nav>
   </div>
 </header>
