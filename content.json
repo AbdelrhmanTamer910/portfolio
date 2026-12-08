@@ -155,6 +155,21 @@
           "Client onboarding and account communication",
           "AI-assisted research, reporting and outreach preparation"
         ]
+      },
+      {
+        "title": "CV writing",
+        "blurb": "A CV written for the job you are actually applying to, not a template with your name swapped in.",
+        "points": [
+          "Written for the role and the market you are applying to",
+          "One page, built from your real experience, with nothing invented",
+          "Delivered as a PDF you can send as it is",
+          "Sample below: the CV I send for my own applications"
+        ],
+        "price": "350 EGP",
+        "was": "650 EGP",
+        "save": "Save 300 EGP",
+        "offer": "Christmas offer",
+        "discount": "46% off"
       }
     ],
     "note": "Not sure which one you need? Send me a message on WhatsApp with what your store or event looks like, and I will tell you honestly whether I am the right person."
