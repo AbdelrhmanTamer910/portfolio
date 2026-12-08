@@ -67,4 +67,19 @@ if (fs.existsSync(casePath)) {
   fs.mkdirSync(path.join(root, 'pizza-bob'), { recursive: true });
   fs.writeFileSync(path.join(root, 'pizza-bob/index.html'), caseHtml);
 }
+
+// ---- privacy page (no JavaScript of its own) ----
+const privPath = path.join(root, 'template.privacy.html');
+if (fs.existsSync(privPath)) {
+  const privTpl = fs.readFileSync(privPath, 'utf8');
+  const privCss = fs.existsSync(path.join(root, 'assets/case.css'))
+    ? fs.readFileSync(path.join(root, 'assets/case.css'), 'utf8') : '';
+  const privHtml = privTpl.replace(/\{\{([^}]+)\}\}/g, (m, key) => {
+    if (key === 'CSS') return css + '\n' + privCss;
+    const v = lookup(content, key);
+    return v === undefined || v === null ? '' : esc(v);
+  });
+  fs.mkdirSync(path.join(root, 'privacy'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'privacy/index.html'), privHtml);
+}
 console.log('built index.html', html.length, 'bytes');

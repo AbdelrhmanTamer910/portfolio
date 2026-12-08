@@ -61,3 +61,5 @@
 .case-fig figcaption{margin-top:10px;font-size:.9rem;color:var(--ink-soft);max-width:60ch}
 
 .foot-note{max-width:62ch;font-size:.8rem;margin:8px 0 0;opacity:.9}
+
+.case-sec code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: rgba(16,21,26,.06); padding: .05em .32em; border-radius: 3px; }
