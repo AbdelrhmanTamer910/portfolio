@@ -56,3 +56,6 @@
 }
 
 @media (max-width:899px){.site-head .brand-text{display:none}.site-head .brand{min-height:44px;display:flex;align-items:center}}
+.case-fig{margin:26px 0 0;max-width:520px}
+.case-fig img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+.case-fig figcaption{margin-top:10px;font-size:.9rem;color:var(--ink-soft);max-width:60ch}
