@@ -59,3 +59,5 @@
 .case-fig{margin:26px 0 0;max-width:520px}
 .case-fig img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
 .case-fig figcaption{margin-top:10px;font-size:.9rem;color:var(--ink-soft);max-width:60ch}
+
+.foot-note{max-width:62ch;font-size:.8rem;margin:8px 0 0;opacity:.9}
