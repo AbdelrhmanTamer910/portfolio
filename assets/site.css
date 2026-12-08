@@ -493,3 +493,8 @@ section[id]{scroll-margin-top:80px}
 /* footer links sit on the dark band: the page-wide orange is too dim there (2.8:1) */
 footer a{color:#f0a184}
 footer a:hover{color:#fff}
+
+/* phone: cap the certificate scans so the gallery does not become 7,700px of scroll */
+@media (max-width:760px){
+  .cert-grid a.cert img{max-height:230px;object-fit:contain;background:#fff}
+}
