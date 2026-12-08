@@ -155,12 +155,15 @@ p { margin: 0 0 1em; }
 .btn {
   display: inline-flex; align-items: center; gap: 9px;
   padding: 12px 20px; border-radius: 999px;
-  border: 1px solid rgba(250, 248, 244, .28);
-  color: #f3f0ea; font-size: .95rem; font-weight: 550;
-  background: transparent; cursor: pointer;
+  border: 1px solid rgba(20, 24, 29, .3);
+  color: var(--ink); font-size: .95rem; font-weight: 600;
+  background: #fff; cursor: pointer;
   transition: transform .16s ease, background .16s ease, border-color .16s ease;
 }
-.btn:hover { text-decoration: none; transform: translateY(-1px); background: rgba(250, 248, 244, .1); }
+.btn:hover { text-decoration: none; transform: translateY(-1px); background: #f7f5f0; border-color: rgba(20, 24, 29, .45); }
+/* the hero is the one dark band that uses the plain .btn: ghost buttons there */
+.hero .btn { background: transparent; color: #f3f0ea; border-color: rgba(250, 248, 244, .28); font-weight: 550; }
+.hero .btn:hover { background: rgba(250, 248, 244, .1); border-color: rgba(250, 248, 244, .45); }
 .btn-primary { background: #f3f0ea; color: var(--dark); border-color: #f3f0ea; font-weight: 650; }
 .btn-primary:hover { background: #fff; }
 .btn svg { flex: 0 0 auto; }
