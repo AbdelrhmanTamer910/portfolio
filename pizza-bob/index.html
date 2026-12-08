@@ -163,8 +163,11 @@ p { margin: 0 0 1em; }
 /* the hero is the one dark band that uses the plain .btn: ghost buttons there */
 .hero .btn { background: transparent; color: #f3f0ea; border-color: rgba(250, 248, 244, .28); font-weight: 550; }
 .hero .btn:hover { background: rgba(250, 248, 244, .1); border-color: rgba(250, 248, 244, .45); }
-.btn-primary { background: #f3f0ea; color: var(--dark); border-color: #f3f0ea; font-weight: 650; }
-.btn-primary:hover { background: #fff; }
+/* the primary action is a filled ink button; a cream fill only reads on a dark band,
+   so dark bands override it explicitly (.hero .btn, .case-cta .btn-primary) */
+.btn-primary { background: var(--ink); color: #fbf9f5; border-color: var(--ink); font-weight: 650; }
+.btn-primary:hover { background: #2b333b; color: #fff; }
+.btn-primary:visited { color: #fbf9f5; }
 .btn svg { flex: 0 0 auto; }
 
 /* ---------- stats ---------- */
