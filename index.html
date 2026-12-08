@@ -865,6 +865,27 @@ section[id]{scroll-margin-top:80px}
 
 </main>
 
+<script>
+(function () {
+  var m = document.querySelector('.nav-m');
+  if (m) {
+    var sum = m.querySelector('summary');
+    m.addEventListener('toggle', function () {
+      sum.setAttribute('aria-label', m.open ? 'Close menu' : 'Open menu');
+    });
+  }
+  function focusOverlay() {
+    if (location.hash.indexOf('#lb-') !== 0) return;
+    var lb = document.querySelector(location.hash);
+    if (!lb) return;
+    var close = lb.querySelector('.lb-close');
+    if (close) setTimeout(function () { close.focus(); }, 60);
+  }
+  window.addEventListener('hashchange', focusOverlay);
+  focusOverlay();
+})();
+</script>
+
 <div class="lb" id="lb-alx-founder-academy"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/alx-founder-academy.jpg" alt="ALX Ventures Founder Academy" loading="lazy" decoding="async"><figcaption>ALX Ventures Founder Academy</figcaption><p class="lb-desc">Six-week startup programme: lifecycle management, business development and scalable growth strategies.</p></figure></div>
 
 <div class="lb" id="lb-ef-set"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/ef-set.jpg" alt="EF SET English Certificate" loading="lazy" decoding="async"><figcaption>EF SET English Certificate</figcaption><p class="lb-desc"></p></figure></div>
