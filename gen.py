@@ -50,7 +50,7 @@ for i in range(len(d['about']['blocks'])):
     A('        <details class="cardx"><summary><span class="t">'+P('about.blocks[%d].label'%i)+'</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>'+P('about.blocks[%d].text'%i)+'</p></div></details>\n')
 A('        <p>'+P('about.closing')+'</p>\n      </div>\n      <aside class="fact-card">\n        <p class="label">At a glance</p>\n        <dl>\n')
 for i in range(len(d['about']['facts'])):
-    A('          <div><dt>'+P('about.facts[%d].k'%i)+'</dt><dd>'+P('about.facts[%d].v'%i)+'</dd></div>\n')
+    A('          <div><dt>'+P('about.facts[%d].term'%i)+'</dt><dd>'+P('about.facts[%d].value'%i)+'</dd></div>\n')
 A('        </dl>\n      </aside>\n    </div>\n  </section>\n\n')
 
 A('  <section id="services" class="section section-alt">\n    <div class="wrap">\n      <p class="label">Services</p>\n      <h2>'+P('services.heading')+'</h2>\n      <p class="section-intro">'+P('services.intro')+'</p>\n      <div class="tabwrap">\n')

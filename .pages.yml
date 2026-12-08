@@ -52,6 +52,14 @@ content:
             fields:
               - {name: label, label: Bold lead-in, type: string}
               - {name: text, label: Paragraph, type: text}
+          - {name: closing, label: Closing paragraph, type: text}
+          - name: facts
+            label: At a glance
+            type: object
+            list: true
+            fields:
+              - {name: term, label: Label, type: string}
+              - {name: value, label: Value, type: string}
 
       - name: services
         label: Services
