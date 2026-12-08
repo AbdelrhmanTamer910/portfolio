@@ -28,6 +28,11 @@ function lookup(obj, keyPath) {
 
 const html = (head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
   if (key === 'CSS') return css;
+  if (key.startsWith('img:')) {
+    const file = path.join(root, key.slice(4));
+    const mime = file.endsWith('.png') ? 'image/png' : 'image/jpeg';
+    return 'data:' + mime + ';base64,' + fs.readFileSync(file).toString('base64');
+  }
   const v = lookup(content, key);
   return v === undefined || v === null ? '' : esc(v);
 });
