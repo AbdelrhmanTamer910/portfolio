@@ -24,20 +24,20 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const css = `
 @page { size: A4; margin: 14mm 13mm; }
 * { box-sizing: border-box; }
-body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #14181d; font-size: 10.4pt; line-height: 1.5; margin: 0; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #14181d; font-size: 10.2pt; line-height: 1.45; margin: 0; }
 h1 { font-size: 21pt; margin: 0 0 2px; letter-spacing: -.01em; }
-.head { border-bottom: 2px solid #14181d; padding-bottom: 7px; margin-bottom: 11px; }
+.head { border-bottom: 2px solid #14181d; padding-bottom: 6px; margin-bottom: 9px; }
 .role { font-size: 9.4pt; color: #0f5748; font-weight: 600; margin: 0 0 6px; }
 .contact { font-size: 8.6pt; color: #3a434d; margin: 0; }
-h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: .09em; color: #0f5748; margin: 15px 0 6px; border-bottom: 1px solid #d8d2c6; padding-bottom: 2px; }
+h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: .09em; color: #0f5748; margin: 11px 0 5px; border-bottom: 1px solid #d8d2c6; padding-bottom: 2px; }
 p { margin: 0 0 6px; }
 ul { margin: 0 0 6px; padding-left: 14px; }
-li { margin-bottom: 3px; }
-.job { margin-bottom: 11px; page-break-inside: avoid; }
+li { margin-bottom: 2px; }
+.job { margin-bottom: 8px; page-break-inside: avoid; }
 .job .top { font-weight: 700; font-size: 9.8pt; }
 .job .when { float: none; display: block; font-weight: 400; color: #5f6a75; font-size: 8.8pt; margin: 1px 0 3px; }
 .job .org { color: #0f5748; font-weight: 600; font-size: 9pt; margin-bottom: 2px; }
-.foot { margin-top: 10px; font-size: 8.6pt; color: #3a434d; }
+.foot { margin-top: 7px; font-size: 8.4pt; color: #3a434d; }
 a { color: #0f5748; text-decoration: none; }
 `;
 
@@ -67,6 +67,9 @@ for (const [slug, cv] of Object.entries(data.cvs)) {
   <p>${esc(cv.summary)}</p>
 
   <h2>Skills</h2>
+  <p>${esc(cv.skills || "")}</p>
+
+  <h2>Key achievements</h2>
   <ul>${cv.core.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
 
   <h2>Experience</h2>
@@ -79,14 +82,13 @@ for (const [slug, cv] of Object.entries(data.cvs)) {
   <p>${esc(data.shared.education)}</p>
 
   <h2>Certifications &amp; awards</h2>
-  <p>${esc(data.shared.education)}</p>
   <p>${esc(data.shared.awards)}</p>
 
-  <p class="foot">${esc(data.meta.languages)}<br>Full portfolio: https://abdelrhman-diab.pages.dev<br>This file is single column, real text, with standard headings, so an applicant tracking system reads it the same way a person does.</p>
+  <p class="foot">${esc(data.meta.languages)} &middot; Full portfolio: https://abdelrhman-diab.pages.dev</p>
 </body></html>`;
 
   fs.writeFileSync(path.join(outDir, slug + '.html'), html);
-  execFileSync('wkhtmltopdf', ['--quiet', '--enable-local-file-access', path.join(outDir, slug + '.html'), path.join(outDir, slug + '.pdf')], { stdio: 'inherit' });
+  execFileSync('wkhtmltopdf', ['--quiet', '--enable-local-file-access', '-T', '11mm', '-B', '11mm', '-L', '13mm', '-R', '13mm', path.join(outDir, slug + '.html'), path.join(outDir, slug + '.pdf')], { stdio: 'inherit' });
   const size = fs.statSync(path.join(outDir, slug + '.pdf')).size;
   console.log(slug, size + ' bytes');
   count++;

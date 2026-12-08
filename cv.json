@@ -37,23 +37,24 @@
           ]
         },
         {
-          "org": "2N Business Management, Cairo",
-          "when": "Jan 2024 - Dec 2024",
-          "role": "Content Creator & Moderator",
-          "points": [
-            "Planned and published product and social content aligned with brand voice, and moderated live audience interactions."
-          ]
-        },
-        {
           "org": "Erabi Group, remote",
           "when": "Dec 2025 - May 2026",
           "role": "Customer-Facing Digital Channels & Reservations",
           "points": [
             "Managed digital customer inquiries and reservations for Pizza Bob and Al-Andalus Seafood, holding sub-15-minute response times."
           ]
+        },
+        {
+          "org": "2N Business Management, Cairo",
+          "when": "Jan 2024 - Dec 2024",
+          "role": "Content Creator & Moderator",
+          "points": [
+            "Planned and published product and social content aligned with brand voice, and moderated live audience interactions."
+          ]
         }
       ],
-      "tools": "Shopify, Salla Pro, Noon, Microsoft Excel, Google Sheets, Meta Business Suite, WhatsApp Business, Canva, ChatGPT and Gemini for research and content workflows"
+      "tools": "Shopify, Salla Pro, Noon, Microsoft Excel, Google Sheets, Meta Business Suite, WhatsApp Business, Canva, ChatGPT and Gemini for research and content workflows",
+      "skills": "Shopify store administration, product catalog and variant management, pricing and inventory accuracy, product page optimisation, listing audits, Noon marketplace sync, Salla Pro, bot and fraudulent-order checks, Excel and Google Sheets analysis"
     },
     "gcc-market-entry": {
       "title": "GCC Market Entry and Logistics",
@@ -79,7 +80,8 @@
           ]
         }
       ],
-      "tools": "Microsoft Excel, Google Sheets, Shopify, Salla Pro, Noon, ChatGPT and Gemini for research and outreach preparation"
+      "tools": "Microsoft Excel, Google Sheets, Shopify, Salla Pro, Noon, ChatGPT and Gemini for research and outreach preparation",
+      "skills": "Carrier benchmarking, rate negotiation and contract preparation, supplier and distributor sourcing, fulfilment and last-mile setup, Salla Pro evaluation, Excel and Google Sheets comparison, higher-management outreach"
     },
     "customer-experience": {
       "title": "Customer Experience and Support Systems",
@@ -105,21 +107,21 @@
           ]
         },
         {
-          "org": "Qpol Fawry, Cairo",
-          "when": "Jun 2025 - Aug 2025",
-          "role": "Customer Service Team Lead",
-          "points": [
-            "Supervised a 10-person team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and service quality KPIs.",
-            "Managed daily task distribution and personally resolved 150+ monthly scheduling and application cases."
-          ]
-        },
-        {
           "org": "Interior Zone Academy, Cairo",
           "when": "Aug 2025 - Nov 2025",
           "role": "Customer Service & Success Guide",
           "points": [
             "Supported 120+ clients daily via chat and calls, resolving platform access issues and booking consultation sessions.",
             "Used Funnels Fusion CRM to register users, track learning progress and segment clients into suitable programs."
+          ]
+        },
+        {
+          "org": "Qpol Fawry, Cairo",
+          "when": "Jun 2025 - Aug 2025",
+          "role": "Customer Service Team Lead",
+          "points": [
+            "Supervised a 10-person team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and service quality KPIs.",
+            "Managed daily task distribution and personally resolved 150+ monthly scheduling and application cases."
           ]
         },
         {
@@ -132,7 +134,8 @@
           ]
         }
       ],
-      "tools": "Freshdesk, HubSpot, Funnels Fusion CRM, WhatsApp Business, Meta Business Suite, Google Workspace, Microsoft Teams, Trello, Notion"
+      "tools": "Freshdesk, HubSpot, Funnels Fusion CRM, WhatsApp Business, Meta Business Suite, Google Workspace, Microsoft Teams, Trello, Notion",
+      "skills": "Response playbooks, escalation design, SLA targets and reporting, quality monitoring, team supervision and training, CRM and ticketing (Freshdesk, HubSpot, Funnels Fusion), complaint de-escalation, Arabic and English"
     },
     "social-media-moderation": {
       "title": "Social Media Moderation and Community",
@@ -148,6 +151,14 @@
         "Diagnosed unanswered public comments as one of eleven operational gaps in the Pizza Bob report, with the response process proposed to management"
       ],
       "roles": [
+        {
+          "org": "Radio Tahia Misr",
+          "when": "Jun 2026 - Present",
+          "role": "Assistant Manager & Head of Content Creation Committee",
+          "points": [
+            "Leads content creation for the station's committee."
+          ]
+        },
         {
           "org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood",
           "when": "Dec 2025 - May 2026",
@@ -166,17 +177,10 @@
             "Planned and published social media content aligned with brand voice guidelines.",
             "Moderated real-time audience interactions."
           ]
-        },
-        {
-          "org": "Radio Tahia Misr",
-          "when": "Jun 2026 - present",
-          "role": "Assistant Manager & Head of Content Creation Committee",
-          "points": [
-            "Leads content creation for the station's committee."
-          ]
         }
       ],
-      "tools": "Meta Business Suite, WhatsApp Business, Canva, CapCut, ChatGPT and Gemini for content workflows"
+      "tools": "Meta Business Suite, WhatsApp Business, Canva, CapCut, ChatGPT and Gemini for content workflows",
+      "skills": "Community moderation, comment and inbox response, complaint de-escalation, reservations and enquiry conversion, brand voice, Meta Business Suite, WhatsApp Business, Canva, monthly insight reporting"
     },
     "event-operations": {
       "title": "Event Operations and On-ground Coordination",
@@ -219,7 +223,8 @@
           ]
         }
       ],
-      "tools": "Google Sheets, Microsoft Excel, Google Workspace, Microsoft Teams, Trello, Notion, Zoom"
+      "tools": "Google Sheets, Microsoft Excel, Google Workspace, Microsoft Teams, Trello, Notion, Zoom",
+      "skills": "Event logistics, registration and attendee flow, volunteer crew coordination, VIP protocol, stakeholder handling, on-ground crisis management, spreadsheet tracking"
     },
     "content-marketing": {
       "title": "Content, Marketing and Account Coordination",
@@ -237,8 +242,17 @@
       ],
       "roles": [
         {
+          "org": "Radio Tahia Misr",
+          "when": "Jun 2026 - Present",
+          "role": "Assistant Manager & Head of Content Creation Committee",
+          "points": [
+            "Leads the station's content creation committee.",
+            "Published content measured across May and June 2026: 8 posts, 14,151 views in total, with the best single post at 4,157 views."
+          ]
+        },
+        {
           "org": "2N Business Management (2N Agency), Cairo",
-          "when": "Jan 2024 - Dec 2024 and Dec 2025 - Dec 2026",
+          "when": "Jan 2024 - Dec 2024; Dec 2025 - Dec 2026",
           "role": "Content Creator & Moderator; E-commerce Operations Specialist",
           "points": [
             "Planned and published social content aligned with brand voice guidelines, and moderated real-time audience interactions.",
@@ -247,24 +261,16 @@
         },
         {
           "org": "OBM Education",
-          "when": "May 2022 - Feb 2026 (seasonal)",
-          "role": "Sales, Marketing & Data Coordinator",
+          "when": "May 2022 - Feb 2026",
+          "role": "Sales, Marketing & Data Coordinator (seasonal)",
           "points": [
             "Drove digital campaign coordination and direct outreach that secured 3,700+ individual subscriptions.",
             "Led a 15-person team to 40,000 subscriptions over a six-month cycle."
           ]
-        },
-        {
-          "org": "Radio Tahia Misr",
-          "when": "Jun 2026 - present",
-          "role": "Assistant Manager & Head of Content Creation Committee",
-          "points": [
-            "Leads the station's content creation committee.",
-            "Published content measured across May and June 2026: 8 posts, 14,151 views in total, with the best single post at 4,157 views."
-          ]
         }
       ],
-      "tools": "Canva, CapCut, Meta Business Suite, WhatsApp Business, Shopify, Salla Pro, Noon, Google Workspace, ChatGPT, Google Gemini, Claude"
+      "tools": "Canva, CapCut, Meta Business Suite, WhatsApp Business, Shopify, Salla Pro, Noon, Google Workspace, ChatGPT, Google Gemini, Claude",
+      "skills": "Copywriting and editorial planning, product and listing copy, content calendars, campaign coordination, client onboarding and account communication, AI-assisted research (ChatGPT, Gemini, Claude), Canva, CapCut"
     }
   }
 }
