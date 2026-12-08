@@ -15,6 +15,10 @@ if (fs.existsSync(generalPath)) {
 const outDir = path.join(root, 'cv');
 fs.mkdirSync(outDir, { recursive: true });
 
+const MONTHS = {Jan:'January',Feb:'February',Mar:'March',Apr:'April',May:'May',Jun:'June',Jul:'July',Aug:'August',Sep:'September',Oct:'October',Nov:'November',Dec:'December'};
+function fullDate(s) {
+  return String(s).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => MONTHS[m]);
+}
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 const css = `
@@ -31,7 +35,7 @@ ul { margin: 0 0 6px; padding-left: 14px; }
 li { margin-bottom: 3px; }
 .job { margin-bottom: 11px; page-break-inside: avoid; }
 .job .top { font-weight: 700; font-size: 9.8pt; }
-.job .when { float: right; font-weight: 400; color: #5f6a75; font-size: 8.8pt; }
+.job .when { float: none; display: block; font-weight: 400; color: #5f6a75; font-size: 8.8pt; margin: 1px 0 3px; }
 .job .org { color: #0f5748; font-weight: 600; font-size: 9pt; margin-bottom: 2px; }
 .foot { margin-top: 10px; font-size: 8.6pt; color: #3a434d; }
 a { color: #0f5748; text-decoration: none; }
@@ -41,8 +45,9 @@ let count = 0;
 for (const [slug, cv] of Object.entries(data.cvs)) {
   const roles = cv.roles.map((r) => `
     <div class="job">
-      <div class="top"><span class="when">${esc(r.when)}</span>${esc(r.role)}</div>
+      <div class="top">${esc(r.role)}</div>
       <div class="org">${esc(r.org)}</div>
+      <div class="when">${esc(fullDate(r.when))}</div>
       <ul>${r.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
     </div>`).join('');
 
@@ -55,13 +60,13 @@ for (const [slug, cv] of Object.entries(data.cvs)) {
   <div class="head">
     <h1>${esc(data.meta.name)}</h1>
     <p class="role">${esc(cv.headline)}</p>
-    <p class="contact">${esc(data.meta.location)} &middot; ${esc(data.meta.phone)} &middot; ${esc(data.meta.email)} &middot; ${esc(data.meta.linkedin)}</p>
+    <p class="contact">${esc(data.meta.location)}<br>${esc(data.meta.phone)}<br>${esc(data.meta.email)}<br>${esc(data.meta.linkedin)}</p>
   </div>
 
   <h2>Summary</h2>
   <p>${esc(cv.summary)}</p>
 
-  <h2>What I have done in this area</h2>
+  <h2>Skills</h2>
   <ul>${cv.core.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
 
   <h2>Experience</h2>
@@ -70,11 +75,14 @@ for (const [slug, cv] of Object.entries(data.cvs)) {
   <h2>Tools</h2>
   <p>${esc(cv.tools)}</p>
 
-  <h2>Education &amp; awards</h2>
+  <h2>Education</h2>
+  <p>${esc(data.shared.education)}</p>
+
+  <h2>Certifications &amp; awards</h2>
   <p>${esc(data.shared.education)}</p>
   <p>${esc(data.shared.awards)}</p>
 
-  <p class="foot">${esc(data.meta.languages)} &middot; Full portfolio: https://abdelrhman-diab.pages.dev</p>
+  <p class="foot">${esc(data.meta.languages)}<br>Full portfolio: https://abdelrhman-diab.pages.dev<br>This file is single column, real text, with standard headings, so an applicant tracking system reads it the same way a person does.</p>
 </body></html>`;
 
   fs.writeFileSync(path.join(outDir, slug + '.html'), html);
