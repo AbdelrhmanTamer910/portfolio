@@ -406,9 +406,9 @@ p { margin: 0 0 1em; }
 a.cert{text-decoration:none;color:inherit;display:block}
 
 /* ---- click-through layout: tabs, accordions, viewer ---- */
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;overflow:visible;padding:4px 0 14px}
 .tabs::-webkit-scrollbar{display:none}
-.tabs label{flex:0 0 auto;cursor:pointer;border:1px solid rgba(20,24,28,.16);border-radius:999px;padding:9px 15px;font-size:.86rem;font-weight:600;color:#3a424a;background:#fff;transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.tabs label{flex:0 1 auto;max-width:100%;white-space:normal;text-align:left;line-height:1.2;cursor:pointer;border:1px solid rgba(20,24,28,.16);border-radius:999px;padding:9px 15px;font-size:.86rem;font-weight:600;color:#3a424a;background:#fff;transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
 .tabs label:hover{border-color:#c2410c;color:#c2410c;transform:translateY(-1px)}
 .tab-in{position:absolute;opacity:0;pointer-events:none}
 .panel{animation:panelIn .26s ease both}
