@@ -227,29 +227,7 @@
       <p class="label">Experience</p>
       <h2>{{experience.heading}}</h2>
 
-      <details class="cardx"><summary><span class="t">{{experience.items[0].role}}</span><span class="s">{{experience.items[0].when}} · {{experience.items[0].org}}</span></summary><div class="cardx-body"><p>{{experience.items[0].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[1].role}}</span><span class="s">{{experience.items[1].when}} · {{experience.items[1].org}}</span></summary><div class="cardx-body"><p>{{experience.items[1].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[2].role}}</span><span class="s">{{experience.items[2].when}} · {{experience.items[2].org}}</span></summary><div class="cardx-body"><p>{{experience.items[2].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[3].role}}</span><span class="s">{{experience.items[3].when}} · {{experience.items[3].org}}</span></summary><div class="cardx-body"><p>{{experience.items[3].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[4].role}}</span><span class="s">{{experience.items[4].when}} · {{experience.items[4].org}}</span></summary><div class="cardx-body"><p>{{experience.items[4].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[5].role}}</span><span class="s">{{experience.items[5].when}} · {{experience.items[5].org}}</span></summary><div class="cardx-body"><p>{{experience.items[5].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[6].role}}</span><span class="s">{{experience.items[6].when}} · {{experience.items[6].org}}</span></summary><div class="cardx-body"><p>{{experience.items[6].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[7].role}}</span><span class="s">{{experience.items[7].when}} · {{experience.items[7].org}}</span></summary><div class="cardx-body"><p>{{experience.items[7].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[8].role}}</span><span class="s">{{experience.items[8].when}} · {{experience.items[8].org}}</span></summary><div class="cardx-body"><p>{{experience.items[8].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[9].role}}</span><span class="s">{{experience.items[9].when}} · {{experience.items[9].org}}</span></summary><div class="cardx-body"><p>{{experience.items[9].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[10].role}}</span><span class="s">{{experience.items[10].when}} · {{experience.items[10].org}}</span></summary><div class="cardx-body"><p>{{experience.items[10].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{experience.items[11].role}}</span><span class="s">{{experience.items[11].when}} · {{experience.items[11].org}}</span></summary><div class="cardx-body"><p>{{experience.items[11].text}}</p></div></details>
+      {{#each experience.items}}<details class="cardx"><summary><span class="t">{{role}}</span><span class="s">{{when}} · {{org}}</span></summary><div class="cardx-body"><p>{{text}}</p></div></details>{{/each}}
 
     </div>
   </section>
