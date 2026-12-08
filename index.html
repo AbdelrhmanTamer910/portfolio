@@ -13,7 +13,407 @@
 <meta property="og:title" content="Abdelrhman Tamer Diab — E-commerce Operations Specialist">
 <meta property="og:description" content="Shopify store operations, GCC logistics and carrier negotiation, customer experience and event operations. Cairo, Egypt.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310151a'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='700' fill='%23faf8f4' text-anchor='middle'%3EAD%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/styles.css">
+<style>
+/* Abdelrhman Tamer Diab — portfolio */
+
+:root {
+  --ink: #14181d;
+  --ink-soft: #3a434d;
+  --muted: #5f6a75;
+  --paper: #faf8f4;
+  --paper-2: #f1ece2;
+  --dark: #10151a;
+  --dark-2: #171d24;
+  --accent: #0f5748;
+  --accent-ink: #0a3f34;
+  --accent-warm: #b8762a;
+  --line: rgba(20, 24, 29, .12);
+  --line-dark: rgba(250, 248, 244, .14);
+  --radius: 14px;
+  --wrap: 1120px;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--accent-ink); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+h1, h2, h3 { line-height: 1.14; letter-spacing: -.018em; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.3rem, 7vw, 4.2rem); font-weight: 700; }
+h2 { font-size: clamp(1.6rem, 4.2vw, 2.5rem); font-weight: 650; }
+h3 { font-size: 1.14rem; font-weight: 650; letter-spacing: -.01em; }
+p { margin: 0 0 1em; }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+
+.sr, .skip:not(:focus) {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip {
+  position: absolute; left: 12px; top: 12px; z-index: 60;
+  background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 8px;
+}
+
+/* ---------- header ---------- */
+
+.site-head {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(16, 21, 26, .92);
+  backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--line-dark);
+}
+.head-inner { display: flex; align-items: center; justify-content: space-between; min-height: 62px; gap: 16px; }
+
+.brand { display: flex; align-items: center; gap: 10px; color: #f5f2ec; }
+.brand:hover { text-decoration: none; }
+.brand-mark {
+  width: 34px; height: 34px; border-radius: 9px; flex: 0 0 auto;
+  display: grid; place-items: center;
+  background: var(--accent); color: #f4f1ea;
+  font-size: .82rem; font-weight: 700; letter-spacing: .04em;
+}
+.brand-text { font-size: .95rem; font-weight: 600; letter-spacing: -.01em; }
+
+.nav { display: none; align-items: center; gap: 22px; }
+.nav a { color: #cdd4da; font-size: .92rem; }
+.nav a:hover { color: #fff; text-decoration: none; }
+.nav-cta {
+  border: 1px solid var(--line-dark); border-radius: 999px;
+  padding: 7px 16px; color: #f5f2ec !important;
+}
+.nav-cta:hover { background: rgba(250, 248, 244, .1); }
+
+.nav-toggle {
+  display: inline-flex; flex-direction: column; justify-content: center; gap: 5px;
+  width: 42px; height: 42px; padding: 0 10px;
+  background: transparent; border: 1px solid var(--line-dark); border-radius: 10px;
+  cursor: pointer;
+}
+.nav-toggle span:not(.sr) { display: block; height: 2px; background: #f5f2ec; border-radius: 2px; }
+
+.nav.open {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  position: absolute; left: 0; right: 0; top: 62px;
+  background: var(--dark-2); padding: 14px 20px 20px;
+  border-bottom: 1px solid var(--line-dark);
+}
+.nav.open a { padding: 9px 0; width: 100%; font-size: 1rem; }
+.nav.open .nav-cta { width: auto; margin-top: 6px; }
+
+/* ---------- hero ---------- */
+
+.hero {
+  background:
+    radial-gradient(1100px 520px at 78% -10%, rgba(15, 87, 72, .42), transparent 62%),
+    radial-gradient(700px 420px at 8% 110%, rgba(184, 118, 42, .16), transparent 65%),
+    var(--dark);
+  color: #f3f0ea;
+  padding: clamp(46px, 9vw, 92px) 0 clamp(40px, 7vw, 76px);
+}
+.hero .kicker {
+  font-size: .82rem; letter-spacing: .12em; text-transform: uppercase;
+  color: #9fb3ab; margin: 0 0 18px;
+}
+.hero h1 { color: #fbf9f5; margin-bottom: 6px; }
+.hero .role {
+  font-size: clamp(1.05rem, 2.6vw, 1.4rem);
+  color: #cfe0d9; font-weight: 550; margin: 0 0 22px;
+}
+.hero .lede {
+  max-width: 640px; font-size: clamp(1rem, 2.3vw, 1.16rem);
+  color: #d6dcd9; margin-bottom: 30px;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.hero-note { font-size: .84rem; color: #94a29c; margin: 0; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 12px 20px; border-radius: 999px;
+  border: 1px solid rgba(250, 248, 244, .28);
+  color: #f3f0ea; font-size: .95rem; font-weight: 550;
+  background: transparent; cursor: pointer;
+  transition: transform .16s ease, background .16s ease, border-color .16s ease;
+}
+.btn:hover { text-decoration: none; transform: translateY(-1px); background: rgba(250, 248, 244, .1); }
+.btn-primary { background: #f3f0ea; color: var(--dark); border-color: #f3f0ea; font-weight: 650; }
+.btn-primary:hover { background: #fff; }
+.btn svg { flex: 0 0 auto; }
+
+/* ---------- stats ---------- */
+
+.stats { background: var(--paper-2); border-bottom: 1px solid var(--line); padding: 34px 0; }
+.stats-grid { display: grid; grid-template-columns: 1fr; gap: 26px 32px; }
+.stat { display: flex; flex-direction: column; gap: 4px; }
+.stat-num {
+  font-size: clamp(1.5rem, 3.6vw, 1.95rem); font-weight: 700;
+  letter-spacing: -.02em; color: var(--accent-ink);
+}
+.stat-num .arrow { color: var(--accent-warm); font-weight: 500; }
+.stat-label { font-size: .88rem; color: var(--muted); line-height: 1.45; }
+
+/* ---------- sections ---------- */
+
+.section { padding: clamp(48px, 8vw, 92px) 0; }
+.section-alt { background: var(--paper-2); }
+.label {
+  font-size: .76rem; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--accent); font-weight: 650; margin: 0 0 14px;
+}
+.section-intro { max-width: 660px; color: var(--muted); margin-bottom: 34px; }
+
+.about-grid { display: grid; grid-template-columns: 1fr; gap: 34px; }
+.about-grid h2 { max-width: 22ch; }
+.about-grid p { color: var(--ink-soft); }
+.about-grid p strong { color: var(--ink); }
+
+.fact-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px 22px;
+}
+.fact-card dl { margin: 0; display: grid; gap: 14px; }
+.fact-card dl > div { display: grid; gap: 2px; }
+.fact-card dt {
+  font-size: .72rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--muted);
+}
+.fact-card dd { margin: 0; font-size: .95rem; color: var(--ink); }
+
+/* ---------- cards ---------- */
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px 22px;
+}
+.card h3 { color: var(--accent-ink); }
+.card p { color: var(--muted); font-size: .95rem; margin-bottom: 12px; }
+.card ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: .93rem; }
+.card li { margin-bottom: 6px; }
+.services-note {
+  margin-top: 26px; font-size: .95rem; color: var(--muted);
+}
+
+/* ---------- work ---------- */
+
+.work-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.work-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 24px 22px; display: flex; flex-direction: column;
+}
+.work-tag {
+  font-size: .74rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--accent-warm); font-weight: 650; margin: 0 0 8px;
+}
+.work-card p { color: var(--ink-soft); font-size: .95rem; }
+.work-metric {
+  margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--line);
+  font-size: .88rem !important; font-weight: 600; color: var(--accent-ink) !important;
+}
+
+/* ---------- timeline ---------- */
+
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+.timeline li { position: relative; padding: 0 0 26px 22px; }
+.timeline li::before {
+  content: ""; position: absolute; left: -7px; top: 7px;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--accent);
+}
+.timeline li:last-child { padding-bottom: 0; }
+.tl-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.tl-head h3 { margin: 0; font-size: 1.05rem; }
+.tl-when {
+  font-size: .8rem; color: var(--muted); white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.tl-org { font-size: .88rem; color: var(--accent-ink); font-weight: 600; margin: 3px 0 6px; }
+.timeline li p:last-child { margin: 0; font-size: .93rem; color: var(--ink-soft); }
+
+/* ---------- certificates ---------- */
+
+.cert-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.cert {
+  display: flex; flex-direction: column; text-align: left;
+  padding: 0; overflow: hidden; cursor: zoom-in;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  font: inherit; color: inherit;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.cert:hover, .cert:focus-visible {
+  transform: translateY(-2px); border-color: rgba(15, 87, 72, .45);
+  box-shadow: 0 14px 34px -22px rgba(16, 21, 26, .5);
+}
+.cert img {
+  width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top center;
+  background: var(--paper-2);
+}
+.cert-body { display: flex; flex-direction: column; gap: 3px; padding: 14px 16px 16px; }
+.cert-body strong { font-size: .95rem; }
+.cert-body span { font-size: .8rem; color: var(--muted); }
+
+.also {
+  margin-top: 26px; font-size: .9rem; color: var(--muted);
+  border-top: 1px solid var(--line); padding-top: 18px;
+}
+.also strong { color: var(--ink); }
+
+/* ---------- awards ---------- */
+
+.awards { list-style: none; margin: 0; padding: 0; }
+.awards li {
+  display: grid; grid-template-columns: 1fr; gap: 2px;
+  padding: 16px 0; border-bottom: 1px solid var(--line);
+}
+.awards li:last-child { border-bottom: 0; }
+.aw-when {
+  font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 650;
+}
+.aw-what { font-size: .95rem; color: var(--ink-soft); }
+.aw-what strong { color: var(--ink); }
+
+/* ---------- education / skills ---------- */
+
+.two-col { display: grid; grid-template-columns: 1fr; gap: 40px; }
+.edu { margin-bottom: 22px; }
+.edu h3 { font-size: 1.02rem; }
+.edu p { font-size: .93rem; color: var(--ink-soft); }
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0 0 14px; }
+.chips li {
+  font-size: .84rem; padding: 6px 12px; border-radius: 999px;
+  background: #fff; border: 1px solid var(--line); color: var(--ink-soft);
+}
+.chips-soft li { background: transparent; border-style: dashed; }
+
+/* ---------- contact ---------- */
+
+.contact { background: var(--dark); color: #eeece6; }
+.contact h2 { color: #fbf9f5; }
+.contact .label { color: #7fb3a4; }
+.contact-lede { max-width: 620px; color: #c3cbc7; margin-bottom: 30px; }
+.contact-cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.contact-card {
+  display: flex; flex-direction: column; gap: 3px;
+  padding: 18px 20px; border-radius: var(--radius);
+  border: 1px solid var(--line-dark); color: #f2efe9;
+  transition: background .16s ease, border-color .16s ease, transform .16s ease;
+}
+.contact-card:hover {
+  text-decoration: none; background: rgba(250, 248, 244, .06);
+  border-color: rgba(250, 248, 244, .3); transform: translateY(-1px);
+}
+.cc-label {
+  font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #8fb3a7;
+}
+.cc-value { font-size: 1.02rem; font-weight: 600; word-break: break-word; }
+.cc-hint { font-size: .8rem; color: #9aa5a0; }
+
+/* ---------- footer ---------- */
+
+.site-foot { background: var(--dark); color: #98a29d; border-top: 1px solid var(--line-dark); padding: 22px 0; }
+.foot-inner { display: flex; flex-direction: column; gap: 8px; font-size: .84rem; }
+.foot-inner p { margin: 0; }
+.foot-links { display: flex; gap: 16px; }
+.foot-links a { color: #c9d2ce; }
+
+/* ---------- lightbox ---------- */
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 80;
+  background: rgba(10, 13, 16, .93);
+  display: grid; place-items: center; padding: 18px;
+}
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; max-width: 1000px; width: 100%; }
+.lightbox img {
+  width: 100%; height: auto; max-height: 82vh; object-fit: contain;
+  border-radius: 10px; background: #fff;
+}
+.lightbox figcaption {
+  color: #d7ddd9; font-size: .88rem; text-align: center; margin-top: 12px;
+}
+.lb-close {
+  position: absolute; top: 10px; right: 14px;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(250, 248, 244, .12); border: 1px solid var(--line-dark);
+  color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer;
+}
+
+/* ---------- responsive ---------- */
+
+@media (min-width: 620px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .cards, .work-grid, .cert-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-cards { grid-template-columns: repeat(3, 1fr); }
+  .foot-inner { flex-direction: row; justify-content: space-between; align-items: center; }
+  .awards li { grid-template-columns: 120px 1fr; gap: 14px; align-items: baseline; }
+}
+
+@media (min-width: 860px) {
+  body { font-size: 17.5px; }
+  .nav { display: flex; }
+  .nav-toggle { display: none; }
+  .nav.open { position: static; flex-direction: row; background: transparent; padding: 0; border: 0; }
+  .stats-grid { grid-template-columns: repeat(3, 1fr); }
+  .cards, .work-grid { grid-template-columns: repeat(3, 1fr); }
+  .cert-grid { grid-template-columns: repeat(3, 1fr); }
+  .about-grid { grid-template-columns: 1.55fr 1fr; gap: 48px; }
+  .two-col { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .wrap { padding: 0 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+/* --- motion + portrait + certificate descriptions (added) --- */
+
+
+.hero-avatar{margin:0 0 18px}
+.hero-avatar img{width:168px;height:168px;border-radius:50%;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.18);border:4px solid rgba(255,255,255,.85)}
+.hero-avatar img{transition:transform .5s ease,box-shadow .5s ease}
+.hero-avatar img:hover{transform:scale(1.04) rotate(-1deg);box-shadow:0 16px 40px rgba(0,0,0,.24)}
+.cert-desc{display:block;margin:10px 0 0;font-size:.86rem;line-height:1.5;opacity:.82}
+.cert{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.cert:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(0,0,0,.14)}
+.cert img{transition:transform .5s ease}
+.cert:hover img{transform:scale(1.03)}
+.work-card,.card{transition:transform .35s ease,box-shadow .35s ease}
+.work-card:hover,.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.12)}
+.work-feature{border:1px solid rgba(0,0,0,.12)}
+.btn{transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.16)}
+@media (prefers-reduced-motion: reduce){
+  
+  .cert:hover,.work-card:hover,.card:hover,.btn:hover,.hero-avatar img:hover{transform:none}
+}
+
+
+.lb{display:none;position:fixed;inset:0;z-index:9999;background:rgba(12,14,16,.94);padding:18px;overflow:auto}
+.lb:target{display:block}
+.lb figure{margin:0 auto;max-width:980px}
+.lb img{width:100%;height:auto;border-radius:10px}
+.lb figcaption{color:#f4efe6;font-size:.9rem;margin-top:10px;text-align:center}
+.lb-close{position:fixed;top:12px;right:16px;font-size:34px;line-height:1;color:#fff;text-decoration:none}
+a.cert{text-decoration:none;color:inherit;display:block}
+</style>
 </head>
 <body>
 
@@ -42,11 +442,11 @@
 
 <main id="main">
 
-  <section class="hero" data-reveal>
+  <section class="hero">
     <div class="wrap hero-inner">
       <p class="kicker">Cairo, Egypt · Open to freelance projects and full-time roles</p>
-      <div class="hero-avatar" data-reveal>
-        <img src="assets/profile.jpg" alt="Portrait of Abdelrhman Tamer Diab" width="168" height="168">
+      <div class="hero-avatar">
+        <img src="data:image/jpeg;base64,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" alt="Portrait of Abdelrhman Tamer Diab" width="168" height="168">
       </div>
       <h1>Abdelrhman Tamer Diab</h1>
       <p class="role">E-commerce Operations Specialist</p>
@@ -72,7 +472,7 @@
     </div>
   </section>
 
-  <section class="stats" data-reveal aria-label="Numbers">
+  <section class="stats" aria-label="Numbers">
     <div class="wrap stats-grid">
       <div class="stat">
         <span class="stat-num">AED 30 <span class="arrow">→</span> 15</span>
@@ -229,7 +629,7 @@
       <p class="label">Selected work</p>
       <h2>What I have actually shipped</h2>
       <div class="work-grid">
-        <article class="work-card work-feature" data-reveal>
+        <article class="work-card work-feature">
           <p class="work-tag">Pizza Bob · CX &amp; PR · Nov 2025 – Jul 2026</p>
           <h3>Strategic CX Diagnostic Report: 15 operational gaps, 75 solutions</h3>
           <p>Turned hundreds of raw customer complaints into business data: 15 core operational gaps such as delivery delays and pricing versus value, and 75 data-driven solutions pitched to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.</p>
@@ -392,96 +792,96 @@
       <h2>Every certificate, with the document itself</h2>
       <p class="section-intro">Tap any certificate to open it full size.</p>
       <div class="cert-grid">
-        <button class="cert" type="button" data-full="assets/certs/alx-founder-academy.jpg" data-title="ALX Ventures Founder Academy — 6-week Deep Dive (Nov 2024)">
-          <img src="assets/certs/alx-founder-academy.jpg" alt="ALX Ventures Founder Academy certificate of completion awarded to Abdelrhman Tamer Ahmed, 10 November 2024" loading="lazy">
+        <a href="#lb-alx-founder-academy" class="cert lb-open" data-full="assets/certs/alx-founder-academy.jpg" data-title="ALX Ventures Founder Academy — 6-week Deep Dive (Nov 2024)">
+          <img src="assets/thumbs/alx-founder-academy.jpg" alt="ALX Ventures Founder Academy certificate of completion awarded to Abdelrhman Tamer Ahmed, 10 November 2024" loading="lazy">
           <span class="cert-body"><strong>ALX Ventures Founder Academy</strong><span>6-week Deep Dive · Nov 2024 · ID PEzR6ypnL9</span></span>
-        <p class="cert-desc">Six-week startup programme: lifecycle management, business development and scalable growth strategies, with practical tools for founders and operators.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/ef-set.jpg" data-title="EF SET English Certificate — B2 Upper Intermediate, 53/100 (27 Dec 2024)">
-          <img src="assets/certs/ef-set.jpg" alt="EF SET English certificate for Abdelrhman Tamer, level B2 Upper Intermediate, 53 out of 100" loading="lazy">
+        <span class="cert-desc">Six-week startup programme: lifecycle management, business development and scalable growth strategies, with practical tools for founders and operators.</span>
+        </a>
+        <a href="#lb-ef-set" class="cert lb-open" data-full="assets/certs/ef-set.jpg" data-title="EF SET English Certificate — B2 Upper Intermediate, 53/100 (27 Dec 2024)">
+          <img src="assets/thumbs/ef-set.jpg" alt="EF SET English certificate for Abdelrhman Tamer, level B2 Upper Intermediate, 53 out of 100" loading="lazy">
           <span class="cert-body"><strong>EF SET English Certificate</strong><span>B2 Upper Intermediate, 53/100 · Dec 2024</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/ai-career-readiness.jpg" data-title="AI Career Readiness Training — ASEAN Foundation (11 Nov 2026)">
-          <img src="assets/certs/ai-career-readiness.jpg" alt="AI Career Readiness Training certificate presented to Abdelrhman Tamer Diab, November 2026" loading="lazy">
+        </a>
+        <a href="#lb-ai-career-readiness" class="cert lb-open" data-full="assets/certs/ai-career-readiness.jpg" data-title="AI Career Readiness Training — ASEAN Foundation (11 Nov 2026)">
+          <img src="assets/thumbs/ai-career-readiness.jpg" alt="AI Career Readiness Training certificate presented to Abdelrhman Tamer Diab, November 2026" loading="lazy">
           <span class="cert-body"><strong>AI Career Readiness Training</strong><span>ASEAN Foundation · Nov 2026</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/voltra-beyond.jpg" data-title="Voltra x Beyond Healthcare Hackathon — Certificate of Appreciation (15–16 Oct 2026)">
-          <img src="assets/certs/voltra-beyond.jpg" alt="Certificate of appreciation for Abdelrhman Tamer Diab at the Voltra x Beyond Healthcare Hackathon, October 2026" loading="lazy">
+        </a>
+        <a href="#lb-voltra-beyond" class="cert lb-open" data-full="assets/certs/voltra-beyond.jpg" data-title="Voltra x Beyond Healthcare Hackathon — Certificate of Appreciation (15–16 Oct 2026)">
+          <img src="assets/thumbs/voltra-beyond.jpg" alt="Certificate of appreciation for Abdelrhman Tamer Diab at the Voltra x Beyond Healthcare Hackathon, October 2026" loading="lazy">
           <span class="cert-body"><strong>Voltra x Beyond Healthcare Hackathon</strong><span>Certificate of Appreciation · Oct 2026</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/next-scholar-summit.jpg" data-title="Next Scholar Summit — Volunteer Certificate, ScholarX x EU JEEL CONNECT (21 Jul 2026)">
-          <img src="assets/certs/next-scholar-summit.jpg" alt="Certificate of achievement for Abdelrhman Tamer Ahmed as a volunteer at the Next Scholar Summit, July 2026" loading="lazy">
+        </a>
+        <a href="#lb-next-scholar-summit" class="cert lb-open" data-full="assets/certs/next-scholar-summit.jpg" data-title="Next Scholar Summit — Volunteer Certificate, ScholarX x EU JEEL CONNECT (21 Jul 2026)">
+          <img src="assets/thumbs/next-scholar-summit.jpg" alt="Certificate of achievement for Abdelrhman Tamer Ahmed as a volunteer at the Next Scholar Summit, July 2026" loading="lazy">
           <span class="cert-body"><strong>Next Scholar Summit</strong><span>Volunteer · ScholarX x EU JEEL CONNECT · Jul 2026</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/global-actors.jpg" data-title="Digital Leverage masterclass — Global Actors Network x Ponte Youth Global (20 Aug 2025)">
-          <img src="assets/certs/global-actors.jpg" alt="Certificate of attendance for Abdelrhman Tamer Diab, Digital Leverage masterclass, August 2025" loading="lazy">
+        </a>
+        <a href="#lb-global-actors" class="cert lb-open" data-full="assets/certs/global-actors.jpg" data-title="Digital Leverage masterclass — Global Actors Network x Ponte Youth Global (20 Aug 2025)">
+          <img src="assets/thumbs/global-actors.jpg" alt="Certificate of attendance for Abdelrhman Tamer Diab, Digital Leverage masterclass, August 2025" loading="lazy">
           <span class="cert-body"><strong>Digital Leverage Masterclass</strong><span>Global Actors Network · Aug 2025</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/design-mastery.jpg" data-title="Design Mastery Summit — Interior Zone Academy (26–28 Jan 2025)">
-          <img src="assets/certs/design-mastery.jpg" alt="Certificate of participation for Abdelrhman Diab at the Interior Zone Academy Design Mastery Summit, January 2025" loading="lazy">
+        </a>
+        <a href="#lb-design-mastery" class="cert lb-open" data-full="assets/certs/design-mastery.jpg" data-title="Design Mastery Summit — Interior Zone Academy (26–28 Jan 2025)">
+          <img src="assets/thumbs/design-mastery.jpg" alt="Certificate of participation for Abdelrhman Diab at the Interior Zone Academy Design Mastery Summit, January 2025" loading="lazy">
           <span class="cert-body"><strong>Design Mastery Summit</strong><span>Interior Zone Academy · Jan 2025</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/cairo-job-fair.jpg" data-title="Cairo Job Fair 2024 — Certificate of Appreciation">
-          <img src="assets/certs/cairo-job-fair.jpg" alt="Cairo Job Fair 2024 certificate of appreciation awarded to Abdelrhman Tamer" loading="lazy">
+        </a>
+        <a href="#lb-cairo-job-fair" class="cert lb-open" data-full="assets/certs/cairo-job-fair.jpg" data-title="Cairo Job Fair 2024 — Certificate of Appreciation">
+          <img src="assets/thumbs/cairo-job-fair.jpg" alt="Cairo Job Fair 2024 certificate of appreciation awarded to Abdelrhman Tamer" loading="lazy">
           <span class="cert-body"><strong>Cairo Job Fair 2024</strong><span>Certificate of Appreciation</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/explorex.jpg" data-title="ExploreX 2024 (4th Edition) — Organizer, OBM Education">
-          <img src="assets/certs/explorex.jpg" alt="ExploreX 2024 organiser certification for Abdelrhman Tamer from OBM Education" loading="lazy">
+        </a>
+        <a href="#lb-explorex" class="cert lb-open" data-full="assets/certs/explorex.jpg" data-title="ExploreX 2024 (4th Edition) — Organizer, OBM Education">
+          <img src="assets/thumbs/explorex.jpg" alt="ExploreX 2024 organiser certification for Abdelrhman Tamer from OBM Education" loading="lazy">
           <span class="cert-body"><strong>ExploreX 2024 — Organizer</strong><span>OBM Education · 4th Edition</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/gew-2023.jpg" data-title="Global Entrepreneurship Week 2023 — Certificate of Participation (19 Nov 2023)">
-          <img src="assets/certs/gew-2023.jpg" alt="Global Entrepreneurship Week 2023 certificate of participation awarded to Abdelrhman Tamer Ahmed" loading="lazy">
+        </a>
+        <a href="#lb-gew-2023" class="cert lb-open" data-full="assets/certs/gew-2023.jpg" data-title="Global Entrepreneurship Week 2023 — Certificate of Participation (19 Nov 2023)">
+          <img src="assets/thumbs/gew-2023.jpg" alt="Global Entrepreneurship Week 2023 certificate of participation awarded to Abdelrhman Tamer Ahmed" loading="lazy">
           <span class="cert-body"><strong>Global Entrepreneurship Week 2023</strong><span>Certificate of Participation · Nov 2023</span></span>
-        <p class="cert-desc">Specialised entrepreneurial training from the AUC Center for Entrepreneurship and Innovation: strategic thinking, venture creation and modern business operations.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/nta-value.jpg" data-title="VALUE Programme — National Training Academy (Aug 2023)">
-          <img src="assets/certs/nta-value.jpg" alt="National Training Academy VALUE programme certificate for Abdelrhman Tamer Ahmed Mohamed, August 2023" loading="lazy">
+        <span class="cert-desc">Specialised entrepreneurial training from the AUC Center for Entrepreneurship and Innovation: strategic thinking, venture creation and modern business operations.</span>
+        </a>
+        <a href="#lb-nta-value" class="cert lb-open" data-full="assets/certs/nta-value.jpg" data-title="VALUE Programme — National Training Academy (Aug 2023)">
+          <img src="assets/thumbs/nta-value.jpg" alt="National Training Academy VALUE programme certificate for Abdelrhman Tamer Ahmed Mohamed, August 2023" loading="lazy">
           <span class="cert-body"><strong>VALUE Programme</strong><span>National Training Academy · Aug 2023</span></span>
-        <p class="cert-desc">Selective leadership development programme by the National Training Academy: strategic communication, executive leadership and public administration.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/first-aid-cpr.jpg" data-title="First Aid, CPR and AED — 18-hour course">
-          <img src="assets/certs/first-aid-cpr.jpg" alt="First Aid, CPR and AED course certificate awarded to Abdel Rahman Tamer Ahmed Mohamed" loading="lazy">
+        <span class="cert-desc">Selective leadership development programme by the National Training Academy: strategic communication, executive leadership and public administration.</span>
+        </a>
+        <a href="#lb-first-aid-cpr" class="cert lb-open" data-full="assets/certs/first-aid-cpr.jpg" data-title="First Aid, CPR and AED — 18-hour course">
+          <img src="assets/thumbs/first-aid-cpr.jpg" alt="First Aid, CPR and AED course certificate awarded to Abdel Rahman Tamer Ahmed Mohamed" loading="lazy">
           <span class="cert-body"><strong>First Aid, CPR &amp; AED</strong><span>18-hour certified course</span></span>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/ministry-first-aid.jpg" data-title="First Aid Programme — FEKR Foundation for Training, 25 training hours">
-          <img src="assets/certs/ministry-first-aid.jpg" alt="Arabic certificate from FEKR Foundation for Training for Abdelrahman Tamer Ahmed Mohamed, first aid programme, 25 training hours" loading="lazy">
+        </a>
+        <a href="#lb-ministry-first-aid" class="cert lb-open" data-full="assets/certs/ministry-first-aid.jpg" data-title="First Aid Programme — FEKR Foundation for Training, 25 training hours">
+          <img src="assets/thumbs/ministry-first-aid.jpg" alt="Arabic certificate from FEKR Foundation for Training for Abdelrahman Tamer Ahmed Mohamed, first aid programme, 25 training hours" loading="lazy">
           <span class="cert-body"><strong>First Aid Programme</strong><span>FEKR Foundation for Training · 25 hours</span></span>
-        </button>
-              <button class="cert" type="button" data-full="assets/certs/aspire.jpg" data-title="Aspire Leaders Program — Aspire Institute (Oct 2025)">
-          <img src="assets/certs/aspire.jpg" alt="Aspire Leaders Program certificate awarded to Abdelrhman Tamer Diab, October 2025" loading="lazy">
+        </a>
+              <a href="#lb-aspire" class="cert lb-open" data-full="assets/certs/aspire.jpg" data-title="Aspire Leaders Program — Aspire Institute (Oct 2025)">
+          <img src="assets/thumbs/aspire.jpg" alt="Aspire Leaders Program certificate awarded to Abdelrhman Tamer Diab, October 2025" loading="lazy">
           <span class="cert-body"><strong>Aspire Leaders Program</strong><span>Aspire Institute · Oct 2025</span></span>
-          <p class="cert-desc">Forty hours of coursework on strategic communication, critical thinking and driving social impact inside a global community of young leaders.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/verizon-edx.jpg" data-title="Verizon Skill Forward Orientation (VSFOOI) — edX (Oct 2024)">
-          <img src="assets/certs/verizon-edx.jpg" alt="edX Verizon Skill Forward Orientation certificate for Abdelrhman Tamer Diab" loading="lazy">
+          <span class="cert-desc">Forty hours of coursework on strategic communication, critical thinking and driving social impact inside a global community of young leaders.</span>
+        </a>
+        <a href="#lb-verizon-edx" class="cert lb-open" data-full="assets/certs/verizon-edx.jpg" data-title="Verizon Skill Forward Orientation (VSFOOI) — edX (Oct 2024)">
+          <img src="assets/thumbs/verizon-edx.jpg" alt="edX Verizon Skill Forward Orientation certificate for Abdelrhman Tamer Diab" loading="lazy">
           <span class="cert-body"><strong>Verizon Skill Forward Orientation</strong><span>edX · Oct 2024 · ID d6e8ebdb</span></span>
-          <p class="cert-desc">Professional orientation on digital readiness and personal branding: how modern digital workspaces run, and how to keep building skills continuously.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/party-marketing.jpg" data-title="Digital Marketing Essentials — Nation's Future Party (Jan 2024)">
-          <img src="assets/certs/party-marketing.jpg" alt="Digital marketing essentials certificate from the Nation's Future Party" loading="lazy">
+          <span class="cert-desc">Professional orientation on digital readiness and personal branding: how modern digital workspaces run, and how to keep building skills continuously.</span>
+        </a>
+        <a href="#lb-party-marketing" class="cert lb-open" data-full="assets/certs/party-marketing.jpg" data-title="Digital Marketing Essentials — Nation's Future Party (Jan 2024)">
+          <img src="assets/thumbs/party-marketing.jpg" alt="Digital marketing essentials certificate from the Nation's Future Party" loading="lazy">
           <span class="cert-body"><strong>Digital Marketing Essentials</strong><span>Nation's Future Party · Jan 2024</span></span>
-          <p class="cert-desc">Foundational training in digital marketing: social media principles, audience targeting, and the basics of running a digital campaign end to end.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/science-land-pox.jpg" data-title="Applied Entrepreneurship &amp; Design Thinking — Science Land (Apr 2023)">
-          <img src="assets/certs/science-land-pox.jpg" alt="Applied entrepreneurship and design thinking certificate from Science Land" loading="lazy">
+          <span class="cert-desc">Foundational training in digital marketing: social media principles, audience targeting, and the basics of running a digital campaign end to end.</span>
+        </a>
+        <a href="#lb-science-land-pox" class="cert lb-open" data-full="assets/certs/science-land-pox.jpg" data-title="Applied Entrepreneurship &amp; Design Thinking — Science Land (Apr 2023)">
+          <img src="assets/thumbs/science-land-pox.jpg" alt="Applied entrepreneurship and design thinking certificate from Science Land" loading="lazy">
           <span class="cert-body"><strong>Applied Entrepreneurship &amp; Design Thinking</strong><span>Science Land · Apr 2023</span></span>
-          <p class="cert-desc">Applied programme in design thinking and practical problem solving, building project-based entrepreneurial solutions around real user needs.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/egbank.jpg" data-title="Financial Literacy &amp; Entrepreneurship Bootcamp — EGBANK (May 2022)">
-          <img src="assets/certs/egbank.jpg" alt="EGBANK financial literacy and entrepreneurship bootcamp certificate" loading="lazy">
+          <span class="cert-desc">Applied programme in design thinking and practical problem solving, building project-based entrepreneurial solutions around real user needs.</span>
+        </a>
+        <a href="#lb-egbank" class="cert lb-open" data-full="assets/certs/egbank.jpg" data-title="Financial Literacy &amp; Entrepreneurship Bootcamp — EGBANK (May 2022)">
+          <img src="assets/thumbs/egbank.jpg" alt="EGBANK financial literacy and entrepreneurship bootcamp certificate" loading="lazy">
           <span class="cert-body"><strong>Financial Literacy &amp; Entrepreneurship</strong><span>EGBANK · May 2022</span></span>
-          <p class="cert-desc">Intensive bootcamp on startup fundamentals and financial literacy: business planning and the basics of financial management for a new venture.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/innovegypt.jpg" data-title="Innovation &amp; Entrepreneurship Fundamentals — ITIDA (Jul 2023)">
-          <img src="assets/certs/innovegypt.jpg" alt="InnovEgypt innovation and entrepreneurship certificate from ITIDA" loading="lazy">
+          <span class="cert-desc">Intensive bootcamp on startup fundamentals and financial literacy: business planning and the basics of financial management for a new venture.</span>
+        </a>
+        <a href="#lb-innovegypt" class="cert lb-open" data-full="assets/certs/innovegypt.jpg" data-title="Innovation &amp; Entrepreneurship Fundamentals — ITIDA (Jul 2023)">
+          <img src="assets/thumbs/innovegypt.jpg" alt="InnovEgypt innovation and entrepreneurship certificate from ITIDA" loading="lazy">
           <span class="cert-body"><strong>Innovation &amp; Entrepreneurship</strong><span>ITIDA · Jul 2023 · ID C0385S23T1694</span></span>
-          <p class="cert-desc">ITIDA programme on innovation management and entrepreneurial strategy: frameworks for tech-driven business concepts and how the local startup ecosystem works.</p>
-        </button>
-        <button class="cert" type="button" data-full="assets/certs/udemy-brand-growth.jpg" data-title="From Unknown to Popular — Secrets to Explosive Brand Growth, Udemy (Dec 2024)">
-          <img src="assets/certs/udemy-brand-growth.jpg" alt="Udemy certificate for Abdelrhman Tamer Ahmed, From unknown to popular: secrets to explosive brand growth, December 2024" loading="lazy">
+          <span class="cert-desc">ITIDA programme on innovation management and entrepreneurial strategy: frameworks for tech-driven business concepts and how the local startup ecosystem works.</span>
+        </a>
+        <a href="#lb-udemy-brand-growth" class="cert lb-open" data-full="assets/certs/udemy-brand-growth.jpg" data-title="From Unknown to Popular — Secrets to Explosive Brand Growth, Udemy (Dec 2024)">
+          <img src="assets/thumbs/udemy-brand-growth.jpg" alt="Udemy certificate for Abdelrhman Tamer Ahmed, From unknown to popular: secrets to explosive brand growth, December 2024" loading="lazy">
           <span class="cert-body"><strong>From Unknown to Popular</strong><span>Udemy · Dec 2024 · 1.5 hours</span></span>
-          <p class="cert-desc">Course by Ahmed Hatem Eldib on brand growth: digital customer engagement, brand positioning and the tactics that lift online visibility. Certificate UC-2d1332ca-b259-429f-880b-bfa59d665d0f.</p>
-        </button>
+          <span class="cert-desc">Course by Ahmed Hatem Eldib on brand growth: digital customer engagement, brand positioning and the tactics that lift online visibility. Certificate UC-2d1332ca-b259-429f-880b-bfa59d665d0f.</span>
+        </a>
 </div>
       <p class="also">
         <strong>Also completed:</strong> Aspire Leaders Program (Aspire Institute, Oct 2025, 40 hours) ·
@@ -574,6 +974,26 @@
   </section>
 
 </main>
+<div class="lb" id="lb-alx-founder-academy"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/alx-founder-academy.jpg" alt="ALX Ventures Founder Academy" loading="lazy" decoding="async"><figcaption>ALX Ventures Founder Academy</figcaption></figure></div>
+<div class="lb" id="lb-ef-set"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/ef-set.jpg" alt="EF SET English Certificate" loading="lazy" decoding="async"><figcaption>EF SET English Certificate</figcaption></figure></div>
+<div class="lb" id="lb-ai-career-readiness"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/ai-career-readiness.jpg" alt="AI Career Readiness Training" loading="lazy" decoding="async"><figcaption>AI Career Readiness Training</figcaption></figure></div>
+<div class="lb" id="lb-voltra-beyond"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/voltra-beyond.jpg" alt="Voltra x Beyond Healthcare Hackathon" loading="lazy" decoding="async"><figcaption>Voltra x Beyond Healthcare Hackathon</figcaption></figure></div>
+<div class="lb" id="lb-next-scholar-summit"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/next-scholar-summit.jpg" alt="Next Scholar Summit" loading="lazy" decoding="async"><figcaption>Next Scholar Summit</figcaption></figure></div>
+<div class="lb" id="lb-global-actors"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/global-actors.jpg" alt="Digital Leverage Masterclass" loading="lazy" decoding="async"><figcaption>Digital Leverage Masterclass</figcaption></figure></div>
+<div class="lb" id="lb-design-mastery"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/design-mastery.jpg" alt="Design Mastery Summit" loading="lazy" decoding="async"><figcaption>Design Mastery Summit</figcaption></figure></div>
+<div class="lb" id="lb-cairo-job-fair"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/cairo-job-fair.jpg" alt="Cairo Job Fair 2024" loading="lazy" decoding="async"><figcaption>Cairo Job Fair 2024</figcaption></figure></div>
+<div class="lb" id="lb-explorex"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/explorex.jpg" alt="ExploreX 2024 — Organizer" loading="lazy" decoding="async"><figcaption>ExploreX 2024 — Organizer</figcaption></figure></div>
+<div class="lb" id="lb-gew-2023"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/gew-2023.jpg" alt="Global Entrepreneurship Week 2023" loading="lazy" decoding="async"><figcaption>Global Entrepreneurship Week 2023</figcaption></figure></div>
+<div class="lb" id="lb-nta-value"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/nta-value.jpg" alt="VALUE Programme" loading="lazy" decoding="async"><figcaption>VALUE Programme</figcaption></figure></div>
+<div class="lb" id="lb-first-aid-cpr"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/first-aid-cpr.jpg" alt="First Aid, CPR & AED" loading="lazy" decoding="async"><figcaption>First Aid, CPR & AED</figcaption></figure></div>
+<div class="lb" id="lb-ministry-first-aid"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/ministry-first-aid.jpg" alt="First Aid Programme" loading="lazy" decoding="async"><figcaption>First Aid Programme</figcaption></figure></div>
+<div class="lb" id="lb-aspire"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/aspire.jpg" alt="Aspire Leaders Program" loading="lazy" decoding="async"><figcaption>Aspire Leaders Program</figcaption></figure></div>
+<div class="lb" id="lb-verizon-edx"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/verizon-edx.jpg" alt="Verizon Skill Forward Orientation" loading="lazy" decoding="async"><figcaption>Verizon Skill Forward Orientation</figcaption></figure></div>
+<div class="lb" id="lb-party-marketing"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/party-marketing.jpg" alt="Digital Marketing Essentials" loading="lazy" decoding="async"><figcaption>Digital Marketing Essentials</figcaption></figure></div>
+<div class="lb" id="lb-science-land-pox"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/science-land-pox.jpg" alt="Applied Entrepreneurship & Design Thinking" loading="lazy" decoding="async"><figcaption>Applied Entrepreneurship & Design Thinking</figcaption></figure></div>
+<div class="lb" id="lb-egbank"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/egbank.jpg" alt="Financial Literacy & Entrepreneurship" loading="lazy" decoding="async"><figcaption>Financial Literacy & Entrepreneurship</figcaption></figure></div>
+<div class="lb" id="lb-innovegypt"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/innovegypt.jpg" alt="Innovation & Entrepreneurship" loading="lazy" decoding="async"><figcaption>Innovation & Entrepreneurship</figcaption></figure></div>
+<div class="lb" id="lb-udemy-brand-growth"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/udemy-brand-growth.jpg" alt="From Unknown to Popular" loading="lazy" decoding="async"><figcaption>From Unknown to Popular</figcaption></figure></div>
 
 <footer class="site-foot">
   <div class="wrap foot-inner">
@@ -593,8 +1013,5 @@
     <figcaption id="lbCap"></figcaption>
   </figure>
 </div>
-
-<script src="assets/render.js"></script>
-  <script src="assets/motion.js" defer></script>
 </body>
 </html>
