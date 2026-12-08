@@ -90,7 +90,7 @@
     "customer-experience": {
       "title": "Customer Experience and Support Systems",
       "headline": "Customer Experience & Support Operations | Response Playbooks & Escalation | SLA Design | Team Supervision",
-      "summary": "I build the systems behind fast, consistent customer answers: response playbooks, escalation paths, SLA targets and the reporting that shows whether they hold. I have run support as a team lead over ten people, as a single agent for enterprise accounts, and as the owner of digital customer experience for a multi-branch restaurant group, where I turned hundreds of complaints into a documented diagnostic for management.",
+      "summary": "Built the systems behind fast, consistent customer answers: response playbooks, escalation paths, SLA targets and the reporting that shows whether they hold. Ran support as a team lead over ten people, as an agent for enterprise accounts, and as the owner of digital customer experience for a multi-branch restaurant group, where I turned hundreds of complaints into a documented diagnostic for management.",
       "core": [
         "Held sub-15-minute response times across social channels for a multi-branch restaurant group (Pizza Bob, Al-Andalus Seafood)",
         "Supervised a 10-person support team across phone, WhatsApp and social media, covering 700+ monthly interactions",
@@ -105,12 +105,10 @@
           "org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood",
           "when": "Nov 2025 - Jul 2026",
           "points": [
-            "Standardised response workflows and escalation procedures so complaints were resolved the same way every time, in the brand's voice.",
+            "Standardised response workflows, escalation paths and SLA targets so complaints were resolved the same way every time, in the brand's voice, and response times were measured rather than assumed.",
             "Analysed hundreds of customer complaints as a dataset, documented eleven operational gaps, and presented the findings and a proposed fix for each to management.",
             "Handled high-priority escalations and public communications, protecting client retention and brand reputation in the comment section.",
-            "Held sub-15-minute response times across social channels for a multi-branch restaurant group.",
-            "Designed the SLA targets and the quality monitoring behind them, so response times were measured rather than assumed.",
-            "Trained and briefed the moderators answering in the brand's voice, and reviewed the replies that went out."
+            "Held sub-15-minute response times across social channels for a multi-branch restaurant group, and trained the moderators answering in the brand's voice."
           ]
         },
         {
@@ -118,8 +116,7 @@
           "org": "Interior Zone Academy, Cairo",
           "when": "Aug 2025 - Nov 2025",
           "points": [
-            "Supported 120+ clients a day over chat and calls, resolving platform access issues and booking consultation sessions.",
-            "Registered and segmented clients in Funnels Fusion CRM, tracking learning progress so each one landed in the right programme."
+            "Supported 120+ clients a day over chat and calls, resolving platform access issues, booking consultation sessions, and tracking each one in Funnels Fusion CRM so they landed in the right programme."
           ]
         },
         {
@@ -127,9 +124,8 @@
           "org": "Qpol Fawry, Cairo",
           "when": "Jun 2025 - Aug 2025",
           "points": [
-            "Supervised a 10-person support team across phone, WhatsApp and social media, covering 700+ monthly interactions and the service quality KPIs behind them.",
-            "Distributed daily tasks and personally resolved 150+ scheduling and application cases a month.",
-            "Ran service quality checks on the team's replies and fed the recurring failures back into the playbook."
+            "Supervised a 10-person support team across phone, WhatsApp and social media, covering 700+ monthly interactions, and ran the quality checks that fed recurring failures back into the playbook.",
+            "Distributed daily tasks and personally resolved 150+ scheduling and application cases a month."
           ]
         },
         {
@@ -137,9 +133,8 @@
           "org": "Vodafone Egypt, Cairo",
           "when": "Jan 2025 - Jun 2025",
           "points": [
-            "Delivered tier-1 and tier-2 B2B support for enterprise accounts across technical, billing and service requests in a high-volume queue.",
-            "Logged and tracked every case in the CRM and ticketing workflow, keeping records accurate and SLA compliance visible.",
-            "Escalated and resolved B2B service issues end to end, keeping enterprise accounts informed until the case closed."
+            "Delivered and escalated tier-1 and tier-2 B2B support for enterprise accounts across technical, billing and service requests, keeping each account informed until the case closed.",
+            "Logged and tracked every case in the CRM and ticketing workflow, keeping records accurate and SLA compliance visible."
           ]
         }
       ],
@@ -149,7 +144,7 @@
     "social-media-moderation": {
       "title": "Social Media Moderation and Community",
       "headline": "Social Media Moderation & Community Management | Inbox and Comment Response | Reservations & Enquiries | De-escalation",
-      "summary": "I handle the inbox and the comment section in the brand's voice, and I treat both as a sales channel rather than a noticeboard: enquiries become reservations and orders, complaints get de-escalated in public, and what customers keep asking gets reported back monthly. I did this for a multi-branch restaurant group and for agency brands, and I have audited where a social presence was losing trust.",
+      "summary": "Run the inbox and the comment section in the brand's voice, and treat both as a sales channel rather than a noticeboard: enquiries become reservations and orders, complaints get de-escalated in public, and what customers keep asking gets reported back monthly. Did this for a multi-branch restaurant group and for agency brands, and audited where a social presence was losing trust.",
       "core": [
         "Daily moderation and response across Facebook, Instagram and WhatsApp for a multi-branch restaurant group",
         "Moderated the client's audience on @pizzabob.rest: 64,959 followers as of December 2026 (public Instagram data). This is the audience he handled, not his own following.",
@@ -175,12 +170,9 @@
           "when": "Nov 2025 - Jul 2026",
           "points": [
             "Moderated the client's audience on @pizzabob.rest, 64,959 followers as of December 2026 (public Instagram data), answering comments and direct messages in the brand voice.",
-            "Converted enquiries arriving in the inbox into reservations and delivered orders instead of leaving them to go cold.",
+            "Converted enquiries arriving in the inbox into reservations and delivered orders, and captured the leads that would otherwise have gone cold.",
             "De-escalated complaints in public comments and direct messages, protecting client retention and brand reputation.",
-            "Held sub-15-minute response times across Facebook, Instagram and WhatsApp for a multi-branch operation.",
-            "Reported monthly on what customers kept asking, so the same gaps stopped repeating.",
-            "Captured leads from the inbox and turned them into bookings instead of letting them sit unanswered.",
-            "Built the monthly insight report on what customers kept asking, and handed it to the client as a list of fixes."
+            "Held sub-15-minute response times across Facebook, Instagram and WhatsApp, and built the monthly report on what customers kept asking so the same gaps stopped repeating."
           ]
         },
         {
@@ -188,8 +180,7 @@
           "org": "2N Business Management, Cairo",
           "when": "Jan 2024 - Dec 2024",
           "points": [
-            "Planned and published social content aligned with brand voice guidelines.",
-            "Moderated real-time audience interactions during live campaigns.",
+            "Planned and published social content aligned with brand voice guidelines, and moderated real-time audience interactions during live campaigns.",
             "Answered comments and direct messages daily across Facebook, Instagram and WhatsApp."
           ]
         }
