@@ -14,115 +14,472 @@
     "title": "Abdelrhman Tamer Diab",
     "role": "E-commerce Operations Specialist",
     "lede": "I run the part of e-commerce customers never see and always feel: the catalog, the pricing, the shipping, and the handoff to the person answering their message.",
-    "note": "Tap the number to open WhatsApp directly. Replies within a few hours, Cairo time."
+    "note": "Tap the number to open WhatsApp directly. Replies within a few hours, Cairo time.",
+    "photo": "assets/profile.jpg"
   },
   "stats": [
-    { "value": "AED 30 → 15", "label": "UAE domestic shipping rate negotiated per shipment, contract ready to sign" },
-    { "value": "13", "label": "Last-mile and fulfilment carriers benchmarked across the UAE and Saudi Arabia" },
-    { "value": "10,000+", "label": "Delegates at the Global Entrepreneurship Festival 2026, where I led festival operations" },
-    { "value": "40,000", "label": "Subscriptions delivered by the 15-person team I led over one six-month cycle" },
-    { "value": "3,700+", "label": "Individual subscriptions secured through campaigns and direct outreach" },
-    { "value": "< 15 min", "label": "Response time held across social channels for a multi-branch restaurant group" }
+    {
+      "value": "AED 30 → 15",
+      "label": "UAE domestic shipping rate negotiated per shipment, contract ready to sign"
+    },
+    {
+      "value": "13",
+      "label": "Last-mile and fulfilment carriers benchmarked across the UAE and Saudi Arabia"
+    },
+    {
+      "value": "10,000+",
+      "label": "Delegates at the Global Entrepreneurship Festival 2026, where I led festival operations"
+    },
+    {
+      "value": "40,000",
+      "label": "Subscriptions delivered by the 15-person team I led over one six-month cycle"
+    },
+    {
+      "value": "3,700+",
+      "label": "Individual subscriptions secured through campaigns and direct outreach"
+    },
+    {
+      "value": "< 15 min",
+      "label": "Response time held across social channels for a multi-branch restaurant group"
+    }
   ],
   "about": {
     "heading": "Operations is where the money quietly leaks. I am the person who plugs it.",
     "intro": "I am an e-commerce operations specialist based in Cairo. My work sits in three places.",
     "blocks": [
-      { "label": "Store operations.", "text": "I run Shopify stores end to end: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that quietly drain a store, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping." },
-      { "label": "Logistics and negotiation.", "text": "I benchmarked 13 last-mile and fulfilment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract ready to sign. I also ran supplier and distributor sourcing across both markets." },
-      { "label": "Customer experience and events.", "text": "Before e-commerce I was on the front line, as support team lead at Qpol Fawry and on enterprise accounts at Vodafone Egypt. In parallel I run event operations, most recently as Team Leader for festival management, operations and coordination at the Global Entrepreneurship Festival 2026." }
+      {
+        "label": "Store operations.",
+        "text": "I run Shopify stores end to end: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that quietly drain a store, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping."
+      },
+      {
+        "label": "Logistics and negotiation.",
+        "text": "I benchmarked 13 last-mile and fulfilment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract ready to sign. I also ran supplier and distributor sourcing across both markets."
+      },
+      {
+        "label": "Customer experience and events.",
+        "text": "Before e-commerce I was on the front line, as support team lead at Qpol Fawry and on enterprise accounts at Vodafone Egypt. In parallel I run event operations, most recently as Team Leader for festival management, operations and coordination at the Global Entrepreneurship Festival 2026."
+      }
     ],
     "closing": "What ties it together is that I am usually the person who owns the gap between operations, logistics and customer service. That gap is where orders turn into returns and where margin quietly disappears.",
     "facts": [
-      { "term": "Based in", "value": "Cairo, Egypt · works on-site, hybrid or remote" },
-      { "term": "Experience", "value": "2 years in e-commerce operations, 4+ years in events and content" },
-      { "term": "Markets", "value": "Egypt, UAE, Saudi Arabia" },
-      { "term": "Platforms", "value": "Shopify, Noon, Salla Pro" },
-      { "term": "Daily tools", "value": "Excel, Google Sheets, Freshdesk, HubSpot, Notion" },
-      { "term": "Languages", "value": "Arabic (native), English (B2, EF SET certified)" },
-      { "term": "Currently", "value": "Available for new work" }
+      {
+        "term": "Based in",
+        "value": "Cairo, Egypt · works on-site, hybrid or remote"
+      },
+      {
+        "term": "Experience",
+        "value": "2 years in e-commerce operations, 4+ years in events and content"
+      },
+      {
+        "term": "Markets",
+        "value": "Egypt, UAE, Saudi Arabia"
+      },
+      {
+        "term": "Platforms",
+        "value": "Shopify, Noon, Salla Pro"
+      },
+      {
+        "term": "Daily tools",
+        "value": "Excel, Google Sheets, Freshdesk, HubSpot, Notion"
+      },
+      {
+        "term": "Languages",
+        "value": "Arabic (native), English (B2, EF SET certified)"
+      },
+      {
+        "term": "Currently",
+        "value": "Available for new work"
+      }
     ]
   },
   "services": {
     "heading": "What I can take off your plate",
     "intro": "Hire me for a single project or on a monthly retainer. Each engagement below is work I have already done for a real store, brand or event.",
     "items": [
-      { "title": "Shopify store operations", "blurb": "Day-to-day running of your store, handled end to end.", "points": ["Product catalog, variants, pricing and inventory accuracy", "Product pages and listing optimisation", "Noon marketplace sheet kept in sync with the store", "Bot and fraudulent-order checks that stop stock loss"] },
-      { "title": "GCC market entry and logistics", "blurb": "Before you ship a single order into the Gulf, know what it costs and who carries it.", "points": ["Carrier benchmarking and shortlisting (UAE, KSA)", "Rate negotiation and contract preparation", "Fulfilment and last-mile setup research", "Supplier and distributor sourcing across both markets"] },
-      { "title": "Customer experience and support systems", "blurb": "Fast, consistent answers that protect the brand and the repeat order.", "points": ["Response playbooks, templates and escalation paths", "SLA design and quality monitoring", "Support team supervision and training", "CRM and ticketing workflows (Freshdesk, HubSpot)"] },
-      { "title": "Social media moderation and community", "blurb": "Your inbox and comments handled in your voice, with leads captured, not lost.", "points": ["Daily moderation across Facebook, Instagram and WhatsApp", "Reservations, orders and enquiries turned into conversions", "Complaint de-escalation and public response", "Monthly insight report on what customers keep asking"] },
-      { "title": "Event operations and on-ground coordination", "blurb": "Large events run on logistics, not luck.", "points": ["Full-cycle event logistics and venue coordination", "Registration systems and attendee flow", "Volunteer crews, VIP protocol and stakeholder handling", "Live crisis management across parallel tracks"] },
-      { "title": "Content, marketing and account coordination", "blurb": "Content that supports the operation instead of sitting beside it.", "points": ["Copywriting and editorial planning", "Campaign coordination and audience engagement", "Client onboarding and account communication", "AI-assisted research, reporting and outreach preparation"] }
+      {
+        "title": "Shopify store operations",
+        "blurb": "Day-to-day running of your store, handled end to end.",
+        "points": [
+          "Product catalog, variants, pricing and inventory accuracy",
+          "Product pages and listing optimisation",
+          "Noon marketplace sheet kept in sync with the store",
+          "Bot and fraudulent-order checks that stop stock loss"
+        ]
+      },
+      {
+        "title": "GCC market entry and logistics",
+        "blurb": "Before you ship a single order into the Gulf, know what it costs and who carries it.",
+        "points": [
+          "Carrier benchmarking and shortlisting (UAE, KSA)",
+          "Rate negotiation and contract preparation",
+          "Fulfilment and last-mile setup research",
+          "Supplier and distributor sourcing across both markets"
+        ]
+      },
+      {
+        "title": "Customer experience and support systems",
+        "blurb": "Fast, consistent answers that protect the brand and the repeat order.",
+        "points": [
+          "Response playbooks, templates and escalation paths",
+          "SLA design and quality monitoring",
+          "Support team supervision and training",
+          "CRM and ticketing workflows (Freshdesk, HubSpot)"
+        ]
+      },
+      {
+        "title": "Social media moderation and community",
+        "blurb": "Your inbox and comments handled in your voice, with leads captured, not lost.",
+        "points": [
+          "Daily moderation across Facebook, Instagram and WhatsApp",
+          "Reservations, orders and enquiries turned into conversions",
+          "Complaint de-escalation and public response",
+          "Monthly insight report on what customers keep asking"
+        ]
+      },
+      {
+        "title": "Event operations and on-ground coordination",
+        "blurb": "Large events run on logistics, not luck.",
+        "points": [
+          "Full-cycle event logistics and venue coordination",
+          "Registration systems and attendee flow",
+          "Volunteer crews, VIP protocol and stakeholder handling",
+          "Live crisis management across parallel tracks"
+        ]
+      },
+      {
+        "title": "Content, marketing and account coordination",
+        "blurb": "Content that supports the operation instead of sitting beside it.",
+        "points": [
+          "Copywriting and editorial planning",
+          "Campaign coordination and audience engagement",
+          "Client onboarding and account communication",
+          "AI-assisted research, reporting and outreach preparation"
+        ]
+      }
     ],
     "note": "Not sure which one you need? Send me a message on WhatsApp with what your store or event looks like, and I will tell you honestly whether I am the right person."
   },
   "work": {
     "heading": "What I have actually shipped",
     "items": [
-      { "tag": "Shopify · Egypt, UAE, Saudi Arabia", "title": "Joovley and GrinPure store operations", "text": "Ran daily store operations for two brands at 2N Agency: catalog management, listings, pricing, inventory, product page fixes, and the Noon sheet kept in sync with the store. Monitored for bot attacks and fraudulent orders and prepared the carrier and pricing comparison reports management used to make decisions.", "metric": "2 stores · 3 markets · daily operations" },
-      { "tag": "Logistics · UAE and KSA", "title": "GCC carrier benchmark and rate negotiation", "text": "Benchmarked 13 last-mile and fulfilment carriers, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment with the contract ready to sign. Ran supplier and distributor sourcing in both markets and evaluated Salla Pro against the current setup.", "metric": "13 carriers · 5 shortlisted · AED 30 → AED 15 negotiated" },
-      { "tag": "Customer experience · Multi-branch F&B", "title": "Pizza Bob and Al-Andalus Seafood", "text": "Owned digital customer experience and reservations for a multi-branch restaurant group. Built a moderator playbook that standardised replies, held a sub-15-minute response time, and turned conversations into table reservations and delivery orders.", "metric": "Sub-15-minute response · playbook adopted across branches" },
-      { "tag": "Event operations · Cairo", "title": "Global Entrepreneurship Festival 2026", "text": "Promoted from Vice Team Leader to Team Leader of festival management, operations and coordination for a summit hosting 10,000+ delegates and delegations from 70+ countries, with 12 concurrent tracks. Ran on-ground logistics, VIP protocol and live crisis management.", "metric": "10,000+ delegates · 70+ countries · 12 tracks" },
-      { "tag": "Sales operations · OBM Education", "title": "Subscription campaigns and team leadership", "text": "Coordinated digital campaigns and direct outreach that secured 3,700+ individual subscriptions, while leading a 15-person team through a six-month cycle that delivered 40,000 subscriptions. Also handled data organisation and support for the Universities section of the Taleb app.", "metric": "3,700+ individual · 40,000 team subscriptions" },
-      { "tag": "Content and community · Cairo", "title": "Radio Tahya Misr content committee", "text": "Assistant Manager and Head of the Content Creation Committee at Radio Tahya Misr, and a member of the organising and training committees with Tahya Misr Students Union since 2022. Earlier content and moderation work at 2N Agency covered Facebook and Instagram end to end.", "metric": "Since 2022 · content, moderation and community" }
+      {
+        "tag": "Pizza Bob · CX & PR · Nov 2025 – Jul 2026",
+        "title": "Strategic CX Diagnostic Report: 15 operational gaps, 75 solutions",
+        "text": "Turned hundreds of raw customer complaints into business data: 15 core operational gaps such as delivery delays and pricing versus value, and 75 data-driven solutions pitched to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.",
+        "metric": "15 gaps mapped · 75 solutions",
+        "feature": true
+      },
+      {
+        "tag": "Shopify · Egypt, UAE, Saudi Arabia",
+        "title": "Joovley and GrinPure store operations",
+        "text": "Ran daily store operations for two brands at 2N Agency: catalog management, listings, pricing, inventory, product page fixes, and the Noon sheet kept in sync with the store. Monitored for bot attacks and fraudulent orders and prepared the carrier and pricing comparison reports management used to make decisions.",
+        "metric": "2 stores · 3 markets · daily operations"
+      },
+      {
+        "tag": "Logistics · UAE and KSA",
+        "title": "GCC carrier benchmark and rate negotiation",
+        "text": "Benchmarked 13 last-mile and fulfilment carriers, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment with the contract ready to sign. Ran supplier and distributor sourcing in both markets and evaluated Salla Pro against the current setup.",
+        "metric": "13 carriers · 5 shortlisted · AED 30 → AED 15 negotiated"
+      },
+      {
+        "tag": "Customer experience · Multi-branch F&B",
+        "title": "Pizza Bob and Al-Andalus Seafood",
+        "text": "Owned digital customer experience and reservations for a multi-branch restaurant group. Built a moderator playbook that standardised replies, held a sub-15-minute response time, and turned conversations into table reservations and delivery orders.",
+        "metric": "Sub-15-minute response · playbook adopted across branches"
+      },
+      {
+        "tag": "Event operations · Cairo",
+        "title": "Global Entrepreneurship Festival 2026",
+        "text": "Promoted from Vice Team Leader to Team Leader of festival management, operations and coordination for a summit hosting 10,000+ delegates and delegations from 70+ countries, with 12 concurrent tracks. Ran on-ground logistics, VIP protocol and live crisis management.",
+        "metric": "10,000+ delegates · 70+ countries · 12 tracks"
+      },
+      {
+        "tag": "Sales operations · OBM Education",
+        "title": "Subscription campaigns and team leadership",
+        "text": "Coordinated digital campaigns and direct outreach that secured 3,700+ individual subscriptions, while leading a 15-person team through a six-month cycle that delivered 40,000 subscriptions. Also handled data organisation and support for the Universities section of the Taleb app.",
+        "metric": "3,700+ individual · 40,000 team subscriptions"
+      },
+      {
+        "tag": "Content and community · Cairo",
+        "title": "Radio Tahya Misr content committee",
+        "text": "Assistant Manager and Head of the Content Creation Committee at Radio Tahya Misr, and a member of the organising and training committees with Tahya Misr Students Union since 2022. Earlier content and moderation work at 2N Agency covered Facebook and Instagram end to end.",
+        "metric": "Since 2022 · content, moderation and community"
+      }
     ]
   },
   "experience": {
     "heading": "Where I have worked",
     "items": [
-      { "role": "E-commerce Operations Specialist", "when": "Dec 2025 – Dec 2026", "org": "2N Agency · Full-time · On-site, Cairo", "text": "Shopify store operations for Joovley and GrinPure across Egypt, UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from." },
-      { "role": "Team Leader — Festival Management, Operations & Coordination", "when": "Jan 2026 – Dec 2026", "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo", "text": "Promoted from Vice Team Leader. Directed on-ground operations for 10,000+ delegates from 70+ countries across 12 concurrent tracks, with VIP protocol and real-time crisis management." },
-      { "role": "Vice Team Leader — Event Management", "when": "Jan 2026 – Nov 2026", "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo", "text": "Co-directed operational planning and scheduling across the 12 tracks and managed on-ground volunteer crews and VIP logistics." },
-      { "role": "Social Media Moderator & Customer Experience Specialist", "when": "Jan 2026 – Jul 2026", "org": "Al-Andalus Seafood (Erabi Group) · Full-time · Remote", "text": "Front-line digital customer experience and moderation for a premium multi-branch seafood chain. Built the moderator playbook, held sub-15-minute response times and fed customer insights back to management." },
-      { "role": "CX Strategist & PR Specialist", "when": "Nov 2025 – Jul 2026", "org": "Pizza Bob (Erabi Group) · Full-time · Remote", "text": "Customer experience strategy and public relations for the brand: reputation, crisis de-escalation and operational feedback loops." },
-      { "role": "Customer Service & Success Guide", "when": "Aug 2025 – Nov 2025", "org": "Interior Zone Academy · Cairo", "text": "Supported 120+ clients daily by chat and phone, resolved platform access issues, booked consultations and segmented clients into programmes using Funnels Fusion CRM." },
-      { "role": "Customer Service Team Lead", "when": "Jun 2025 – Aug 2025", "org": "Qpol Fawry · Cairo", "text": "Supervised a 10-person support team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and resolving 150+ scheduling and application cases personally each month." },
-      { "role": "Customer Service Representative — Enterprise Accounts", "when": "Jan 2025 – Jun 2025", "org": "Vodafone Business (Vodafone Egypt) · On-site, Cairo", "text": "Tier-1 and tier-2 B2B support for enterprise clients across technical, billing and service requests, with CRM case management and SLA compliance." },
-      { "role": "Content Creator & Moderator", "when": "Jan 2024 – Dec 2024", "org": "2N Agency · Full-time · Hybrid, Cairo", "text": "Created, edited and scheduled content for Facebook and Instagram, moderated community interactions and supported campaign strategy with platform analytics." },
-      { "role": "Operations Team Member & Program Coordinator", "when": "Mar 2023 – May 2024", "org": "Science Land · Cairo", "text": "Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programmes." },
-      { "role": "Sales, Marketing & Data Coordinator", "when": "May 2022 – Feb 2026", "org": "OBM Education · Seasonal · Cairo", "text": "Campaign coordination and direct outreach that secured 3,700+ individual subscriptions, plus data and support operations for the Universities section of the Taleb app." },
-      { "role": "Event Organizer & Marketing Specialist", "when": "Jun 2022 – Present", "org": "Freelance & National Projects · Hybrid, Cairo", "text": "Independent project manager and marketing specialist on national events and campaigns with stakeholders including the Ministry of Youth, ALX and OBM: full-cycle logistics, venue coordination, registration systems, speaker and sponsor management, and post-event analysis." }
+      {
+        "role": "E-commerce Operations Specialist",
+        "when": "Dec 2025 – Dec 2026",
+        "org": "2N Agency · Full-time · On-site, Cairo",
+        "text": "Shopify store operations for Joovley and GrinPure across Egypt, UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from."
+      },
+      {
+        "role": "Team Leader — Festival Management, Operations & Coordination",
+        "when": "Jan 2026 – Dec 2026",
+        "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo",
+        "text": "Promoted from Vice Team Leader. Directed on-ground operations for 10,000+ delegates from 70+ countries across 12 concurrent tracks, with VIP protocol and real-time crisis management."
+      },
+      {
+        "role": "Vice Team Leader — Event Management",
+        "when": "Jan 2026 – Nov 2026",
+        "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo",
+        "text": "Co-directed operational planning and scheduling across the 12 tracks and managed on-ground volunteer crews and VIP logistics."
+      },
+      {
+        "role": "Social Media Moderator & Customer Experience Specialist",
+        "when": "Jan 2026 – Jul 2026",
+        "org": "Al-Andalus Seafood (Erabi Group) · Full-time · Remote",
+        "text": "Front-line digital customer experience and moderation for a premium multi-branch seafood chain. Built the moderator playbook, held sub-15-minute response times and fed customer insights back to management."
+      },
+      {
+        "role": "CX Strategist & PR Specialist",
+        "when": "Nov 2025 – Jul 2026",
+        "org": "Pizza Bob (Erabi Group) · Full-time · Remote",
+        "text": "Customer experience strategy and public relations for the brand: reputation, crisis de-escalation and operational feedback loops."
+      },
+      {
+        "role": "Customer Service & Success Guide",
+        "when": "Aug 2025 – Nov 2025",
+        "org": "Interior Zone Academy · Cairo",
+        "text": "Supported 120+ clients daily by chat and phone, resolved platform access issues, booked consultations and segmented clients into programmes using Funnels Fusion CRM."
+      },
+      {
+        "role": "Customer Service Team Lead",
+        "when": "Jun 2025 – Aug 2025",
+        "org": "Qpol Fawry · Cairo",
+        "text": "Supervised a 10-person support team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and resolving 150+ scheduling and application cases personally each month."
+      },
+      {
+        "role": "Customer Service Representative — Enterprise Accounts",
+        "when": "Jan 2025 – Jun 2025",
+        "org": "Vodafone Business (Vodafone Egypt) · On-site, Cairo",
+        "text": "Tier-1 and tier-2 B2B support for enterprise clients across technical, billing and service requests, with CRM case management and SLA compliance."
+      },
+      {
+        "role": "Content Creator & Moderator",
+        "when": "Jan 2024 – Dec 2024",
+        "org": "2N Agency · Full-time · Hybrid, Cairo",
+        "text": "Created, edited and scheduled content for Facebook and Instagram, moderated community interactions and supported campaign strategy with platform analytics."
+      },
+      {
+        "role": "Operations Team Member & Program Coordinator",
+        "when": "Mar 2023 – May 2024",
+        "org": "Science Land · Cairo",
+        "text": "Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programmes."
+      },
+      {
+        "role": "Sales, Marketing & Data Coordinator",
+        "when": "May 2022 – Feb 2026",
+        "org": "OBM Education · Seasonal · Cairo",
+        "text": "Campaign coordination and direct outreach that secured 3,700+ individual subscriptions, plus data and support operations for the Universities section of the Taleb app."
+      },
+      {
+        "role": "Event Organizer & Marketing Specialist",
+        "when": "Jun 2022 – Present",
+        "org": "Freelance & National Projects · Hybrid, Cairo",
+        "text": "Independent project manager and marketing specialist on national events and campaigns with stakeholders including the Ministry of Youth, ALX and OBM: full-cycle logistics, venue coordination, registration systems, speaker and sponsor management, and post-event analysis."
+      }
     ]
   },
   "certificates": {
     "heading": "Every certificate, with the document itself",
     "intro": "Tap any certificate to open it full size.",
     "items": [
-      { "img": "assets/certs/alx-founder-academy.jpg", "title": "ALX Ventures Founder Academy", "detail": "6-week Deep Dive · Nov 2024 · ID PEzR6ypnL9" },
-      { "img": "assets/certs/ef-set.jpg", "title": "EF SET English Certificate", "detail": "B2 Upper Intermediate, 53/100 · Dec 2024" },
-      { "img": "assets/certs/ai-career-readiness.jpg", "title": "AI Career Readiness Training", "detail": "ASEAN Foundation · Nov 2026" },
-      { "img": "assets/certs/voltra-beyond.jpg", "title": "Voltra x Beyond Healthcare Hackathon", "detail": "Certificate of Appreciation · Oct 2026" },
-      { "img": "assets/certs/next-scholar-summit.jpg", "title": "Next Scholar Summit", "detail": "Volunteer · ScholarX x EU JEEL CONNECT · Jul 2026" },
-      { "img": "assets/certs/global-actors.jpg", "title": "Digital Leverage Masterclass", "detail": "Global Actors Network · Aug 2025" },
-      { "img": "assets/certs/design-mastery.jpg", "title": "Design Mastery Summit", "detail": "Interior Zone Academy · Jan 2025" },
-      { "img": "assets/certs/cairo-job-fair.jpg", "title": "Cairo Job Fair 2024", "detail": "Certificate of Appreciation" },
-      { "img": "assets/certs/explorex.jpg", "title": "ExploreX 2024 — Organizer", "detail": "OBM Education · 4th Edition" },
-      { "img": "assets/certs/gew-2023.jpg", "title": "Global Entrepreneurship Week 2023", "detail": "Certificate of Participation · Nov 2023" },
-      { "img": "assets/certs/nta-value.jpg", "title": "VALUE Programme", "detail": "National Training Academy · Aug 2023" },
-      { "img": "assets/certs/first-aid-cpr.jpg", "title": "First Aid, CPR & AED", "detail": "18-hour certified course" },
-      { "img": "assets/certs/ministry-first-aid.jpg", "title": "First Aid Programme", "detail": "FEKR Foundation for Training · 25 hours" }
+      {
+        "img": "assets/certs/alx-founder-academy.jpg",
+        "title": "ALX Ventures Founder Academy",
+        "detail": "6-week Deep Dive · Nov 2024 · ID PEzR6ypnL9",
+        "desc": "Six-week startup programme: lifecycle management, business development and scalable growth strategies."
+      },
+      {
+        "img": "assets/certs/ef-set.jpg",
+        "title": "EF SET English Certificate",
+        "detail": "B2 Upper Intermediate, 53/100 · Dec 2024"
+      },
+      {
+        "img": "assets/certs/ai-career-readiness.jpg",
+        "title": "AI Career Readiness Training",
+        "detail": "ASEAN Foundation · Nov 2026"
+      },
+      {
+        "img": "assets/certs/voltra-beyond.jpg",
+        "title": "Voltra x Beyond Healthcare Hackathon",
+        "detail": "Certificate of Appreciation · Oct 2026"
+      },
+      {
+        "img": "assets/certs/next-scholar-summit.jpg",
+        "title": "Next Scholar Summit",
+        "detail": "Volunteer · ScholarX x EU JEEL CONNECT · Jul 2026"
+      },
+      {
+        "img": "assets/certs/global-actors.jpg",
+        "title": "Digital Leverage Masterclass",
+        "detail": "Global Actors Network · Aug 2025"
+      },
+      {
+        "img": "assets/certs/design-mastery.jpg",
+        "title": "Design Mastery Summit",
+        "detail": "Interior Zone Academy · Jan 2025"
+      },
+      {
+        "img": "assets/certs/cairo-job-fair.jpg",
+        "title": "Cairo Job Fair 2024",
+        "detail": "Certificate of Appreciation"
+      },
+      {
+        "img": "assets/certs/explorex.jpg",
+        "title": "ExploreX 2024 — Organizer",
+        "detail": "OBM Education · 4th Edition"
+      },
+      {
+        "img": "assets/certs/gew-2023.jpg",
+        "title": "Global Entrepreneurship Week 2023",
+        "detail": "Certificate of Participation · Nov 2023",
+        "desc": "Entrepreneurial training from the AUC Center for Entrepreneurship and Innovation: strategic thinking, venture creation and modern business operations."
+      },
+      {
+        "img": "assets/certs/nta-value.jpg",
+        "title": "VALUE Programme",
+        "detail": "National Training Academy · Aug 2023",
+        "desc": "Selective leadership development programme by the National Training Academy: strategic communication, executive leadership and public administration."
+      },
+      {
+        "img": "assets/certs/first-aid-cpr.jpg",
+        "title": "First Aid, CPR & AED",
+        "detail": "18-hour certified course"
+      },
+      {
+        "img": "assets/certs/ministry-first-aid.jpg",
+        "title": "First Aid Programme",
+        "detail": "FEKR Foundation for Training · 25 hours"
+      },
+      {
+        "img": "assets/certs/aspire.jpg",
+        "title": "Aspire Leaders Program",
+        "detail": "Aspire Institute · Oct 2025",
+        "desc": "Forty hours of coursework on strategic communication, critical thinking and driving social impact inside a global community of young leaders."
+      },
+      {
+        "img": "assets/certs/verizon-edx.jpg",
+        "title": "Verizon Skill Forward Orientation",
+        "detail": "edX · Oct 2024 · ID d6e8ebdb",
+        "desc": "Professional orientation on digital readiness and personal branding: how modern digital workspaces run, and how to keep building skills continuously."
+      },
+      {
+        "img": "assets/certs/party-marketing.jpg",
+        "title": "Digital Marketing Essentials",
+        "detail": "Nation's Future Party · Jan 2024",
+        "desc": "Foundational training in digital marketing: social media principles, audience targeting, and the basics of running a digital campaign end to end."
+      },
+      {
+        "img": "assets/certs/science-land-pox.jpg",
+        "title": "Applied Entrepreneurship & Design Thinking",
+        "detail": "Science Land · Apr 2023",
+        "desc": "Applied programme in design thinking and practical problem solving, building project-based entrepreneurial solutions around real user needs."
+      },
+      {
+        "img": "assets/certs/egbank.jpg",
+        "title": "Financial Literacy & Entrepreneurship",
+        "detail": "EGBANK · May 2022",
+        "desc": "Intensive bootcamp on startup fundamentals and financial literacy: business planning and the basics of financial management for a new venture."
+      },
+      {
+        "img": "assets/certs/innovegypt.jpg",
+        "title": "Innovation & Entrepreneurship",
+        "detail": "ITIDA · Jul 2023 · ID C0385S23T1694",
+        "desc": "ITIDA programme on innovation management and entrepreneurial strategy: frameworks for tech-driven business concepts and how the local startup ecosystem works."
+      },
+      {
+        "img": "assets/certs/udemy-brand-growth.jpg",
+        "title": "From Unknown to Popular",
+        "detail": "Udemy · Dec 2024 · 1.5 hours",
+        "desc": "Course by Ahmed Hatem Eldib on brand growth: digital customer engagement, brand positioning and the tactics that lift online visibility. Certificate UC-2d1332ca-b259-429f-880b-bfa59d665d0f."
+      }
     ],
     "also": "Also completed: Aspire Leaders Program (Aspire Institute, Oct 2025, 40 hours) · Verizon Skill Forward Orientation (edX, Oct 2024) · From Unknown to Popular: Secrets to Explosive Brand Growth (Udemy, Oct 2024) · Digital Marketing Essentials (Jan 2024) · Global Entrepreneurship Week training (AUC Center for Entrepreneurship and Innovation, Oct 2023)."
   },
   "awards": {
     "heading": "Where the work was noticed",
     "items": [
-      { "when": "Nov 2026", "what": "Outstanding Operations & Coordination Contribution — Global Entrepreneurship Festival Board, for leading festival management, operations and coordination across the GEF 2026 summit." },
-      { "when": "Oct 2026", "what": "Certificate of Appreciation — Voltra x Beyond Healthcare Hackathon, for collaboration, problem-solving and meaningful use of AI on real healthcare challenges." },
-      { "when": "Jul 2026", "what": "Outstanding Volunteer Contribution — Next Scholar Summit, ScholarX and EU JEEL CONNECT." },
-      { "when": "Jun 2026", "what": "Certificate of Participation — Speak Up Arena, Egypt National Selection (EU MedBridge and Anna Lindh Foundation)." },
-      { "when": "Oct 2025", "what": "Aspire Engage LMS Test Pilot — one of the first global users to test and give feedback on Aspire Institute's learning platform." },
-      { "when": "2024 – 2025", "what": "Best Organizer (ExploreX '24–'25), Best Team Leader (Egypt Science and Technology Conference 2024) and Top Logistics Team Leader (Build Your Future, 2023–2025)." },
-      { "when": "2023", "what": "2nd Place — Global Entrepreneurship Week competition, The American University in Cairo and the American Center Cairo." }
+      {
+        "when": "Nov 2026",
+        "what": "Outstanding Operations & Coordination Contribution — Global Entrepreneurship Festival Board, for leading festival management, operations and coordination across the GEF 2026 summit."
+      },
+      {
+        "when": "Oct 2026",
+        "what": "Certificate of Appreciation — Voltra x Beyond Healthcare Hackathon, for collaboration, problem-solving and meaningful use of AI on real healthcare challenges."
+      },
+      {
+        "when": "Jul 2026",
+        "what": "Outstanding Volunteer Contribution — Next Scholar Summit, ScholarX and EU JEEL CONNECT."
+      },
+      {
+        "when": "Jun 2026",
+        "what": "Certificate of Participation — Speak Up Arena, Egypt National Selection (EU MedBridge and Anna Lindh Foundation)."
+      },
+      {
+        "when": "Oct 2025",
+        "what": "Aspire Engage LMS Test Pilot — one of the first global users to test and give feedback on Aspire Institute's learning platform."
+      },
+      {
+        "when": "2024 – 2025",
+        "what": "Best Organizer (ExploreX '24–'25), Best Team Leader (Egypt Science and Technology Conference 2024) and Top Logistics Team Leader (Build Your Future, 2023–2025)."
+      },
+      {
+        "when": "2023",
+        "what": "2nd Place — Global Entrepreneurship Week competition, The American University in Cairo and the American Center Cairo."
+      }
     ]
   },
   "education": {
     "items": [
-      { "school": "Health Technical Institute, Cairo", "programme": "Higher National Diploma, Nursing Practice · in progress", "text": "Clinical training, patient care and healthcare management, alongside volunteer work at healthcare events and health awareness campaigns." },
-      { "school": "The American University in Cairo & American Center Cairo", "programme": "America 103: Language and Culture Program · 2023 – 2024", "text": "Delivered by the American Center Cairo (U.S. Embassy Cairo) with the AUC School of Continuing Education." }
+      {
+        "school": "Health Technical Institute, Cairo",
+        "programme": "Higher National Diploma, Nursing Practice · in progress",
+        "text": "Clinical training, patient care and healthcare management, alongside volunteer work at healthcare events and health awareness campaigns."
+      },
+      {
+        "school": "The American University in Cairo & American Center Cairo",
+        "programme": "America 103: Language and Culture Program · 2023 – 2024",
+        "text": "Delivered by the American Center Cairo (U.S. Embassy Cairo) with the AUC School of Continuing Education."
+      }
     ],
-    "skills": ["Shopify", "Noon", "Salla Pro", "Excel", "Google Sheets", "Freshdesk", "HubSpot", "Funnels Fusion CRM", "Google Workspace", "Microsoft Office", "Notion", "Trello", "Meta Business Suite", "WhatsApp Business", "Canva", "CapCut", "ChatGPT", "Gemini", "Claude"],
-    "strengths": ["Store operations", "Catalog & listing management", "Carrier negotiation", "Supplier sourcing", "Customer experience", "Team leadership", "Event operations", "Content creation", "Community moderation", "AI-assisted research"]
+    "skills": [
+      "Shopify",
+      "Noon",
+      "Salla Pro",
+      "Excel",
+      "Google Sheets",
+      "Freshdesk",
+      "HubSpot",
+      "Funnels Fusion CRM",
+      "Google Workspace",
+      "Microsoft Office",
+      "Notion",
+      "Trello",
+      "Meta Business Suite",
+      "WhatsApp Business",
+      "Canva",
+      "CapCut",
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ],
+    "strengths": [
+      "Store operations",
+      "Catalog & listing management",
+      "Carrier negotiation",
+      "Supplier sourcing",
+      "Customer experience",
+      "Team leadership",
+      "Event operations",
+      "Content creation",
+      "Community moderation",
+      "AI-assisted research"
+    ]
   },
   "contact": {
     "heading": "Tell me what you need done.",

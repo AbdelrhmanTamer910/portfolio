@@ -24,7 +24,8 @@
 
     var out = [];
 
-    out.push('<section class="hero"><div class="wrap hero-inner">');
+    out.push('<section class="hero" data-reveal><div class="wrap hero-inner">');
+    if (hero.photo) out.push('<div class="hero-avatar"><img src="' + esc(hero.photo) + '" alt="Portrait of ' + esc(hero.title || m.name) + '" width="168" height="168"></div>');
     out.push('<p class="kicker">' + esc(hero.kicker) + "</p>");
     out.push("<h1>" + esc(hero.title || m.name) + "</h1>");
     out.push('<p class="role">' + esc(hero.role || m.title) + "</p>");
@@ -77,12 +78,12 @@
     out.push('<p class="services-note">' + esc(services.note) + "</p>");
     out.push("</div></section>");
 
-    out.push('<section id="work" class="section"><div class="wrap">');
+    out.push('<section id="work" class="section" data-reveal><div class="wrap">');
     out.push('<p class="label">Selected work</p>');
     out.push("<h2>" + esc(work.heading) + "</h2>");
     out.push('<div class="work-grid">');
     (work.items || []).forEach(function (w) {
-      out.push('<article class="work-card"><p class="work-tag">' + esc(w.tag) + "</p><h3>" +
+      out.push('<article class="work-card' + (w.feature ? ' work-feature' : '') + '" data-reveal><p class="work-tag">' + esc(w.tag) + "</p><h3>" +
         esc(w.title) + "</h3><p>" + esc(w.text) + '</p><p class="work-metric">' + esc(w.metric) +
         "</p></article>");
     });
@@ -99,7 +100,7 @@
     });
     out.push("</ol></div></section>");
 
-    out.push('<section id="certificates" class="section"><div class="wrap">');
+    out.push('<section id="certificates" class="section" data-reveal><div class="wrap">');
     out.push('<p class="label">Certificates</p>');
     out.push("<h2>" + esc(certs.heading) + "</h2>");
     out.push('<p class="section-intro">' + esc(certs.intro) + "</p>");
@@ -108,7 +109,7 @@
       out.push('<button class="cert" type="button" data-full="' + esc(k.img) + '" data-title="' +
         esc(k.title + " — " + k.detail) + '"><img src="' + esc(k.img) + '" alt="' + esc(k.title) +
         ' certificate" loading="lazy"><span class="cert-body"><strong>' + esc(k.title) +
-        "</strong><span>" + esc(k.detail) + "</span></span></button>");
+        "</strong><span>" + esc(k.detail) + "</span></span>" + (k.desc ? '<p class="cert-desc">' + esc(k.desc) + '</p>' : '') + "</button>");
     });
     out.push("</div>");
     out.push('<p class="also">' + esc(certs.also) + "</p>");
@@ -215,6 +216,7 @@
           var main = document.getElementById("main");
           if (main) {
             main.innerHTML = render(data);
+            if (window.instinctReveal) window.instinctReveal();
             if (data.meta.name) {
               document.title = data.meta.name + " — " + (data.meta.title || "Portfolio");
             }
