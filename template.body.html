@@ -6,13 +6,15 @@
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
-    <details class="nav-m">
-      <summary aria-label="Open menu">Menu</summary>
-      <nav aria-label="Sections (mobile)">
+    <div class="nav-m">
+      <input type="checkbox" id="nav-m-toggle" class="nav-m-input" aria-label="Open menu">
+      <label class="nav-m-btn nav-m-open" for="nav-m-toggle">Menu</label>
+      <label class="nav-m-btn nav-m-shut" for="nav-m-toggle">Close</label>
+      <nav class="nav-m-panel" aria-label="Sections (mobile)">
         <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
-        <a href="#top" class="nav-m-close" onclick="this.closest('details').open=false;return false">Close menu</a>
+        <label class="nav-m-close" for="nav-m-toggle">Close menu</label>
       </nav>
-    </details>
+    </div>
   </div>
 </header>
 
@@ -171,7 +173,8 @@
 
         </div>
       </div>
-      <p class="services-note">Not sure which one? <a href="{{meta.whatsapp}}" target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a> and I will tell you honestly.</p>
+      <p class="services-note">Not sure which one? Message me and I will tell you honestly.</p>
+      <p class="services-note-cta"><a class="btn btn-primary" href="{{meta.whatsapp}}" target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a></p>
     </div>
   </section>
 
@@ -360,11 +363,19 @@
 
 <script>
 (function () {
-  var m = document.querySelector('.nav-m');
-  if (m) {
-    var sum = m.querySelector('summary');
-    m.addEventListener('toggle', function () {
-      sum.setAttribute('aria-label', m.open ? 'Close menu' : 'Open menu');
+  var t = document.getElementById('nav-m-toggle');
+  if (t) {
+    var panel = document.querySelector('.nav-m-panel');
+    function sync() { t.setAttribute('aria-label', t.checked ? 'Close menu' : 'Open menu'); }
+    t.addEventListener('change', sync);
+    sync();
+    if (panel) {
+      panel.addEventListener('click', function (e) {
+        if (e.target.closest('a')) { t.checked = false; sync(); }
+      });
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && t.checked) { t.checked = false; sync(); }
     });
   }
   function focusOverlay() {

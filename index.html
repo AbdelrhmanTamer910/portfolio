@@ -462,14 +462,22 @@ details.cardx[open]>summary{border-bottom:1px solid rgba(20,24,28,.08)}
 #svc-7:checked~.panels>#p-7{display:block}
 #svc-8:checked~.panels>#p-8{display:block}
 
+.services-note-cta{margin-top:14px}
+.services-note-cta .btn{width:100%}
+@media (min-width:560px){.services-note-cta .btn{width:auto}}
 .nav-m{display:block;margin-left:auto;position:relative}
-.nav-m>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#f4efe6;font-size:.82rem;font-weight:600}
-.nav-m>summary::-webkit-details-marker{display:none}
-.nav-m nav{position:fixed;right:12px;left:12px;top:62px;max-height:calc(100vh - 76px);overflow:auto;background:#14181c;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:8px;display:grid;gap:2px;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.nav-m nav a{color:#f4efe6;text-decoration:none;padding:11px 12px;border-radius:9px;font-size:.92rem}
-.nav-m nav a:hover{background:rgba(255,255,255,.08)}
-.nav-m-close{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:4px;border-top:1px solid rgba(255,255,255,.12);color:#cdd4da;font-size:.92rem;text-decoration:none}
+.nav-m-input{position:absolute;width:1px;height:1px;opacity:0;margin:0;pointer-events:none}
+.nav-m-btn{cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#f4efe6;font-size:.82rem;font-weight:600;min-height:44px}
+.nav-m-shut{display:none}
+.nav-m-input:checked~.nav-m-open{display:none}
+.nav-m-input:checked~.nav-m-shut{display:inline-flex}
+.nav-m-panel{position:fixed;right:12px;left:12px;top:62px;max-height:calc(100vh - 76px);overflow:auto;background:#14181c;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:8px;display:none;gap:2px;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.nav-m-input:checked~.nav-m-panel{display:grid}
+.nav-m-panel a{color:#f4efe6;text-decoration:none;padding:11px 12px;border-radius:9px;font-size:.92rem}
+.nav-m-panel a:hover{background:rgba(255,255,255,.08)}
+.nav-m-close{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:4px;border-top:1px solid rgba(255,255,255,.12);color:#cdd4da;font-size:.92rem;cursor:pointer}
 .nav-m-close:hover{background:rgba(255,255,255,.08)}
+.nav-m-input:focus-visible~.nav-m-btn{outline:3px solid #c2410c;outline-offset:3px}
 @media (min-width:900px){.nav-m{display:none}}
 
 /* ---- readable defaults: bigger text, 44px targets, AA contrast, clear focus ---- */
@@ -488,8 +496,8 @@ details.cardx>summary .m{color:#a33b09}
 a.cert{min-height:44px}
 a.cert strong{font-size:1rem}
 .lb-close{width:48px;height:48px;display:flex;align-items:center;justify-content:center;font-size:38px;background:rgba(0,0,0,.45);border-radius:50%}
-.nav-m>summary{min-height:44px;padding:10px 14px;font-size:.95rem;border-color:rgba(255,255,255,.45)}
-.nav-m nav a{min-height:48px;display:flex;align-items:center;font-size:1rem}
+.nav-m-btn{min-height:44px;padding:10px 14px;font-size:.95rem;border-color:rgba(255,255,255,.45)}
+.nav-m-panel a{min-height:48px;display:flex;align-items:center;font-size:1rem}
 .nav a{font-size:.98rem}
 a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-visible,.btn:focus-visible{outline:3px solid #c2410c;outline-offset:3px;border-radius:6px}
 .btn:active,.tabs label:active,details.cardx>summary:active,a.cert:active{transform:translateY(1px)}
@@ -536,13 +544,15 @@ footer a:hover{color:#fff}
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
-    <details class="nav-m">
-      <summary aria-label="Open menu">Menu</summary>
-      <nav aria-label="Sections (mobile)">
+    <div class="nav-m">
+      <input type="checkbox" id="nav-m-toggle" class="nav-m-input" aria-label="Open menu">
+      <label class="nav-m-btn nav-m-open" for="nav-m-toggle">Menu</label>
+      <label class="nav-m-btn nav-m-shut" for="nav-m-toggle">Close</label>
+      <nav class="nav-m-panel" aria-label="Sections (mobile)">
         <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
-        <a href="#top" class="nav-m-close" onclick="this.closest('details').open=false;return false">Close menu</a>
+        <label class="nav-m-close" for="nav-m-toggle">Close menu</label>
       </nav>
-    </details>
+    </div>
   </div>
 </header>
 
@@ -701,7 +711,8 @@ footer a:hover{color:#fff}
 
         </div>
       </div>
-      <p class="services-note">Not sure which one? <a href="https://wa.me/201044615914" target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a> and I will tell you honestly.</p>
+      <p class="services-note">Not sure which one? Message me and I will tell you honestly.</p>
+      <p class="services-note-cta"><a class="btn btn-primary" href="https://wa.me/201044615914" target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a></p>
     </div>
   </section>
 
@@ -890,11 +901,19 @@ footer a:hover{color:#fff}
 
 <script>
 (function () {
-  var m = document.querySelector('.nav-m');
-  if (m) {
-    var sum = m.querySelector('summary');
-    m.addEventListener('toggle', function () {
-      sum.setAttribute('aria-label', m.open ? 'Close menu' : 'Open menu');
+  var t = document.getElementById('nav-m-toggle');
+  if (t) {
+    var panel = document.querySelector('.nav-m-panel');
+    function sync() { t.setAttribute('aria-label', t.checked ? 'Close menu' : 'Open menu'); }
+    t.addEventListener('change', sync);
+    sync();
+    if (panel) {
+      panel.addEventListener('click', function (e) {
+        if (e.target.closest('a')) { t.checked = false; sync(); }
+      });
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && t.checked) { t.checked = false; sync(); }
     });
   }
   function focusOverlay() {
