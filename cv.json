@@ -27,34 +27,38 @@
       ],
       "roles": [
         {
+          "role": "E-commerce Operations Specialist",
           "org": "2N Business Management (2N Agency), Cairo",
           "when": "Dec 2025 - Dec 2026",
-          "role": "E-commerce Operations Specialist",
           "points": [
-            "Works at a floor of at least 500 SKUs a day across adding new products and full product editing.",
-            "Administer daily Shopify store operations, catalog management, inventory updates and product page optimisation for Joovley and GrinPure.",
-            "Implemented bot and fraudulent-order risk mitigation, and run comparative evaluations (Salla Pro vs Shopify, carrier options) using Excel and Google Sheets."
+            "Created new products and edited existing ones in full at a floor of 500 SKUs a day.",
+            "Administered daily Shopify operations for Joovley and GrinPure across Egypt, the UAE and Saudi Arabia: catalog and variant structure, pricing updates, inventory accuracy and product page optimisation.",
+            "Kept the Noon marketplace sheet in sync with the Shopify store, so listings and stock did not drift between the two channels.",
+            "Audited product listings against platform standards and rebuilt the pages that were losing conversion, working from listing data rather than guesswork.",
+            "Implemented bot and fraudulent-order checks that stopped stock loss and return shipping before it reached the warehouse.",
+            "Benchmarked Salla Pro against the current store setup and compared carrier options in Excel and Google Sheets, then handed management the comparison it needed to decide.",
+            "Negotiated the UAE same-day domestic shipping rate from AED 30 to AED 15 per shipment, with the contract ready to sign."
           ]
         },
         {
+          "role": "Customer-Facing Digital Channels & Reservations",
           "org": "Erabi Group, remote",
           "when": "Nov 2025 - Jul 2026",
-          "role": "Customer-Facing Digital Channels & Reservations",
           "points": [
-            "Managed digital customer inquiries and reservations for Pizza Bob and Al-Andalus Seafood, holding sub-15-minute response times."
+            "Handled digital customer inquiries and reservations for Pizza Bob and Al-Andalus Seafood, holding response times under 15 minutes across every channel."
           ]
         },
         {
+          "role": "Content Creator & Moderator",
           "org": "2N Business Management, Cairo",
           "when": "Jan 2024 - Dec 2024",
-          "role": "Content Creator & Moderator",
           "points": [
-            "Planned and published product and social content aligned with brand voice, and moderated live audience interactions."
+            "Wrote and published product and social content in the brand voice, and moderated live audience interactions as they happened."
           ]
         }
       ],
       "tools": "Shopify, Salla Pro, Noon, Microsoft Excel, Google Sheets, Meta Business Suite, WhatsApp Business, Canva, ChatGPT and Gemini for research and content workflows",
-      "skills": "Shopify store administration, product catalog and variant management, pricing and inventory accuracy, product page optimisation, listing audits, Noon marketplace sync, Salla Pro, bot and fraudulent-order checks, Excel and Google Sheets analysis, inventory management"
+      "skills": "Shopify store administration, product catalog and variant management, pricing and inventory accuracy, product page optimisation, listing audits, Noon marketplace sync, Salla Pro, bot and fraudulent-order checks, Excel and Google Sheets analysis, inventory management, conversion rate optimization, supply chain management"
     },
     "gcc-market-entry": {
       "title": "GCC Market Entry and Logistics",
@@ -97,45 +101,46 @@
       ],
       "roles": [
         {
+          "role": "Customer-Facing Digital Channels & Reservations",
           "org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood",
           "when": "Nov 2025 - Jul 2026",
-          "role": "Customer-Facing Digital Channels & Reservations",
           "points": [
-            "Applied standardised response workflows and escalation procedures to resolve complaints consistently while holding brand voice.",
-            "Analysed customer feedback and operational patterns to identify service and delivery gaps, and presented the findings to management.",
-            "Handled high-priority escalations and public communications to protect client retention and brand reputation."
+            "Standardised response workflows and escalation procedures so complaints were resolved the same way every time, in the brand's voice.",
+            "Analysed hundreds of customer complaints as a dataset, documented eleven operational gaps, and presented the findings and a proposed fix for each to management.",
+            "Handled high-priority escalations and public communications, protecting client retention and brand reputation in the comment section.",
+            "Held sub-15-minute response times across social channels for a multi-branch restaurant group."
           ]
         },
         {
+          "role": "Customer Service & Success Guide",
           "org": "Interior Zone Academy, Cairo",
           "when": "Aug 2025 - Nov 2025",
-          "role": "Customer Service & Success Guide",
           "points": [
-            "Supported 120+ clients daily via chat and calls, resolving platform access issues and booking consultation sessions.",
-            "Used Funnels Fusion CRM to register users, track learning progress and segment clients into suitable programs."
+            "Supported 120+ clients a day over chat and calls, resolving platform access issues and booking consultation sessions.",
+            "Registered and segmented clients in Funnels Fusion CRM, tracking learning progress so each one landed in the right programme."
           ]
         },
         {
+          "role": "Customer Service Team Lead",
           "org": "Qpol Fawry, Cairo",
           "when": "Jun 2025 - Aug 2025",
-          "role": "Customer Service Team Lead",
           "points": [
-            "Supervised a 10-person team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and service quality KPIs.",
-            "Managed daily task distribution and personally resolved 150+ monthly scheduling and application cases."
+            "Supervised a 10-person support team across phone, WhatsApp and social media, covering 700+ monthly interactions and the service quality KPIs behind them.",
+            "Distributed daily tasks and personally resolved 150+ scheduling and application cases a month."
           ]
         },
         {
+          "role": "Customer Service Representative, Enterprise Account",
           "org": "Vodafone Egypt, Cairo",
           "when": "Jan 2025 - Jun 2025",
-          "role": "Customer Service Representative, Enterprise Account",
           "points": [
-            "Delivered tier-1 and tier-2 B2B enterprise support across technical, billing and service requests in a high-volume environment.",
-            "Logged and tracked cases in CRM and ticketing workflows to keep records accurate and SLA compliance visible."
+            "Delivered tier-1 and tier-2 B2B support for enterprise accounts across technical, billing and service requests in a high-volume queue.",
+            "Logged and tracked every case in the CRM and ticketing workflow, keeping records accurate and SLA compliance visible."
           ]
         }
       ],
       "tools": "Freshdesk, HubSpot, Funnels Fusion CRM, WhatsApp Business, Meta Business Suite, Google Workspace, Microsoft Teams, Trello, Notion",
-      "skills": "Response playbooks, escalation design, SLA targets and reporting, quality monitoring, team supervision and training, CRM and ticketing (Freshdesk, HubSpot, Funnels Fusion), complaint de-escalation, Arabic and English"
+      "skills": "Response playbooks, escalation design, SLA targets and reporting, quality monitoring, team supervision and training, CRM and ticketing (Freshdesk, HubSpot, Funnels Fusion), complaint de-escalation, Arabic and English, customer satisfaction, customer retention, customer feedback analysis, customer support strategy"
     },
     "social-media-moderation": {
       "title": "Social Media Moderation and Community",
@@ -152,35 +157,38 @@
       ],
       "roles": [
         {
+          "role": "Assistant Manager & Head of Content Creation Committee",
           "org": "Radio Tahia Misr",
           "when": "Jun 2026 - Present",
-          "role": "Assistant Manager & Head of Content Creation Committee",
           "points": [
-            "Leads content creation for the station's committee."
+            "Directed content creation for the station's committee: the content calendar, editorial review and what actually gets published.",
+            "Measured the result rather than the output: 8 posts, 14,151 views in total, best single post at 4,157 views (own Meta export data)."
           ]
         },
         {
+          "role": "Customer-Facing Digital Channels & Reservations",
           "org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood",
           "when": "Nov 2025 - Jul 2026",
-          "role": "Customer-Facing Digital Channels & Reservations",
           "points": [
-            "Moderated the client's audience on @pizzabob.rest, 64,959 followers as of December 2026 (public Instagram data).",
-            "Managed digital customer inquiries and reservations across social platforms for a multi-branch operation, holding sub-15-minute response times.",
-            "Handled high-priority customer escalations and public communications to protect client retention and brand reputation."
+            "Moderated the client's audience on @pizzabob.rest, 64,959 followers as of December 2026 (public Instagram data), answering comments and direct messages in the brand voice.",
+            "Converted enquiries arriving in the inbox into reservations and delivered orders instead of leaving them to go cold.",
+            "De-escalated complaints in public comments and direct messages, protecting client retention and brand reputation.",
+            "Held sub-15-minute response times across Facebook, Instagram and WhatsApp for a multi-branch operation.",
+            "Reported monthly on what customers kept asking, so the same gaps stopped repeating."
           ]
         },
         {
+          "role": "Content Creator & Moderator",
           "org": "2N Business Management, Cairo",
           "when": "Jan 2024 - Dec 2024",
-          "role": "Content Creator & Moderator",
           "points": [
-            "Planned and published social media content aligned with brand voice guidelines.",
-            "Moderated real-time audience interactions."
+            "Planned and published social content aligned with brand voice guidelines.",
+            "Moderated real-time audience interactions during live campaigns."
           ]
         }
       ],
       "tools": "Meta Business Suite, WhatsApp Business, Canva, CapCut, ChatGPT and Gemini for content workflows",
-      "skills": "Community moderation, comment and inbox response, complaint de-escalation, reservations and enquiry conversion, brand voice, Meta Business Suite, WhatsApp Business, Canva, monthly insight reporting"
+      "skills": "Community moderation, comment and inbox response, complaint de-escalation, reservations and enquiry conversion, brand voice, Meta Business Suite, WhatsApp Business, Canva, monthly insight reporting, content calendar, analytics, engagement metrics, customer feedback analysis"
     },
     "event-operations": {
       "title": "Event Operations and On-ground Coordination",
@@ -197,34 +205,37 @@
       ],
       "roles": [
         {
+          "role": "Team Leader - Festival Management, Operations & Coordination",
           "org": "Global Entrepreneurship Festival 2026",
           "when": "Jan 2026 - Dec 2026",
-          "role": "Team Leader - Festival Management, Operations & Coordination",
           "points": [
-            "Led on-ground festival operations for a 10,000+ delegate event.",
-            "Received the Outstanding Operations & Coordination Contribution Award from the festival board.",
-            "Coordinated more than 40 volunteers across on-ground operations."
+            "Ran festival operations on the ground at the JW Marriott Cairo: 12 concurrent tracks, 200+ investors and delegations from 70+ countries.",
+            "Coordinated more than 40 volunteers across registration, attendee flow, VIP protocol and stakeholder handling.",
+            "Ran live crisis management across parallel tracks, reassigning crews and resolving clashes as they happened rather than afterwards.",
+            "Received the Outstanding Operations & Coordination Contribution Award from the festival board for leading festival management, operations and coordination."
           ]
         },
         {
+          "role": "Event Organizer, Volunteer Organizer",
           "org": "ExploreX / ScholarX",
           "when": "2024 - 2026",
-          "role": "Event Organizer, Volunteer Organizer",
           "points": [
-            "Organised ExploreX 2024 (4th edition) and volunteered as organizer at the ScholarX Next Scholar Summit."
+            "Organised ExploreX 2024 (4th edition) end to end, and volunteered as an organizer at the ScholarX Next Scholar Summit.",
+            "Won Best Organizer at ExploreX 2024 and 2025, Best Team Leader at the Egypt Science and Technology Conference 2024, and Top Logistics Team Leader at BYF 2023-2025."
           ]
         },
         {
+          "role": "Operations Team Member & Program Coordinator",
           "org": "Science Land, Cairo",
           "when": "Mar 2023 - May 2024",
-          "role": "Operations Team Member & Program Coordinator",
           "points": [
-            "Coordinated logistics, spreadsheet data management and operational support for educational initiatives including EISTF."
+            "Handled logistics, spreadsheet tracking and on-site operational support for educational initiatives including EISTF.",
+            "Supported programme coordination from logistics to on-site execution for science and technology events."
           ]
         }
       ],
       "tools": "Google Sheets, Microsoft Excel, Google Workspace, Microsoft Teams, Trello, Notion, Zoom",
-      "skills": "Event logistics, registration and attendee flow, volunteer crew coordination, VIP protocol, stakeholder handling, on-ground crisis management, spreadsheet tracking, project management"
+      "skills": "Event logistics, registration and attendee flow, volunteer crew coordination, VIP protocol, stakeholder handling, on-ground crisis management, spreadsheet tracking, project management, risk assessment, event marketing, vendor coordination"
     },
     "content-marketing": {
       "title": "Content, Marketing and Account Coordination",
