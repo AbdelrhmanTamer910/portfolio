@@ -552,6 +552,15 @@ dt{font-size:.85rem}
   a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-visible{outline:3px solid Highlight}
 }
 .lb img{background:#1b2128 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%231b2128'/%3E%3C/svg%3E") center/40px no-repeat;min-height:120px}
+
+.cardx-link{margin-top:14px}
+@media (max-width:520px){.chip{white-space:normal;overflow-wrap:anywhere}}
+@media print{
+  .site-head,.site-foot,.hero-actions,.nav,.tabs,.skip{display:none}
+  body{background:#fff;color:#000}
+  details.cardx>div{display:block!important}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#444}
+}
 </style>
 </head><a class="skip" href="#main">Skip to content</a>
 
@@ -739,7 +748,7 @@ dt{font-size:.85rem}
       <p class="label">Selected work</p>
       <h2>What I have actually shipped</h2>
 
-      <details class="cardx" open><summary><span class="t">Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each</span><span class="s">Pizza Bob · CX &amp; PR · Nov 2025 – Jul 2026</span><span class="m">11 documented gaps · fix plan per gap</span></summary><div class="cardx-body"><p>Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call centre customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.</p></div></details>
+      <details class="cardx" open><summary><span class="t">Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each</span><span class="s">Pizza Bob · CX &amp; PR · Nov 2025 – Jul 2026</span><span class="m">11 documented gaps · fix plan per gap</span></summary><div class="cardx-body"><p>Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call centre customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.</p><p class="cardx-link"><a class="btn" href="/pizza-bob/">Read the case study</a></p></div></details>
 
       <details class="cardx"><summary><span class="t">Joovley and GrinPure store operations</span><span class="s">Shopify · Egypt, UAE, Saudi Arabia</span><span class="m">2 stores · 3 markets · daily operations</span></summary><div class="cardx-body"><p>Ran daily store operations for two brands at 2N Agency: catalog management, listings, pricing, inventory, product page fixes, and the Noon sheet kept in sync with the store. Monitored for bot attacks and fraudulent orders and prepared the carrier and pricing comparison reports management used to make decisions.</p></div></details>
 

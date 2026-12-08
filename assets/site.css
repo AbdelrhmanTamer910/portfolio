@@ -527,3 +527,12 @@ dt{font-size:.85rem}
   a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-visible{outline:3px solid Highlight}
 }
 .lb img{background:#1b2128 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' fill='%231b2128'/%3E%3C/svg%3E") center/40px no-repeat;min-height:120px}
+
+.cardx-link{margin-top:14px}
+@media (max-width:520px){.chip{white-space:normal;overflow-wrap:anywhere}}
+@media print{
+  .site-head,.site-foot,.hero-actions,.nav,.tabs,.skip{display:none}
+  body{background:#fff;color:#000}
+  details.cardx>div{display:block!important}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;color:#444}
+}
