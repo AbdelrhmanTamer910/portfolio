@@ -368,8 +368,8 @@ p { margin: 0 0 1em; }
 }
 
 /* --- motion + portrait + certificate descriptions (added) --- */
-[data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
-[data-reveal].is-in{opacity:1;transform:none}
+.has-motion [data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.has-motion [data-reveal].is-in{opacity:1;transform:none}
 .hero-avatar{margin:0 0 18px}
 .hero-avatar img{width:168px;height:168px;border-radius:50%;object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.18);border:4px solid rgba(255,255,255,.85)}
 .hero-avatar img{transition:transform .5s ease,box-shadow .5s ease}
@@ -385,6 +385,6 @@ p { margin: 0 0 1em; }
 .btn{transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.16)}
 @media (prefers-reduced-motion: reduce){
-  [data-reveal]{opacity:1;transform:none;transition:none}
+  .has-motion [data-reveal]{opacity:1;transform:none;transition:none}
   .cert:hover,.work-card:hover,.card:hover,.btn:hover,.hero-avatar img:hover{transform:none}
 }
