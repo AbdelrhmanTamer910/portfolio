@@ -30,7 +30,16 @@ function lookup(obj, keyPath) {
 const sm = body.match(/<script>([\s\S]*?)<\/script>/);
 const jsHash = sm ? crypto.createHash('sha256').update(sm[1], 'utf8').digest('base64') : '';
 
-const html = (head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
+const withEach = (tpl) => tpl.replace(/\{\{#each ([^}]+)\}\}([\s\S]*?)\{\{\/each\}\}/g, (m, key, inner) => {
+  const arr = lookup(content, key.trim());
+  if (!Array.isArray(arr)) return '';
+  return arr.map((item) => inner.replace(/\{\{([^}]+)\}\}/g, (mm, k) => {
+    const v = lookup(item, k.trim());
+    return v === undefined || v === null ? '' : esc(v);
+  })).join('');
+});
+
+const html = withEach(head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
   if (key === 'CSS') return css;
   if (key === 'JS_HASH') return jsHash;
   if (key.startsWith('img:')) {

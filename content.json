@@ -484,5 +484,20 @@
   "contact": {
     "heading": "Tell me what you need done.",
     "lede": "The fastest way to reach me is WhatsApp. Send a line about your store, your market or your event and I will reply with what I would do and what it would take."
+  },
+  "caseStudies": {
+    "heading": "Case studies",
+    "intro": "Long-form work, written up properly: the problem, how I diagnosed it, and what I proposed. The first one is below; more will follow.",
+    "items": [
+      {
+        "tag": "Pizza Bob · Customer experience · March 2026",
+        "title": "Eleven documented operational gaps, and the plan proposed for each",
+        "summary": "Hundreds of raw customer complaints from a multi-branch pizza group, read as data instead of handled one at a time: the gap between the ads and what arrives, a call centre customers could not reach, three-hour deliveries against a forty-minute promise, cold food, dough and seafood quality, and public comments going unanswered.",
+        "method": "Method: complaints collected from every channel, repeats counted instead of reacted to, the promise compared with the delivery, then each gap written once with its evidence and the fix proposed to executive management.",
+        "metric": "11 documented gaps · fix plan per gap",
+        "href": "/pizza-bob/",
+        "cta": "Read the full case study"
+      }
+    ]
   }
 }

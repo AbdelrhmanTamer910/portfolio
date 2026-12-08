@@ -4,14 +4,14 @@
   <div class="wrap head-inner">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AD</span><span class="brand-text">{{meta.name}}</span></a>
     <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#case-studies">Case studies</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
     <div class="nav-m">
       <input type="checkbox" id="nav-m-toggle" class="nav-m-input" aria-label="Open menu">
       <label class="nav-m-btn nav-m-open" for="nav-m-toggle">Menu</label>
       <label class="nav-m-btn nav-m-shut" for="nav-m-toggle">Close</label>
       <nav class="nav-m-panel" aria-label="Sections (mobile)">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#case-studies">Case studies</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
         <label class="nav-m-close" for="nav-m-toggle">Close menu</label>
       </nav>
     </div>
@@ -233,6 +233,25 @@
 
     </div>
   </section>
+  <section class="sec" id="case-studies">
+    <div class="wrap">
+      <h2>{{caseStudies.heading}}</h2>
+      <p class="section-intro">{{caseStudies.intro}}</p>
+      <div class="case-list">
+        {{#each caseStudies.items}}
+        <article class="case-card">
+          <p class="case-tag">{{tag}}</p>
+          <h3>{{title}}</h3>
+          <p>{{summary}}</p>
+          <p class="case-method-line">{{method}}</p>
+          <p class="case-metric">{{metric}}</p>
+          <p class="case-cta-row"><a class="btn btn-primary" href="{{href}}">{{cta}}</a></p>
+        </article>
+        {{/each}}
+      </div>
+    </div>
+  </section>
+
 
 
   <section id="certificates" class="section">
