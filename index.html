@@ -579,10 +579,16 @@ dt{font-size:.85rem}
 
 #p-7 .svc-price strong{font-size:2.1rem;line-height:1.05;color:#0a3f34;letter-spacing:-.01em;display:inline-block;font-weight:800}
 #p-7 .svc-price s{font-size:1rem;color:#4b5563}
-#p-7 a.btn{background:#fff;color:#14181d;border:1px solid rgba(20,24,29,.3)}
-#p-7 a.btn.btn-primary{background:#14181d;color:#faf8f4;border-color:#14181d}
 #p-7 .svc-badge{display:inline-block;width:auto;color:#7a2d0c;background:#fbe6d8;padding:5px 12px;border-radius:999px}
 label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+
+/* buttons that sit on a light surface: the base .btn is styled for dark bands */
+.btn-light{background:#fff;color:var(--ink);border:1px solid rgba(20,24,29,.3);font-weight:600}
+.btn-light:hover{background:#f7f5f0;color:var(--ink);border-color:rgba(20,24,29,.45)}
+.btn-light:visited{color:var(--ink)}
+
+.case-cta .btn-primary{background:var(--ink);color:#fbf9f5;border-color:var(--ink)}
+.case-cta .btn-primary:hover{background:#2b333b;color:#fff}
 </style>
 </head><a class="skip" href="#main">Skip to content</a>
 
@@ -772,7 +778,7 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 <li>Delivered as a PDF you can send as it is</li>
 <li>Sample below: the CV I send for my own applications</li>
 </ul>
-<p class="svc-cv-btn"><a class="btn" href="/cv/cv-general.pdf" download>See the sample CV (PDF)</a></p>
+<p class="svc-cv-btn"><a class="btn btn-light" href="/cv/cv-general.pdf" download>See the sample CV (PDF)</a></p>
 <p class="svc-cv-btn"><a class="btn btn-primary" href="https://wa.me/201044615914" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></p>
 </div>
 
@@ -790,7 +796,7 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
       <p class="label">Selected work</p>
       <h2>What I have actually shipped</h2>
 
-      <details class="cardx" open><summary><span class="t">Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each</span><span class="s">Pizza Bob · CX &amp; PR · Dec 2025 – May 2026</span><span class="m">11 documented gaps · fix plan per gap</span></summary><div class="cardx-body"><p>Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call centre customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.</p><p class="cardx-link"><a class="btn" href="/pizza-bob/">Read the case study</a></p></div></details>
+      <details class="cardx" open><summary><span class="t">Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each</span><span class="s">Pizza Bob · CX &amp; PR · Dec 2025 – May 2026</span><span class="m">11 documented gaps · fix plan per gap</span></summary><div class="cardx-body"><p>Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call centre customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.</p><p class="cardx-link"><a class="btn btn-light" href="/pizza-bob/">Read the case study</a></p></div></details>
 
       <details class="cardx"><summary><span class="t">Joovley and GrinPure store operations</span><span class="s">Shopify · Egypt, UAE, Saudi Arabia</span><span class="m">2 stores · 3 markets · daily operations</span></summary><div class="cardx-body"><p>Ran daily store operations for two brands at 2N Agency: catalog management, listings, pricing, inventory, product page fixes, and the Noon sheet kept in sync with the store. Monitored for bot attacks and fraudulent orders and prepared the carrier and pricing comparison reports management used to make decisions.</p></div></details>
 
