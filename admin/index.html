@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit your website — Abdelrhman Tamer Diab</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    body { margin: 0; font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #faf8f4; color: #14181d; }
+    header { background: #10151a; color: #f5f2ec; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    header strong { font-size: 15px; font-weight: 600; }
+    header a { color: #9fb3ab; font-size: 13px; text-decoration: none; }
+    #who { font-size: 12px; color: #9fb3ab; }
+    .gate { max-width: 420px; margin: 12vh auto; padding: 0 20px; text-align: center; }
+    .gate h1 { font-size: 22px; margin: 0 0 8px; }
+    .gate p { color: #5f6a75; font-size: 14px; margin: 0 0 18px; }
+    .gate button { font: inherit; padding: 12px 20px; border-radius: 999px; border: 0; background: #0f5748; color: #fff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Edit your website</strong>
+    <span id="who"></span>
+    <a href="/">View the site &rarr;</a>
+  </header>
+
+  <div class="gate" id="gate">
+    <h1>Sign in to edit</h1>
+    <p>Log in with the email address that received the invitation. No password is stored on this site.</p>
+    <button type="button" id="login">Log in</button>
+  </div>
+
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script src="https://unpkg.com/decap-cms@^3.1.0/dist/decap-cms.js"></script>
+  <script>
+    (function () {
+      var gate = document.getElementById("gate");
+      var who = document.getElementById("who");
+      function ready(user) {
+        if (user) {
+          gate.style.display = "none";
+          who.textContent = user.email || "";
+        } else {
+          gate.style.display = "block";
+          who.textContent = "";
+        }
+      }
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", ready);
+        window.netlifyIdentity.on("login", function (u) { ready(u); window.netlifyIdentity.close(); });
+        window.netlifyIdentity.on("logout", function () { ready(null); });
+        document.getElementById("login").addEventListener("click", function () {
+          window.netlifyIdentity.open("login");
+        });
+      } else {
+        document.getElementById("login").textContent = "Not configured yet";
+      }
+    })();
+  </script>
+</body>
+</html>
