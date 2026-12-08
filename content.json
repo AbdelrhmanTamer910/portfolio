@@ -24,7 +24,7 @@
     },
     {
       "value": "13",
-      "label": "Last-mile and fulfilment carriers benchmarked across the UAE and Saudi Arabia"
+      "label": "Last-mile and fulfillment carriers benchmarked across the UAE and Saudi Arabia"
     },
     {
       "value": "10,000+",
@@ -53,7 +53,7 @@
       },
       {
         "label": "Logistics and negotiation.",
-        "text": "I benchmarked 13 last-mile and fulfilment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract ready to sign. I also ran supplier and distributor sourcing across both markets."
+        "text": "I benchmarked 13 last-mile and fulfillment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract ready to sign. I also ran supplier and distributor sourcing across both markets."
       },
       {
         "label": "Customer experience and events.",
@@ -112,7 +112,7 @@
         "points": [
           "Carrier benchmarking and shortlisting (UAE, KSA)",
           "Rate negotiation and contract preparation",
-          "Fulfilment and last-mile (final delivery) setup research",
+          "Fulfillment and last-mile (final delivery) setup research",
           "Supplier and distributor sourcing across both markets"
         ]
       },
@@ -193,7 +193,7 @@
       {
         "tag": "Logistics · UAE and KSA",
         "title": "GCC carrier benchmark and rate negotiation",
-        "text": "Benchmarked 13 last-mile and fulfilment carriers, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment with the contract ready to sign. Ran supplier and distributor sourcing in both markets and evaluated Salla Pro against the current setup.",
+        "text": "Benchmarked 13 last-mile and fulfillment carriers, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment with the contract ready to sign. Ran supplier and distributor sourcing in both markets and evaluated Salla Pro against the current setup.",
         "metric": "13 carriers · 5 shortlisted · AED 30 → AED 15 negotiated"
       },
       {
@@ -485,7 +485,7 @@
       "Operational Risk Management",
       "Supplier Sourcing",
       "Vendor Negotiation",
-      "Order Fulfilment",
+      "Order Fulfillment",
       "Product Catalog Management",
       "Logistics Management"
     ],
