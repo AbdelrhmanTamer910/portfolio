@@ -163,7 +163,7 @@
           "Written for the role and the market you are applying to",
           "One page, built from your real experience, with nothing invented",
           "Delivered as a PDF you can send as it is",
-          "Sample below: the CV I send for my own applications"
+          "Sample: the general CV I send for my own applications"
         ],
         "price": "350 EGP",
         "was": "600 EGP",
@@ -352,13 +352,13 @@
       {
         "img": "assets/certs/gew-2023.jpg",
         "title": "Global Entrepreneurship Week 2023",
-        "detail": "Certificate of Participation · Nov 2023",
+        "detail": "Certificate of Participation · Oct 2023",
         "desc": "Participated in specialized entrepreneurial training hosted by the AUC Center for Entrepreneurship and Innovation. The program emphasized strategic thinking, venture creation methodologies, and modern business operations."
       },
       {
         "img": "assets/certs/nta-value.jpg",
         "title": "VALUE Programme",
-        "detail": "National Training Academy · Aug 2023",
+        "detail": "National Training Academy · Jun 2023",
         "desc": "Graduated from a selective leadership development program by the National Training Academy. The curriculum focused on enhancing strategic communication, executive leadership skills, and public administration awareness."
       },
       {
@@ -410,11 +410,11 @@
       {
         "img": "assets/certs/udemy-brand-growth.jpg",
         "title": "From Unknown to Popular",
-        "detail": "Udemy · Dec 2024 · 1.5 hours",
+        "detail": "Udemy · Oct 2024 · 1.5 hours",
         "desc": "Completed a targeted course on brand growth strategies, covering digital customer engagement techniques, brand positioning, and actionable marketing tactics to increase online visibility."
       }
     ],
-    "also": "Also completed: Aspire Leaders Program (Aspire Institute, Oct 2025, 40 hours) · Verizon Skill Forward Orientation (edX, Oct 2024) · From Unknown to Popular: Secrets to Explosive Brand Growth (Udemy, Oct 2024) · Digital Marketing Essentials (Jan 2024) · Global Entrepreneurship Week training (AUC Center for Entrepreneurship and Innovation, Oct 2023)."
+    "also": ""
   },
   "awards": {
     "heading": "Where the work was noticed",
