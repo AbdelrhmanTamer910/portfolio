@@ -3,6 +3,7 @@
 // Pages CMS edits content.json; this script bakes the values into the single
 // self-contained page so a save in the editor changes what visitors see.
 const fs = require('fs');
+const crypto = require('crypto');
 const path = require('path');
 
 const root = __dirname;
@@ -26,8 +27,12 @@ function lookup(obj, keyPath) {
   }, obj);
 }
 
+const sm = body.match(/<script>([\s\S]*?)<\/script>/);
+const jsHash = sm ? crypto.createHash('sha256').update(sm[1], 'utf8').digest('base64') : '';
+
 const html = (head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
   if (key === 'CSS') return css;
+  if (key === 'JS_HASH') return jsHash;
   if (key.startsWith('img:')) {
     const file = path.join(root, key.slice(4));
     const mime = file.endsWith('.png') ? 'image/png' : 'image/jpeg';
@@ -38,4 +43,19 @@ const html = (head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
 });
 
 fs.writeFileSync(path.join(root, 'index.html'), html);
+
+// ---- case study page (no JavaScript at all) ----
+const casePath = path.join(root, 'template.case.html');
+if (fs.existsSync(casePath)) {
+  const caseTpl = fs.readFileSync(casePath, 'utf8');
+  const caseCss = fs.existsSync(path.join(root, 'assets/case.css'))
+    ? fs.readFileSync(path.join(root, 'assets/case.css'), 'utf8') : '';
+  const caseHtml = caseTpl.replace(/\{\{([^}]+)\}\}/g, (m, key) => {
+    if (key === 'CSS') return css + '\n' + caseCss;
+    const v = lookup(content, key);
+    return v === undefined || v === null ? '' : esc(v);
+  });
+  fs.mkdirSync(path.join(root, 'pizza-bob'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'pizza-bob/index.html'), caseHtml);
+}
 console.log('built index.html', html.length, 'bytes');
