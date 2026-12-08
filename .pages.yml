@@ -1,0 +1,92 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: site
+    label: Site content
+    type: file
+    path: content.json
+    fields:
+      - name: hero
+        label: Top of page
+        type: object
+        fields:
+          - {name: kicker, label: Kicker, type: string}
+          - {name: title, label: Name, type: string}
+          - {name: role, label: Role line, type: string}
+          - {name: lede, label: Intro paragraph, type: text}
+          - {name: photo, label: Profile photo, type: image}
+          - {name: note, label: Small note, type: string}
+      - name: about
+        label: About
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - name: paragraphs
+            label: Paragraphs
+            type: string
+            list: true
+      - name: services
+        label: Services
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: intro, label: Intro, type: text}
+          - name: items
+            label: Services
+            type: object
+            list: true
+            fields:
+              - {name: title, label: Title, type: string}
+              - {name: text, label: Text, type: text}
+              - {name: detail, label: Detail, type: string}
+      - name: work
+        label: Selected work
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - name: items
+            label: Projects
+            type: object
+            list: true
+            fields:
+              - {name: tag, label: Tag, type: string}
+              - {name: title, label: Title, type: string}
+              - {name: text, label: Text, type: text}
+              - {name: metric, label: Metric, type: string}
+      - name: experience
+        label: Experience
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - name: items
+            label: Roles
+            type: object
+            list: true
+            fields:
+              - {name: role, label: Role, type: string}
+              - {name: company, label: Company, type: string}
+              - {name: period, label: Period, type: string}
+              - {name: text, label: Text, type: text}
+      - name: certificates
+        label: Certificates
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: intro, label: Intro, type: string}
+          - name: items
+            label: Certificates
+            type: object
+            list: true
+            fields:
+              - {name: img, label: Image, type: image}
+              - {name: title, label: Title, type: string}
+              - {name: detail, label: Detail line, type: string}
+              - {name: desc, label: Description, type: text}
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - {name: heading, label: Heading, type: string}
+          - {name: text, label: Text, type: text}
