@@ -1,0 +1,51 @@
+{
+  "title": "General CV",
+  "headline": "E-commerce Operations Specialist | Shopify & GCC Expansion | PR, Partnerships & Negotiation | CX & Event Operations | Content & Account Coordination",
+  "summary": "E-commerce operations specialist with hands-on experience across Shopify store administration, GCC market expansion in the UAE and Saudi Arabia, shipping and supplier negotiation, customer experience leadership, large-scale event operations, and content and account coordination. Negotiated an EMX / Emirates Post rate from AED 30 to AED 15 per domestic shipment with a contract ready to sign, secured regional supplier sourcing partnerships in the UAE and KSA, and led support and sales operations including 3,700+ individual subscriptions and 40,000 team subscriptions at OBM Education. Uses AI research and AI-assisted content workflows to support execution and senior outreach.",
+  "core": [
+    "Daily Shopify store operations for Joovley and GrinPure across Egypt, the UAE and Saudi Arabia, at a floor of at least 500 SKUs a day across new product creation and full product editing",
+    "Benchmarked 13 last-mile and fulfilment carriers across the UAE and KSA, shortlisted 5, and negotiated the EMX / Emirates Post domestic rate from AED 30 to AED 15 per shipment",
+    "Held sub-15-minute response times across social channels for a multi-branch restaurant group, and turned hundreds of complaints into a documented eleven-gap diagnostic",
+    "Supervised a 10-person support team across phone, WhatsApp and social media, covering 700+ monthly interactions",
+    "Led festival operations at the Global Entrepreneurship Festival 2026 with 10,000+ delegates and more than 40 volunteers",
+    "Secured 3,700+ individual subscriptions through campaigns and outreach, and led a 15-person team to 40,000 subscriptions over a six-month cycle"
+  ],
+  "roles": [
+    {"org": "2N Business Management (2N Agency), Cairo", "when": "Dec 2025 - Dec 2026", "role": "E-commerce Operations Specialist", "points": [
+      "Administers daily Shopify store operations, catalog management, inventory updates and product page optimisation for Joovley and GrinPure, at a floor of at least 500 SKUs a day.",
+      "Negotiated EMX / Emirates Post rates from AED 30 to AED 15 per domestic shipment with a ready-to-sign contract, and secured regional supplier sourcing partnerships in the UAE and KSA.",
+      "Implemented bot and fraudulent-order risk mitigation, and runs comparative evaluations (Salla Pro vs Shopify, carrier options) in Excel and Google Sheets."
+    ]},
+    {"org": "Erabi Group (remote), Pizza Bob and Al-Andalus Seafood", "when": "Dec 2025 - May 2026", "role": "Customer-Facing Digital Channels & Reservations", "points": [
+      "Managed digital customer inquiries and reservations across social platforms for a multi-branch operation, holding sub-15-minute response times.",
+      "Analysed customer feedback and operational patterns to identify service and delivery gaps, and presented the findings to management.",
+      "Handled high-priority escalations and public communications to protect client retention and brand reputation."
+    ]},
+    {"org": "Interior Zone Academy, Cairo", "when": "Aug 2025 - Nov 2025", "role": "Customer Service & Success Guide", "points": [
+      "Supported 120+ clients daily via chat and calls, resolving platform access issues and booking consultation sessions.",
+      "Used Funnels Fusion CRM to register users, track learning progress and segment clients into suitable programs."
+    ]},
+    {"org": "Qpol Fawry, Cairo", "when": "Jun 2025 - Aug 2025", "role": "Customer Service Team Lead", "points": [
+      "Supervised a 10-person team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and service quality KPIs.",
+      "Managed daily task distribution and personally resolved 150+ monthly scheduling and application cases."
+    ]},
+    {"org": "Vodafone Egypt, Cairo", "when": "Jan 2025 - Jun 2025", "role": "Customer Service Representative, Enterprise Account", "points": [
+      "Delivered tier-1 and tier-2 B2B enterprise support across technical, billing and service requests in a high-volume environment.",
+      "Logged and tracked cases in CRM and ticketing workflows to maintain accurate records and SLA compliance."
+    ]},
+    {"org": "2N Business Management, Cairo", "when": "Jan 2024 - Dec 2024", "role": "Content Creator & Moderator", "points": [
+      "Planned and published social media content aligned with brand voice guidelines, and moderated real-time audience interactions."
+    ]},
+    {"org": "Science Land, Cairo", "when": "Mar 2023 - May 2024", "role": "Operations Team Member & Program Coordinator", "points": [
+      "Coordinated logistics, spreadsheet data management and operational support for educational initiatives including EISTF and the Applied Entrepreneurship & Design Thinking projects."
+    ]},
+    {"org": "OBM Education", "when": "May 2022 - Feb 2026 (seasonal)", "role": "Sales, Marketing & Data Coordinator", "points": [
+      "Drove digital campaign coordination and direct outreach securing 3,700+ individual subscriptions, and led a 15-person team to 40,000 subscriptions over a six-month cycle.",
+      "Managed data organisation, tracking and support operations for the Universities section of the Taleb App."
+    ]},
+    {"org": "Radio Tahia Misr", "when": "Jun 2026 - present", "role": "Assistant Manager & Head of Content Creation Committee", "points": [
+      "Leads content creation for the station's committee. Published content measured across May and June 2026: 8 posts, 14,151 views in total, best single post at 4,157 views."
+    ]}
+  ],
+  "tools": "Shopify, Salla Pro, Noon, Microsoft Excel, Google Sheets, Freshdesk, HubSpot, Funnels Fusion CRM, Google Workspace, Microsoft Office, Trello, Notion, Discord, Zoom, Microsoft Teams, Meta Business Suite, WhatsApp Business, Canva, CapCut, ChatGPT, Google Gemini, Instinct, Claude"
+}

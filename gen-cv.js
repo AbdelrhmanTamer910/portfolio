@@ -8,6 +8,10 @@ const { execFileSync } = require('child_process');
 
 const root = __dirname;
 const data = JSON.parse(fs.readFileSync(path.join(root, 'cv.json'), 'utf8'));
+const generalPath = path.join(root, 'cv-general.json');
+if (fs.existsSync(generalPath)) {
+  data.cvs['cv-general'] = JSON.parse(fs.readFileSync(generalPath, 'utf8'));
+}
 const outDir = path.join(root, 'cv');
 fs.mkdirSync(outDir, { recursive: true });
 
