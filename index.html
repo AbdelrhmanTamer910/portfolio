@@ -452,13 +452,13 @@ details.cardx[open]>summary{border-bottom:1px solid rgba(20,24,28,.08)}
 #svc-7:checked~.panels>#p-7{display:block}
 #svc-8:checked~.panels>#p-8{display:block}
 
-.nav-m{display:none}
+.nav-m{display:block;margin-left:auto}
 .nav-m>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#f4efe6;font-size:.82rem;font-weight:600}
 .nav-m>summary::-webkit-details-marker{display:none}
 .nav-m nav{position:absolute;right:16px;left:16px;top:64px;background:#14181c;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:8px;display:grid;gap:2px;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .nav-m nav a{color:#f4efe6;text-decoration:none;padding:11px 12px;border-radius:9px;font-size:.92rem}
 .nav-m nav a:hover{background:rgba(255,255,255,.08)}
-@media (max-width:899px){.nav{display:none}.nav-m{display:block}}
+@media (min-width:900px){.nav-m{display:none}}
 
 /* ---- readable defaults: bigger text, 44px targets, AA contrast, clear focus ---- */
 html{font-size:17px}
@@ -483,8 +483,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-visible,.
 .btn:active,.tabs label:active,details.cardx>summary:active,a.cert:active{transform:translateY(1px)}
 a{color:#a33b09}
 
-.hero-note{color:#cfd6d1;font-size:1rem;line-height:1.55}
+.hero-note{color:#eceae3;font-size:1.02rem;line-height:1.55;font-weight:500}
 .lb-desc{color:#e7e3da;font-size:.98rem;line-height:1.55;margin:10px auto 0;max-width:70ch;text-align:center}
+
+@media (max-width:899px){.nav{display:none}}
+.head-inner{display:flex;align-items:center;gap:12px}
 </style>
 </head><a class="skip" href="#main">Skip to content</a>
 
