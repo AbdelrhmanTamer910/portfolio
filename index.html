@@ -452,7 +452,7 @@ details.cardx[open]>summary{border-bottom:1px solid rgba(20,24,28,.08)}
 #svc-7:checked~.panels>#p-7{display:block}
 #svc-8:checked~.panels>#p-8{display:block}
 
-.nav-m{display:block;margin-left:auto}
+.nav-m{display:block;margin-left:auto;position:relative}
 .nav-m>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#f4efe6;font-size:.82rem;font-weight:600}
 .nav-m>summary::-webkit-details-marker{display:none}
 .nav-m nav{position:absolute;right:16px;left:16px;top:64px;background:#14181c;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:8px;display:grid;gap:2px;z-index:60;box-shadow:0 18px 40px rgba(0,0,0,.35)}
@@ -497,6 +497,12 @@ a{color:#a33b09}
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
+    <details class="nav-m">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav aria-label="Sections (mobile)">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+      </nav>
+    </details>
   </div>
 </header>
 
