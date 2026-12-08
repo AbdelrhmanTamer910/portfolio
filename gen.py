@@ -113,7 +113,7 @@ A('''  <section id="contact" class="section section-alt">
 ''')
 for it in d['certificates']['items']:
     slug=it['img'].split('/')[-1].replace('.jpg','')
-    A('<div class="lb" id="lb-%s"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/%s.jpg" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure></div>\n'%(slug,slug,it['title'],it['title']))
+    A('<div class="lb" id="lb-%s"><a class="lb-close" href="#certificates" aria-label="Close">&#215;</a><figure><img src="assets/certs/%s.jpg" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption><p class="lb-desc">%s</p></figure></div>\n'%(slug,slug,it['title'],it['title'],it.get('desc','')))
 A('''
 <footer class="site-foot">
   <div class="wrap foot-inner">
