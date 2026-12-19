@@ -23,7 +23,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <p class="kicker">{{hero.kicker}}</p>
-      <div class="hero-avatar"><img src="{{img:assets/profile.jpg}}" alt="Portrait of {{meta.name}}" width="168" height="168"></div>
+      <div class="hero-avatar"><picture><source srcset="assets/profile.webp" type="image/webp"><img src="assets/profile.jpg" alt="Portrait of {{meta.name}}" width="168" height="168" decoding="async" fetchpriority="high"></picture></div>
       <h1>{{hero.title}}</h1>
       <p class="role">{{hero.role}}</p>
       <p class="lede">{{hero.lede}}</p>
