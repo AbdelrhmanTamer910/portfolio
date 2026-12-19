@@ -34,6 +34,8 @@ const ld = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: content.meta.name,
+  alternateName: ['Abdelrhman Diab', 'Abdelrhman Tamer', 'Abdelrahman Diab',
+    'عبدالرحمن تامر دياب', 'عبدالرحمن دياب'],
   jobTitle: content.hero.role || 'E-commerce Operations Specialist',
   url: 'https://abdelrhman-diab.pages.dev/',
   image: 'https://abdelrhman-diab.pages.dev/assets/og.jpg',
