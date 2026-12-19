@@ -183,7 +183,7 @@
     "heading": "What I have actually shipped",
     "items": [
       {
-        "tag": "Pizza Bob · CX & PR · Nov 2025 – Jul 2026",
+        "tag": "Erabi Group · CX & PR · Nov 2025 – Jul 2026",
         "title": "Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each",
         "text": "Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call center customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.",
         "metric": "11 documented gaps · fix plan per gap",
@@ -191,7 +191,7 @@
       },
       {
         "tag": "Shopify · Egypt, UAE, Saudi Arabia",
-        "title": "Joovley and GrinPure store operations",
+        "title": "Two GCC and Egypt Shopify stores",
         "text": "Ran daily store operations for two brands at 2N Agency: catalog management, listings, pricing, inventory and product page fixes at a floor of 500 SKUs a day, with the Noon sheet kept in sync with the store. Monitored for bot attacks and fraudulent orders and prepared the carrier and pricing comparison reports management used to make decisions.",
         "metric": "2 stores · 3 markets · daily operations"
       },
@@ -203,7 +203,7 @@
       },
       {
         "tag": "Customer experience · Multi-branch F&B",
-        "title": "Pizza Bob and Al-Andalus Seafood",
+        "title": "Reservations and CX for a multi-branch F&B group",
         "text": "Owned digital customer experience and reservations for a multi-branch restaurant group. Built a moderator playbook that standardized replies, held a sub-15-minute response time, and turned conversations into table reservations and delivery orders.",
         "metric": "Sub-15-minute response · playbook adopted across branches"
       },
@@ -240,7 +240,7 @@
         "role": "E-commerce Operations Specialist",
         "when": "Dec 2025 – Dec 2026",
         "org": "2N Agency · Full-time · On-site, Cairo",
-        "text": "Shopify store operations for Joovley and GrinPure across Egypt, UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from."
+        "text": "Shopify store operations for two stores selling into Egypt, the UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from."
       },
       {
         "role": "Team Leader - Festival Management, Operations & Coordination",
@@ -255,16 +255,10 @@
         "text": "Co-directed the initial operational planning and scheduling across 12 concurrent tracks, laying the logistical foundation for the global summit. Managed on-ground volunteer crews and facilitated VIP logistics, consistently meeting high-pressure execution milestones that led to a direct promotion to Team Leader."
       },
       {
-        "role": "Social Media Moderator & Customer Experience Specialist",
-        "when": "Jan 2026 – Jul 2026",
-        "org": "Al-Andalus Seafood (Erabi Group) · Full-time · Remote",
-        "text": "Front-line digital customer experience and moderation for a premium multi-branch seafood chain. Built the moderator playbook, held sub-15-minute response times and fed customer insights back to management."
-      },
-      {
-        "role": "CX Strategist & PR Specialist",
+        "role": "CX Strategist & PR Specialist → Social Media Moderator & CX Specialist",
         "when": "Nov 2025 – Jul 2026",
-        "org": "Pizza Bob (Erabi Group) · Full-time · Remote",
-        "text": "Customer experience strategy and public relations for the brand: reputation, crisis de-escalation and operational feedback loops."
+        "org": "Erabi Group · Multi-Branch F&B · Full-time · Remote",
+        "text": "Two roles at the same multi-branch F&B group. As CX Strategist and PR Specialist: customer experience strategy and public relations, reputation, crisis de-escalation and operational feedback loops. As Social Media Moderator and Customer Experience Specialist from Jan 2026: front-line digital customer experience and moderation, building the moderator playbook, holding sub-15-minute response times and feeding customer insights back to management."
       },
       {
         "role": "Customer Service & Success Guide",
@@ -464,7 +458,7 @@
     "items": [
       {
         "school": "Health Technical Institute, Cairo",
-        "programme": "Higher National Diploma, Nursing Practice · Sep 2023 – Aug 2025 · Result pending",
+        "programme": "Technical Diploma in General Nursing · Sep 2023 – 2027 (expected)",
         "text": "Clinical training, patient care and healthcare management, alongside volunteer work at healthcare events and health awareness campaigns."
       },
       {
@@ -523,12 +517,12 @@
     "intro": "Long-form work, written up properly: the problem, how I diagnosed it, and what I proposed. The first one is below; more will follow.",
     "items": [
       {
-        "tag": "Pizza Bob · Customer experience · Nov 2025 – Jul 2026",
+        "tag": "Multi-branch F&B · Customer experience · Nov 2025 – Jul 2026",
         "title": "Eleven documented operational gaps, and the plan proposed for each",
-        "summary": "Hundreds of raw customer complaints from a multi-branch pizza group, read as data instead of handled one at a time: the gap between the ads and what arrives, a call center customers could not reach, three-hour deliveries against a forty-minute promise, cold food, dough and seafood quality, and public comments going unanswered.",
+        "summary": "Hundreds of raw customer complaints from a multi-branch F&B group, read as data instead of handled one at a time: the gap between the ads and what arrives, a call center customers could not reach, three-hour deliveries against a forty-minute promise, cold food, dough and seafood quality, and public comments going unanswered.",
         "method": "Method: complaints collected from every channel, repeats counted instead of reacted to, the promise compared with the delivery, then each gap written once with its evidence and the fix proposed to executive management.",
         "metric": "11 documented gaps · fix plan per gap",
-        "href": "/pizza-bob/",
+        "href": "/cx-diagnostic-case-study/",
         "cta": "Read the full case study"
       }
     ]

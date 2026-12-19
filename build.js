@@ -91,8 +91,8 @@ if (fs.existsSync(casePath)) {
     const v = lookup(content, key);
     return v === undefined || v === null ? '' : esc(v);
   });
-  fs.mkdirSync(path.join(root, 'pizza-bob'), { recursive: true });
-  fs.writeFileSync(path.join(root, 'pizza-bob/index.html'), caseHtml);
+  fs.mkdirSync(path.join(root, 'cx-diagnostic-case-study'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'cx-diagnostic-case-study/index.html'), caseHtml);
 }
 
 // ---- privacy page (no JavaScript of its own) ----
