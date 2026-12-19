@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "Abdelrhman Tamer Diab",
-    "title": "E-commerce Operations Specialist",
+    "title": "Vendor Relations Coordinator @ TUT · E-commerce Operations Specialist",
     "location": "Cairo, Egypt",
     "whatsapp": "https://wa.me/201044615914",
     "phone_display": "+20 104 461 5914",
@@ -10,10 +10,10 @@
     "linkedin_display": "in/abdelrhmantamerdiab"
   },
   "hero": {
-    "kicker": "Cairo, Egypt · Open to freelance projects and full-time roles",
+    "kicker": "Cairo, Egypt · Vendor Relations @ TUT | E-commerce Operations & Cross-Border Trade",
     "title": "Abdelrhman Tamer Diab",
-    "role": "E-commerce Operations Specialist",
-    "lede": "I run the part of e-commerce customers never see and always feel: the catalog, the pricing, the shipping, and the handoff to the person answering their message.",
+    "role": "Vendor Relations Coordinator @ TUT · E-commerce Operations Specialist",
+    "lede": "I work on the part of e-commerce customers never see and always feel: the brands on the platform, the catalog, the pricing, the shipping, and the handoff to the person answering their message.",
     "note": "Tap to open WhatsApp directly. I reply within a few hours, Cairo time.",
     "photo": "assets/profile.jpg"
   },
@@ -45,8 +45,12 @@
   ],
   "about": {
     "heading": "I run e-commerce operations end to end.",
-    "intro": "I am an e-commerce operations specialist based in Cairo, and my work sits in three places. Operations is where the money quietly leaks; I am the person who plugs it.",
+    "intro": "I am an e-commerce operations specialist based in Cairo, and my work sits across four areas. Operations is where the money quietly leaks; I am the person who plugs it.",
     "blocks": [
+      {
+        "label": "Cross-Border Vendor Relations (Currently at TUT – Made in Egypt).",
+        "text": "Identifying, auditing, and onboarding authentic Egyptian brands and manufacturers to help them reach global markets, aligning catalog quality, product readiness, and international shipping requirements."
+      },
       {
         "label": "Store operations.",
         "text": "I run Shopify stores end to end: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that quietly drain a store, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping."
@@ -76,7 +80,7 @@
       },
       {
         "term": "Platforms",
-        "value": "Shopify, Noon, Salla Pro"
+        "value": "Shopify, Noon, Salla Pro, Cross-Border Marketplaces"
       },
       {
         "term": "Daily tools",
@@ -88,13 +92,13 @@
       },
       {
         "term": "Currently",
-        "value": "Available for new work"
+        "value": "Vendor Relations @ TUT · Open to selected advisory & projects"
       }
     ]
   },
   "services": {
     "heading": "What I can take off your plate",
-    "intro": "Hire me for a single project or on a monthly retainer. Each engagement below is work I have already done for a real store, brand or event.",
+    "intro": "Selected independent audits, advisory, and specialized projects—built from work I have already shipped for real stores, brands, and events.",
     "items": [
       {
         "title": "Shopify store operations",
@@ -227,6 +231,12 @@
     "heading": "Where I have worked",
     "items": [
       {
+        "role": "Vendor Relations Coordinator",
+        "when": "Dec 2026 – Present",
+        "org": "TUT Ecommerce Company (TUT – Made in Egypt) · Full-time · On-site, Maadi, Cairo",
+        "text": "Connecting authentic Egyptian brands and manufacturers with global markets through TUT – Made in Egypt. Focus on brand discovery and qualification across Home Decor, Handmade Crafts, Fashion, and Food & Gourmet; auditing brand websites, catalogs, and export readiness; building B2B outreach and onboarding pipelines onto tut-egypt.com; and aligning cross-border operational requirements with internal teams."
+      },
+      {
         "role": "E-commerce Operations Specialist",
         "when": "Dec 2025 – Dec 2026",
         "org": "2N Agency · Full-time · On-site, Cairo",
@@ -234,7 +244,7 @@
       },
       {
         "role": "Team Leader - Festival Management, Operations & Coordination",
-        "when": "Jan 2026 – Dec 2026",
+        "when": "Nov 2026 – Dec 2026",
         "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo",
         "text": "Promoted to Team Leader of Festival Management, Operations & Coordination, directing large-scale event operations for a global summit featuring 10,000+ delegates and representatives from 70+ countries. Orchestrated on-ground logistics across 12 concurrent tracks, enforcing high-level VIP protocol and ensuring seamless crowd dynamics. Led real-time crisis management to eliminate operational bottlenecks and maintain strict schedule adherence for global business leaders. Awarded Outstanding Operations & Coordination Contribution, GEF 2026, by the Global Entrepreneurship Festival Board."
       },
@@ -246,7 +256,7 @@
       },
       {
         "role": "Social Media Moderator & Customer Experience Specialist",
-        "when": "Dec 2025 – May 2026",
+        "when": "Jan 2026 – Jul 2026",
         "org": "Al-Andalus Seafood (Erabi Group) · Full-time · Remote",
         "text": "Front-line digital customer experience and moderation for a premium multi-branch seafood chain. Built the moderator playbook, held sub-15-minute response times and fed customer insights back to management."
       },
@@ -275,14 +285,14 @@
         "text": "Tier-1 and tier-2 B2B support for enterprise clients across technical, billing and service requests, with CRM case management and SLA compliance."
       },
       {
-        "role": "Content Creator & Moderator; E-commerce Operations Specialist",
+        "role": "Content Creator & Moderator",
         "when": "Jan 2024 – Dec 2024",
         "org": "2N Agency · Full-time · Hybrid, Cairo",
         "text": "Created, edited and scheduled content for Facebook and Instagram, moderated community interactions and supported campaign strategy with platform analytics."
       },
       {
         "role": "Operations Team Member & Program Coordinator",
-        "when": "Mar 2023 – May 2024",
+        "when": "May 2023 – May 2024",
         "org": "Science Land · Cairo",
         "text": "Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programs."
       },
@@ -505,7 +515,8 @@
   },
   "contact": {
     "heading": "Tell me what you need done.",
-    "lede": "The fastest way to reach me is WhatsApp. Send a line about your store, your market or your event and I will reply with what I would do and what it would take."
+    "lede": "The fastest way to reach me is WhatsApp. Send a line about your store, your market or your event and I will reply with what I would do and what it would take.",
+    "callout": "Running an authentic Made-in-Egypt brand ready to reach global buyers? Message me directly to discuss onboarding with TUT."
   },
   "caseStudies": {
     "heading": "Case studies",

@@ -156,3 +156,4 @@ content:
         fields:
           - {name: heading, label: Heading, type: string}
           - {name: lede, label: Text, type: text}
+          - {name: callout, label: Highlighted line (Made-in-Egypt brands), type: text}
