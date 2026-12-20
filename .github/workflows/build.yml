@@ -1,5 +1,6 @@
 name: build page
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: ['content.json', 'template.body.html', 'template.head.html', 'template.case.html', 'template.privacy.html', 'template.404.html', 'assets/site.css', 'assets/case.css', 'build.js']
