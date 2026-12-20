@@ -8,7 +8,13 @@
     "email": "abdelrhmandiab209@gmail.com",
     "linkedin": "https://www.linkedin.com/in/abdelrhmantamerdiab",
     "linkedin_display": "in/abdelrhmantamerdiab",
-    "whatsapp_cv": "https://wa.me/201044615914?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B9%D9%85%D9%84%20cv%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
+    "whatsapp_cv": "https://wa.me/201044615914?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B9%D9%85%D9%84%20cv%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84",
+    "whatsapp_hero": "https://wa.me/201044615914?text=Hi%20Abdelrhman%2C%20I%20checked%20your%20portfolio%20and%20would%20like%20to%20discuss%20working%20together.",
+    "whatsapp_services": "https://wa.me/201044615914?text=Hi%20Abdelrhman%2C%20I%20saw%20your%20services%20on%20your%20portfolio%20and%20would%20like%20to%20ask%20which%20one%20fits%20my%20needs.",
+    "whatsapp_contact": "https://wa.me/201044615914?text=Hi%20Abdelrhman%2C%20I%20am%20reaching%20out%20from%20your%20portfolio%20regarding%20a%20brand%20or%20project%20inquiry.",
+    "whatsapp_footer": "https://wa.me/201044615914?text=Hi%20Abdelrhman%2C%20I%20am%20reaching%20out%20from%20your%20portfolio.",
+    "whatsapp_case": "https://wa.me/201044615914?text=Hi%20Abdelrhman%2C%20I%20read%20your%20CX%20diagnostic%20case%20study%20and%20would%20like%20to%20talk%20about%20similar%20work.",
+    "cf_beacon_token": "4977cce23fc04b37948a8bb0dbf543c7"
   },
   "hero": {
     "kicker": "Cairo, Egypt · Vendor Relations @ TUT | E-commerce Operations & Cross-Border Trade",

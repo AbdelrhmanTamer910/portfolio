@@ -12,6 +12,18 @@ const head = fs.readFileSync(path.join(root, 'template.head.html'), 'utf8');
 const body = fs.readFileSync(path.join(root, 'template.body.html'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'assets/site.css'), 'utf8');
 
+// One Cloudflare Web Analytics beacon for the whole site. The token lives in
+// content.json so every page gets the same one and no page can drift.
+const beaconToken = content.meta && content.meta.cf_beacon_token;
+if (!beaconToken) throw new Error('content.json is missing meta.cf_beacon_token');
+const beacon = "<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"" + beaconToken + "\"}'></script>";
+function withBeacon(html) {
+  if (html.includes('data-cf-beacon')) {
+    throw new Error('a page template already carries a Cloudflare beacon; remove it and let build.js add it');
+  }
+  return html.replace(/<\/body>/i, beacon + '\n</body>');
+}
+
 function esc(s) {
   return String(s)
     .replace(/&/g, '&amp;')
@@ -78,7 +90,7 @@ const html = withEach(head + body).replace(/\{\{([^}]+)\}\}/g, (m, key) => {
   return v === undefined || v === null ? '' : esc(v);
 });
 
-fs.writeFileSync(path.join(root, 'index.html'), html);
+fs.writeFileSync(path.join(root, 'index.html'), withBeacon(html));
 
 // ---- case study page (no JavaScript at all) ----
 const casePath = path.join(root, 'template.case.html');
@@ -92,7 +104,7 @@ if (fs.existsSync(casePath)) {
     return v === undefined || v === null ? '' : esc(v);
   });
   fs.mkdirSync(path.join(root, 'cx-diagnostic-case-study'), { recursive: true });
-  fs.writeFileSync(path.join(root, 'cx-diagnostic-case-study/index.html'), caseHtml);
+  fs.writeFileSync(path.join(root, 'cx-diagnostic-case-study/index.html'), withBeacon(caseHtml));
 }
 
 // ---- privacy page (no JavaScript of its own) ----
@@ -107,6 +119,12 @@ if (fs.existsSync(privPath)) {
     return v === undefined || v === null ? '' : esc(v);
   });
   fs.mkdirSync(path.join(root, 'privacy'), { recursive: true });
-  fs.writeFileSync(path.join(root, 'privacy/index.html'), privHtml);
+  fs.writeFileSync(path.join(root, 'privacy/index.html'), withBeacon(privHtml));
 }
+// ---- 404 page ----
+const nfPath = path.join(root, 'template.404.html');
+if (fs.existsSync(nfPath)) {
+  fs.writeFileSync(path.join(root, '404.html'), withBeacon(fs.readFileSync(nfPath, 'utf8')));
+}
+
 console.log('built index.html', html.length, 'bytes');
