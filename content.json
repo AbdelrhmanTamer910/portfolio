@@ -7,7 +7,8 @@
     "phone_display": "+20 104 461 5914",
     "email": "abdelrhmandiab209@gmail.com",
     "linkedin": "https://www.linkedin.com/in/abdelrhmantamerdiab",
-    "linkedin_display": "in/abdelrhmantamerdiab"
+    "linkedin_display": "in/abdelrhmantamerdiab",
+    "whatsapp_cv": "https://wa.me/201044615914?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B9%D9%85%D9%84%20cv%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
   },
   "hero": {
     "kicker": "Cairo, Egypt · Vendor Relations @ TUT | E-commerce Operations & Cross-Border Trade",
@@ -166,7 +167,7 @@
         "points": [
           "Written for the role and the market you are applying to",
           "One page, built from your real experience, with nothing invented",
-          "Delivered as a PDF you can send as it is",
+          "Delivered in Word, PDF and JPG, ready to send",
           "Sample: the general CV I send for my own applications"
         ],
         "price": "350 EGP",
@@ -174,7 +175,29 @@
         "save": "Save 250 EGP",
         "offer": "Christmas offer",
         "discount": "42% off",
-        "ends": "Ends 10 January 2027"
+        "ends": "Ends 10 January 2027",
+        "scope": "CV only",
+        "prices": [
+          {
+            "label": "Customized CV + general cover letter",
+            "price": "600 EGP",
+            "cls": ""
+          },
+          {
+            "label": "Customized CV + customized cover letter",
+            "price": "750 EGP",
+            "cls": ""
+          },
+          {
+            "label": "Portfolio website",
+            "price": "Message me privately to discuss the price",
+            "cls": "is-ask"
+          }
+        ],
+        "delivery": "Delivered within 24 hours",
+        "revisions": "Three revisions included. Any extra revision is 50 EGP.",
+        "pay_vodafone": "Vodafone Cash",
+        "pay_number": "+201044615914"
       }
     ],
     "note": "Not sure which one you need? Send me a message on WhatsApp with what your store or event looks like, and I will tell you honestly whether I am the right person."

@@ -179,18 +179,25 @@
 <p>{{services.items[6].blurb}}</p>
 <div class="svc-offer">
   <p class="svc-badge">{{services.items[6].offer}} · {{services.items[6].discount}}</p>
+  <p class="svc-scope">{{services.items[6].scope}}</p>
   <p class="svc-price"><strong>{{services.items[6].price}}</strong> <s>{{services.items[6].was}}</s></p>
   <p class="svc-save">{{services.items[6].save}}</p>
   <p class="svc-ends">{{services.items[6].ends}}</p>
 </div>
+<ul class="svc-ladder">
+{{#each services.items[6].prices}}<li class="{{cls}}"><span class="svc-ladder-l">{{label}}</span><span class="svc-ladder-p">{{price}}</span></li>
+{{/each}}</ul>
 <ul>
 <li>{{services.items[6].points[0]}}</li>
 <li>{{services.items[6].points[1]}}</li>
 <li>{{services.items[6].points[2]}}</li>
 <li>{{services.items[6].points[3]}}</li>
 </ul>
+<p class="svc-cv">{{services.items[6].delivery}}</p>
+<p class="svc-cv">{{services.items[6].revisions}}</p>
+<p class="svc-pay"><span class="svc-pay-w">Pay by</span><span class="pay-chip">{{services.items[6].pay_vodafone}}</span><span class="svc-pay-w">or</span><span class="pay-chip pay-chip-img"><img src="assets/pay-instapay.png" alt="InstaPay" width="140" height="18" loading="lazy"></span><span class="svc-pay-w">to</span><strong class="pay-num">{{services.items[6].pay_number}}</strong></p>
 <p class="svc-cv-btn"><a class="btn btn-light" href="/cv/cv-general.pdf" download>See the sample CV (PDF)</a></p>
-<p class="svc-cv-btn"><a class="btn btn-primary" href="{{meta.whatsapp}}" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></p>
+<p class="svc-cv-btn"><a class="btn btn-primary" href="{{meta.whatsapp_cv}}" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></p>
 </div>
 
 
