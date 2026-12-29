@@ -30,6 +30,7 @@ content:
           - {name: role, label: Role line, type: string}
           - {name: lede, label: Intro paragraph, type: text}
           - {name: note, label: Small note under the buttons, type: string}
+          - {name: export, label: Line for Egyptian brands and exporters, type: string}
 
       - name: stats
         label: Numbers strip

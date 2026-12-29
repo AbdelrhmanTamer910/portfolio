@@ -17,17 +17,18 @@
     "cf_beacon_token": "4977cce23fc04b37948a8bb0dbf543c7"
   },
   "hero": {
-    "kicker": "Cairo, Egypt · Vendor Relations @ TUT | E-commerce Operations & Cross-Border Trade",
+    "kicker": "Cairo, Egypt · Cross-border vendor relations, e-commerce operations and customer experience",
     "title": "Abdelrhman Tamer Diab",
     "role": "Vendor Relations Coordinator @ TUT · E-commerce Operations Specialist",
     "lede": "I work on the part of e-commerce customers never see and always feel: the brands on the platform, the catalog, the pricing, the shipping, and the handoff to the person answering their message.",
-    "note": "Tap to open WhatsApp directly. I reply within a few hours, Cairo time.",
-    "photo": "assets/profile.jpg"
+    "note": "",
+    "photo": "assets/profile.jpg",
+    "export": "Run an Egyptian brand or factory and want to sell abroad? Vendor onboarding at TUT – Made in Egypt is my day job."
   },
   "stats": [
     {
       "value": "AED 30 → 15",
-      "label": "UAE domestic shipping rate negotiated per shipment, contract ready to sign"
+      "label": "UAE domestic shipping rate negotiated per shipment"
     },
     {
       "value": "13",
@@ -51,27 +52,27 @@
     }
   ],
   "about": {
-    "heading": "I run e-commerce operations end to end.",
+    "heading": "I run the operational side of e-commerce.",
     "intro": "I am an e-commerce operations specialist based in Cairo, and my work sits across four areas. Operations is where the money quietly leaks; I am the person who plugs it.",
     "blocks": [
       {
-        "label": "Cross-Border Vendor Relations (Currently at TUT – Made in Egypt).",
+        "label": "Cross-Border Vendor Relations (Currently at TUT – Made in Egypt)",
         "text": "Identifying, auditing, and onboarding authentic Egyptian brands and manufacturers to help them reach global markets, aligning catalog quality, product readiness, and international shipping requirements."
       },
       {
-        "label": "Store operations.",
-        "text": "I run Shopify stores end to end: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that quietly drain a store, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping."
+        "label": "Store operations",
+        "text": "I run Shopify stores day to day: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that drain a store without anyone noticing, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping."
       },
       {
-        "label": "Logistics and negotiation.",
-        "text": "I benchmarked 13 last-mile and fulfillment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract ready to sign. I also ran supplier and distributor sourcing across both markets."
+        "label": "Logistics and negotiation",
+        "text": "I benchmarked 13 last-mile and fulfillment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract drawn up and ready for signature. I also ran supplier and distributor sourcing across both markets."
       },
       {
-        "label": "Customer experience and events.",
+        "label": "Customer experience and events",
         "text": "Before e-commerce I was on the front line, as support team lead at Qpol Fawry and on enterprise accounts at Vodafone Egypt. In parallel I run event operations, most recently as Team Leader for festival management, operations and coordination at the Global Entrepreneurship Festival 2026."
       }
     ],
-    "closing": "What ties it together is that I am usually the person who owns the gap between operations, logistics and customer service. That gap is where orders turn into returns and where margin quietly disappears.",
+    "closing": "What ties it together is that I am usually the person who owns the gap between operations, logistics and customer service. That gap is where orders turn into returns and where margin disappears.",
     "facts": [
       {
         "term": "Based in",
@@ -91,7 +92,7 @@
       },
       {
         "term": "Daily tools",
-        "value": "Excel, Google Sheets, Freshdesk, HubSpot, Notion"
+        "value": "Shopify, Noon, Excel, Google Sheets, Google Workspace, ChatGPT, Gemini, Claude"
       },
       {
         "term": "Languages",
@@ -109,7 +110,7 @@
     "items": [
       {
         "title": "Shopify store operations",
-        "blurb": "Day-to-day running of your store, handled end to end.",
+        "blurb": "Day-to-day running of your store: catalog, pricing, inventory and the pages that sell it.",
         "points": [
           "Product catalog, variants, pricing and inventory accuracy",
           "Product pages and listing optimization",
@@ -173,13 +174,13 @@
         "points": [
           "Written for the role and the market you are applying to",
           "One page, built from your real experience, with nothing invented",
-          "Delivered in Word, PDF and JPG, ready to send",
+          "Delivered in Word and PDF, ready to send",
           "Sample: the general CV I send for my own applications"
         ],
         "price": "350 EGP",
         "was": "600 EGP",
         "save": "Save 250 EGP",
-        "offer": "Christmas offer",
+        "offer": "New Year offer",
         "discount": "42% off",
         "ends": "Ends 10 January 2027",
         "scope": "CV only",
@@ -251,7 +252,7 @@
       {
         "tag": "Content and community · Cairo",
         "title": "Radio Tahya Misr content committee",
-        "text": "Assistant Manager and Head of the Content Creation Committee at Radio Tahya Misr, and a member of the organising and training committees with Tahya Misr Students Union since 2022. Earlier content and moderation work at 2N Agency covered Facebook and Instagram end to end.",
+        "text": "Assistant Manager and Head of the Content Creation Committee at Radio Tahya Misr, and a member of the organising and training committees with Tahya Misr Students Union since 2022.",
         "metric": "Since 2022 · content, moderation and community"
       }
     ]
@@ -272,16 +273,10 @@
         "text": "Shopify store operations for two stores selling into Egypt, the UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from."
       },
       {
-        "role": "Team Leader - Festival Management, Operations & Coordination",
-        "when": "Nov 2026 – Dec 2026",
+        "role": "Vice Team Leader → Team Leader — Festival Management, Operations & Coordination",
+        "when": "Vice Team Leader Jan 2026 – Nov 2026 · Team Leader Nov 2026 – Dec 2026",
         "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo",
-        "text": "Promoted to Team Leader of Festival Management, Operations & Coordination, directing large-scale event operations for a global summit featuring 10,000+ delegates and representatives from 70+ countries. Orchestrated on-ground logistics across 12 concurrent tracks, enforcing high-level VIP protocol and ensuring seamless crowd dynamics. Led real-time crisis management to eliminate operational bottlenecks and maintain strict schedule adherence for global business leaders. Awarded Outstanding Operations & Coordination Contribution, GEF 2026, by the Global Entrepreneurship Festival Board."
-      },
-      {
-        "role": "Vice Team Leader - Event Management",
-        "when": "Jan 2026 – Nov 2026",
-        "org": "Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo",
-        "text": "Co-directed the initial operational planning and scheduling across 12 concurrent tracks, laying the logistical foundation for the global summit. Managed on-ground volunteer crews and facilitated VIP logistics, consistently meeting high-pressure execution milestones that led to a direct promotion to Team Leader."
+        "text": "Joined as Vice Team Leader, co-directing the initial operational planning and scheduling across 12 concurrent tracks, running on-ground volunteer crews and VIP logistics, and was promoted to Team Leader of Festival Management, Operations & Coordination. As Team Leader I directed event operations for a global summit with 10,000+ delegates and representatives from 70+ countries: on-ground logistics across 12 concurrent tracks, VIP protocol, crowd dynamics, and real-time crisis management to keep the schedule for global business leaders. Awarded Outstanding Operations & Coordination Contribution, GEF 2026, by the Global Entrepreneurship Festival Board."
       },
       {
         "role": "CX Strategist & PR Specialist → Social Media Moderator & CX Specialist",
@@ -334,8 +329,8 @@
     ]
   },
   "certificates": {
-    "heading": "Every certificate, with the document itself",
-    "intro": "Tap any certificate to open it. Where the only copy I have is a low-resolution scan, the card says so and I send the original on request.",
+    "heading": "Certificates, with the document itself",
+    "intro": "The eight that matter most, each opening to the document itself. Everything else is one click below. Where the only copy I have is a low-resolution scan, the card says so and I send the original on request.",
     "items": [
       {
         "img": "assets/certs/alx-founder-academy.jpg",
@@ -542,8 +537,8 @@
     "callout": "Running an authentic Made-in-Egypt brand ready to reach global buyers? Message me directly to discuss onboarding with TUT."
   },
   "caseStudies": {
-    "heading": "Case studies",
-    "intro": "Long-form work, written up properly: the problem, how I diagnosed it, and what I proposed. The first one is below; more will follow.",
+    "heading": "Featured case study",
+    "intro": "One long-form piece, written up properly: the problem, how I diagnosed it, and what I proposed. More will follow.",
     "items": [
       {
         "tag": "Multi-branch F&B · Customer experience · Nov 2025 – Jul 2026",

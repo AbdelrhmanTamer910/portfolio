@@ -4,14 +4,14 @@
   <div class="wrap head-inner">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AD</span><span class="brand-text">{{meta.name}}</span></a>
     <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
+      <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case study</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
     <div class="nav-m">
       <input type="checkbox" id="nav-m-toggle" class="nav-m-input" aria-label="Open menu">
       <label class="nav-m-btn nav-m-open" for="nav-m-toggle">Menu</label>
       <label class="nav-m-btn nav-m-shut" for="nav-m-toggle">Close</label>
       <nav class="nav-m-panel" aria-label="Sections (mobile)">
-        <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case study</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
         <label class="nav-m-close" for="nav-m-toggle">Close menu</label>
       </nav>
     </div>
@@ -33,7 +33,7 @@
         <a class="btn" href="{{meta.linkedin}}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="btn" href="#case-studies">Read Case Study</a>
       </div>
-      <p class="hero-note">{{hero.note}}</p>
+      <p class="hero-note">{{hero.export}}</p>
     </div>
   </section>
 
@@ -62,13 +62,17 @@
         <h2>{{about.heading}}</h2>
         <p>{{about.intro}}</p>
 
-        <details class="cardx"><summary><span class="t">{{about.blocks[0].label}}</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>{{about.blocks[0].text}}</p></div></details>
+        <div class="pillars">
 
-        <details class="cardx"><summary><span class="t">{{about.blocks[1].label}}</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>{{about.blocks[1].text}}</p></div></details>
+          <div class="pillar"><h3 class="pillar-t">{{about.blocks[0].label}}</h3><p>{{about.blocks[0].text}}</p></div>
 
-        <details class="cardx"><summary><span class="t">{{about.blocks[2].label}}</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>{{about.blocks[2].text}}</p></div></details>
+          <div class="pillar"><h3 class="pillar-t">{{about.blocks[1].label}}</h3><p>{{about.blocks[1].text}}</p></div>
 
-        <details class="cardx"><summary><span class="t">{{about.blocks[3].label}}</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>{{about.blocks[3].text}}</p></div></details>
+          <div class="pillar"><h3 class="pillar-t">{{about.blocks[2].label}}</h3><p>{{about.blocks[2].text}}</p></div>
+
+          <div class="pillar"><h3 class="pillar-t">{{about.blocks[3].label}}</h3><p>{{about.blocks[3].text}}</p></div>
+
+        </div>
 
         <p>{{about.closing}}</p>
       </div>
@@ -235,7 +239,7 @@
 </ul>
 <p class="svc-cv">{{services.items[6].delivery}}</p>
 <p class="svc-cv">{{services.items[6].revisions}}</p>
-<p class="svc-pay"><span class="svc-pay-w">Pay by</span><span class="pay-chip">{{services.items[6].pay_vodafone}}</span><span class="svc-pay-w">or</span><span class="pay-chip pay-chip-img"><img src="assets/pay-instapay.png" alt="InstaPay" width="140" height="18" loading="lazy"></span><span class="svc-pay-w">to</span><strong class="pay-num">{{services.items[6].pay_number}}</strong></p>
+<p class="svc-pay"><span class="svc-pay-w">Pay by</span> <span class="pay-chip">{{services.items[6].pay_vodafone}}</span> <span class="svc-pay-w">or</span> <span class="pay-chip pay-chip-img"><img src="assets/pay-instapay.png" alt="InstaPay" width="140" height="18" loading="lazy"></span> <span class="svc-pay-w">to</span> <strong class="pay-num">{{services.items[6].pay_number}}</strong></p>
 <p class="svc-cv-btn"><a class="btn btn-light" href="/cv/cv-general.pdf" download>See the sample CV (PDF)</a></p>
 <p class="svc-cv-btn"><a class="btn btn-primary" href="{{meta.whatsapp_cv}}" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></p>
 </div>
@@ -253,7 +257,26 @@
       <p class="label">Experience</p>
       <h2>{{experience.heading}}</h2>
 
-      {{#each experience.items}}<details class="cardx"><summary><span class="t">{{role}}</span><span class="s">{{when}} · {{org}}</span></summary><div class="cardx-body"><p>{{text}}</p></div></details>{{/each}}
+      <details class="cardx"><summary><span class="t">{{experience.items[0].role}}</span><span class="s">{{experience.items[0].when}} · {{experience.items[0].org}}</span></summary><div class="cardx-body"><p>{{experience.items[0].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{experience.items[1].role}}</span><span class="s">{{experience.items[1].when}} · {{experience.items[1].org}}</span></summary><div class="cardx-body"><p>{{experience.items[1].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{experience.items[2].role}}</span><span class="s">{{experience.items[2].when}} · {{experience.items[2].org}}</span></summary><div class="cardx-body"><p>{{experience.items[2].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{experience.items[3].role}}</span><span class="s">{{experience.items[3].when}} · {{experience.items[3].org}}</span></summary><div class="cardx-body"><p>{{experience.items[3].text}}</p></div></details>
+
+      <details class="cardx">
+        <summary><span class="t">Earlier foundation and customer support</span><span class="s">Seven earlier roles · customer support, content and event operations</span></summary>
+        <div class="cardx-body">
+          <div class="exp-item"><h3>{{experience.items[4].role}}</h3><p class="exp-meta">{{experience.items[4].when}} · {{experience.items[4].org}}</p><p>{{experience.items[4].text}}</p></div>
+          <div class="exp-item"><h3>{{experience.items[5].role}}</h3><p class="exp-meta">{{experience.items[5].when}} · {{experience.items[5].org}}</p><p>{{experience.items[5].text}}</p></div>
+          <div class="exp-item"><h3>{{experience.items[6].role}}</h3><p class="exp-meta">{{experience.items[6].when}} · {{experience.items[6].org}}</p><p>{{experience.items[6].text}}</p></div>
+          <div class="exp-item"><h3>{{experience.items[7].role}}</h3><p class="exp-meta">{{experience.items[7].when}} · {{experience.items[7].org}}</p><p>{{experience.items[7].text}}</p></div>
+          <div class="exp-item"><h3>{{experience.items[8].role}}</h3><p class="exp-meta">{{experience.items[8].when}} · {{experience.items[8].org}}</p><p>{{experience.items[8].text}}</p></div>
+          <div class="exp-item"><h3>{{experience.items[9].role}}</h3><p class="exp-meta">{{experience.items[9].when}} · {{experience.items[9].org}}</p><p>{{experience.items[9].text}}</p></div>
+          <div class="exp-item"><h3>{{experience.items[10].role}}</h3><p class="exp-meta">{{experience.items[10].when}} · {{experience.items[10].org}}</p><p>{{experience.items[10].text}}</p></div>
+        </div>
+      </details>
 
     </div>
   </section>
@@ -279,33 +302,38 @@
 
         <a href="#lb-party-marketing" class="cert lb-open"><img src="assets/thumbs/party-marketing.jpg" width="340" height="255" alt="{{certificates.items[15].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[15].title}}</strong><span>{{certificates.items[15].detail}}</span></span></a>
 
-        <a href="#lb-science-land-pox" class="cert lb-open"><img src="assets/thumbs/science-land-pox.jpg" width="340" height="233" alt="{{certificates.items[16].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[16].title}}</strong><span>{{certificates.items[16].detail}}</span></span></a>
-
-        <a href="#lb-egbank" class="cert lb-open"><img src="assets/thumbs/egbank.jpg" width="340" height="235" alt="{{certificates.items[17].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[17].title}}</strong><span>{{certificates.items[17].detail}}</span></span></a>
-
         <a href="#lb-innovegypt" class="cert lb-open"><img src="assets/thumbs/innovegypt.jpg" width="340" height="240" alt="{{certificates.items[18].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[18].title}}</strong><span>{{certificates.items[18].detail}}</span></span></a>
+      </div>
 
+      <details class="cert-more">
+        <summary>Show all certificates (12 more)</summary>
+        <div class="cert-grid">
+          <p class="cert-group">Short courses, workshops and participation</p>
+          <a href="#lb-voltra-beyond" class="cert lb-open"><img src="assets/thumbs/voltra-beyond.jpg" width="340" height="239" alt="{{certificates.items[3].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[3].title}}</strong><span>{{certificates.items[3].detail}}</span></span></a>
 
-        <p class="cert-group">Short courses, workshops and participation</p>
-        <a href="#lb-voltra-beyond" class="cert lb-open"><img src="assets/thumbs/voltra-beyond.jpg" width="340" height="239" alt="{{certificates.items[3].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[3].title}}</strong><span>{{certificates.items[3].detail}}</span></span></a>
+          <a href="#lb-next-scholar-summit" class="cert lb-open"><img src="assets/thumbs/next-scholar-summit.jpg" width="340" height="240" alt="{{certificates.items[4].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[4].title}}</strong><span>{{certificates.items[4].detail}}</span></span></a>
 
-        <a href="#lb-next-scholar-summit" class="cert lb-open"><img src="assets/thumbs/next-scholar-summit.jpg" width="340" height="240" alt="{{certificates.items[4].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[4].title}}</strong><span>{{certificates.items[4].detail}}</span></span></a>
+          <a href="#lb-global-actors" class="cert lb-open"><img src="assets/thumbs/global-actors.jpg" width="340" height="240" alt="{{certificates.items[5].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[5].title}}</strong><span>{{certificates.items[5].detail}}</span></span></a>
 
-        <a href="#lb-global-actors" class="cert lb-open"><img src="assets/thumbs/global-actors.jpg" width="340" height="240" alt="{{certificates.items[5].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[5].title}}</strong><span>{{certificates.items[5].detail}}</span></span></a>
+          <a href="#lb-design-mastery" class="cert lb-open"><img src="assets/thumbs/design-mastery.jpg" width="340" height="235" alt="{{certificates.items[6].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[6].title}}</strong><span>{{certificates.items[6].detail}}</span></span></a>
 
-        <a href="#lb-design-mastery" class="cert lb-open"><img src="assets/thumbs/design-mastery.jpg" width="340" height="235" alt="{{certificates.items[6].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[6].title}}</strong><span>{{certificates.items[6].detail}}</span></span></a>
+          <a href="#lb-cairo-job-fair" class="cert lb-open"><img src="assets/thumbs/cairo-job-fair.jpg" width="340" height="204" alt="{{certificates.items[7].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[7].title}}</strong><span>{{certificates.items[7].detail}}</span></span></a>
 
-        <a href="#lb-cairo-job-fair" class="cert lb-open"><img src="assets/thumbs/cairo-job-fair.jpg" width="340" height="204" alt="{{certificates.items[7].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[7].title}}</strong><span>{{certificates.items[7].detail}}</span></span></a>
+          <a href="#lb-explorex" class="cert lb-open"><img src="assets/thumbs/explorex.jpg" width="340" height="240" alt="{{certificates.items[8].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[8].title}}</strong><span>{{certificates.items[8].detail}}</span></span></a>
 
-        <a href="#lb-explorex" class="cert lb-open"><img src="assets/thumbs/explorex.jpg" width="340" height="240" alt="{{certificates.items[8].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[8].title}}</strong><span>{{certificates.items[8].detail}}</span></span></a>
+          <a href="#lb-gew-2023" class="cert lb-open"><img src="assets/thumbs/gew-2023.jpg" width="340" height="191" alt="{{certificates.items[9].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[9].title}}</strong><span>{{certificates.items[9].detail}}</span></span></a>
 
-        <a href="#lb-gew-2023" class="cert lb-open"><img src="assets/thumbs/gew-2023.jpg" width="340" height="191" alt="{{certificates.items[9].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[9].title}}</strong><span>{{certificates.items[9].detail}}</span></span></a>
+          <a href="#lb-first-aid-cpr" class="cert lb-open"><img src="assets/thumbs/first-aid-cpr.jpg" width="340" height="476" alt="{{certificates.items[11].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[11].title}}</strong><span>{{certificates.items[11].detail}}</span></span></a>
 
-        <a href="#lb-first-aid-cpr" class="cert lb-open"><img src="assets/thumbs/first-aid-cpr.jpg" width="340" height="476" alt="{{certificates.items[11].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[11].title}}</strong><span>{{certificates.items[11].detail}}</span></span></a>
+          <a href="#lb-ministry-first-aid" class="cert lb-open"><img src="assets/thumbs/ministry-first-aid.jpg" width="340" height="255" alt="{{certificates.items[12].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[12].title}}</strong><span>{{certificates.items[12].detail}}</span></span></a>
 
-        <a href="#lb-ministry-first-aid" class="cert lb-open"><img src="assets/thumbs/ministry-first-aid.jpg" width="340" height="255" alt="{{certificates.items[12].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[12].title}}</strong><span>{{certificates.items[12].detail}}</span></span></a>
+          <a href="#lb-udemy-brand-growth" class="cert lb-open"><img src="assets/thumbs/udemy-brand-growth.jpg" width="340" height="252" alt="{{certificates.items[19].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[19].title}}</strong><span>{{certificates.items[19].detail}}</span></span></a>
+          <p class="cert-group">More programs and certifications</p>
+          <a href="#lb-science-land-pox" class="cert lb-open"><img src="assets/thumbs/science-land-pox.jpg" width="340" height="233" alt="{{certificates.items[16].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[16].title}}</strong><span>{{certificates.items[16].detail}}</span></span></a>
 
-        <a href="#lb-udemy-brand-growth" class="cert lb-open"><img src="assets/thumbs/udemy-brand-growth.jpg" width="340" height="252" alt="{{certificates.items[19].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[19].title}}</strong><span>{{certificates.items[19].detail}}</span></span></a>
+          <a href="#lb-egbank" class="cert lb-open"><img src="assets/thumbs/egbank.jpg" width="340" height="235" alt="{{certificates.items[17].title}} certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>{{certificates.items[17].title}}</strong><span>{{certificates.items[17].detail}}</span></span></a>
+        </div>
+      </details>
 
       </div>
     </div>

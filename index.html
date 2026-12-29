@@ -617,6 +617,27 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 /* contact callout for Made-in-Egypt brands */
 .contact-callout{max-width:640px;margin:0 0 26px;padding:16px 18px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:#fff;color:var(--ink);font-weight:600}
 @media (max-width:520px){.contact-callout{padding:14px 15px}}
+
+/* ---- about pillars: open by default, not accordions ---- */
+.pillars{margin:18px 0 4px}
+.pillar{border-left:3px solid rgba(194,65,12,.4);padding:2px 0 2px 14px;margin:0 0 16px}
+.pillar:last-child{margin-bottom:0}
+.pillar-t{font-size:1.06rem;line-height:1.35;margin:0 0 5px;color:#14181c}
+.pillar p{margin:0;font-size:.98rem;color:#3a424a}
+
+/* ---- certificates: eight shown, the rest behind the toggle ---- */
+details.cert-more{margin-top:20px}
+details.cert-more>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:1px solid rgba(20,24,28,.28);border-radius:999px;background:#fff;font-weight:650;font-size:1rem;color:#14181c;transition:border-color .2s ease,color .2s ease,box-shadow .2s ease}
+details.cert-more>summary::-webkit-details-marker{display:none}
+details.cert-more>summary:hover{border-color:#c2410c;color:#c2410c;box-shadow:0 10px 22px rgba(0,0,0,.08)}
+details.cert-more[open]>summary{margin-bottom:18px}
+
+/* ---- earlier roles inside the collapsed experience block ---- */
+.exp-item{padding:0 0 14px;margin:0 0 14px;border-bottom:1px solid rgba(20,24,28,.08)}
+.exp-item:last-child{padding-bottom:0;margin-bottom:0;border-bottom:0}
+.exp-item h3{font-size:1rem;line-height:1.35;margin:0 0 3px;color:#14181c}
+.exp-item .exp-meta{font-size:.85rem;color:#4b5563;margin:0 0 6px}
+.exp-item p:last-child{margin:0;font-size:.95rem;color:#3a424a}
 </style>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -632,14 +653,14 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
   <div class="wrap head-inner">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AD</span><span class="brand-text">Abdelrhman Tamer Diab</span></a>
     <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
+      <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case study</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
     <div class="nav-m">
       <input type="checkbox" id="nav-m-toggle" class="nav-m-input" aria-label="Open menu">
       <label class="nav-m-btn nav-m-open" for="nav-m-toggle">Menu</label>
       <label class="nav-m-btn nav-m-shut" for="nav-m-toggle">Close</label>
       <nav class="nav-m-panel" aria-label="Sections (mobile)">
-        <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case study</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
         <label class="nav-m-close" for="nav-m-toggle">Close menu</label>
       </nav>
     </div>
@@ -650,7 +671,7 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 
   <section class="hero">
     <div class="wrap hero-inner">
-      <p class="kicker">Cairo, Egypt · Vendor Relations @ TUT | E-commerce Operations &amp; Cross-Border Trade</p>
+      <p class="kicker">Cairo, Egypt · Cross-border vendor relations, e-commerce operations and customer experience</p>
       <div class="hero-avatar"><picture><source srcset="assets/profile.webp" type="image/webp"><img src="assets/profile.jpg" alt="Portrait of Abdelrhman Tamer Diab" width="168" height="168" decoding="async" fetchpriority="high"></picture></div>
       <h1>Abdelrhman Tamer Diab</h1>
       <p class="role">Vendor Relations Coordinator @ TUT · E-commerce Operations Specialist</p>
@@ -661,14 +682,14 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
         <a class="btn" href="https://www.linkedin.com/in/abdelrhmantamerdiab" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="btn" href="#case-studies">Read Case Study</a>
       </div>
-      <p class="hero-note">Tap to open WhatsApp directly. I reply within a few hours, Cairo time.</p>
+      <p class="hero-note">Run an Egyptian brand or factory and want to sell abroad? Vendor onboarding at TUT – Made in Egypt is my day job.</p>
     </div>
   </section>
 
   <section class="stats" aria-label="Numbers">
     <div class="wrap stats-grid">
 
-      <div class="stat"><span class="stat-num">AED 30 → 15</span><span class="stat-label">UAE domestic shipping rate negotiated per shipment, contract ready to sign</span></div>
+      <div class="stat"><span class="stat-num">AED 30 → 15</span><span class="stat-label">UAE domestic shipping rate negotiated per shipment</span></div>
 
       <div class="stat"><span class="stat-num">13</span><span class="stat-label">Last-mile and fulfillment carriers benchmarked across the UAE and Saudi Arabia</span></div>
 
@@ -687,18 +708,22 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
     <div class="wrap about-grid">
       <div>
         <p class="label">About</p>
-        <h2>I run e-commerce operations end to end.</h2>
+        <h2>I run the operational side of e-commerce.</h2>
         <p>I am an e-commerce operations specialist based in Cairo, and my work sits across four areas. Operations is where the money quietly leaks; I am the person who plugs it.</p>
 
-        <details class="cardx"><summary><span class="t">Cross-Border Vendor Relations (Currently at TUT – Made in Egypt).</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>Identifying, auditing, and onboarding authentic Egyptian brands and manufacturers to help them reach global markets, aligning catalog quality, product readiness, and international shipping requirements.</p></div></details>
+        <div class="pillars">
 
-        <details class="cardx"><summary><span class="t">Store operations.</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>I run Shopify stores end to end: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that quietly drain a store, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping.</p></div></details>
+          <div class="pillar"><h3 class="pillar-t">Cross-Border Vendor Relations (Currently at TUT – Made in Egypt)</h3><p>Identifying, auditing, and onboarding authentic Egyptian brands and manufacturers to help them reach global markets, aligning catalog quality, product readiness, and international shipping requirements.</p></div>
 
-        <details class="cardx"><summary><span class="t">Logistics and negotiation.</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>I benchmarked 13 last-mile and fulfillment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract ready to sign. I also ran supplier and distributor sourcing across both markets.</p></div></details>
+          <div class="pillar"><h3 class="pillar-t">Store operations</h3><p>I run Shopify stores day to day: product catalog and variants, pricing, inventory accuracy, product pages built to convert, and keeping the Noon marketplace sheet in sync with the store. I also watch for the things that drain a store without anyone noticing, like fake orders and bot traffic, and build the checks that stop them before they cost stock and return shipping.</p></div>
 
-        <details class="cardx"><summary><span class="t">Customer experience and events.</span><span class="s">Tap to read</span></summary><div class="cardx-body"><p>Before e-commerce I was on the front line, as support team lead at Qpol Fawry and on enterprise accounts at Vodafone Egypt. In parallel I run event operations, most recently as Team Leader for festival management, operations and coordination at the Global Entrepreneurship Festival 2026.</p></div></details>
+          <div class="pillar"><h3 class="pillar-t">Logistics and negotiation</h3><p>I benchmarked 13 last-mile and fulfillment carriers across the UAE and KSA, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment, with the contract drawn up and ready for signature. I also ran supplier and distributor sourcing across both markets.</p></div>
 
-        <p>What ties it together is that I am usually the person who owns the gap between operations, logistics and customer service. That gap is where orders turn into returns and where margin quietly disappears.</p>
+          <div class="pillar"><h3 class="pillar-t">Customer experience and events</h3><p>Before e-commerce I was on the front line, as support team lead at Qpol Fawry and on enterprise accounts at Vodafone Egypt. In parallel I run event operations, most recently as Team Leader for festival management, operations and coordination at the Global Entrepreneurship Festival 2026.</p></div>
+
+        </div>
+
+        <p>What ties it together is that I am usually the person who owns the gap between operations, logistics and customer service. That gap is where orders turn into returns and where margin disappears.</p>
       </div>
       <aside class="fact-card">
         <p class="label">At a glance</p>
@@ -712,7 +737,7 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 
           <div><dt>Platforms</dt><dd>Shopify, Noon, Salla Pro, Cross-Border Marketplaces</dd></div>
 
-          <div><dt>Daily tools</dt><dd>Excel, Google Sheets, Freshdesk, HubSpot, Notion</dd></div>
+          <div><dt>Daily tools</dt><dd>Shopify, Noon, Excel, Google Sheets, Google Workspace, ChatGPT, Gemini, Claude</dd></div>
 
           <div><dt>Languages</dt><dd>Arabic (native), English (B2, EF SET certified)</dd></div>
 
@@ -740,15 +765,15 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 
       <details class="cardx"><summary><span class="t">Subscription campaigns and team leadership</span><span class="s">Sales operations · OBM Education</span><span class="m">3,700+ individual (mine) · 40,000 delivered by the team I led</span></summary><div class="cardx-body"><p>Two separate results, and the second is not inside the first. On my own campaigns and direct outreach: 3,700+ individual subscriptions. Separately, the 15-person team I led delivered 40,000 subscriptions over one six-month cycle. Also handled data organization and support for the Universities section of the Taleb app.</p></div></details>
 
-      <details class="cardx"><summary><span class="t">Radio Tahya Misr content committee</span><span class="s">Content and community · Cairo</span><span class="m">Since 2022 · content, moderation and community</span></summary><div class="cardx-body"><p>Assistant Manager and Head of the Content Creation Committee at Radio Tahya Misr, and a member of the organising and training committees with Tahya Misr Students Union since 2022. Earlier content and moderation work at 2N Agency covered Facebook and Instagram end to end.</p></div></details>
+      <details class="cardx"><summary><span class="t">Radio Tahya Misr content committee</span><span class="s">Content and community · Cairo</span><span class="m">Since 2022 · content, moderation and community</span></summary><div class="cardx-body"><p>Assistant Manager and Head of the Content Creation Committee at Radio Tahya Misr, and a member of the organising and training committees with Tahya Misr Students Union since 2022.</p></div></details>
 
     </div>
   </section>
 
   <section class="section" id="case-studies">
     <div class="wrap">
-      <h2>Case studies</h2>
-      <p class="section-intro">Long-form work, written up properly: the problem, how I diagnosed it, and what I proposed. The first one is below; more will follow.</p>
+      <h2>Featured case study</h2>
+      <p class="section-intro">One long-form piece, written up properly: the problem, how I diagnosed it, and what I proposed. More will follow.</p>
       <div class="case-list">
         
         <article class="case-card">
@@ -802,7 +827,7 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
         </div>
         <div class="panels">
 
-          <div class="panel" id="p-1"><h3>Shopify store operations</h3><p>Day-to-day running of your store, handled end to end.</p><ul>
+          <div class="panel" id="p-1"><h3>Shopify store operations</h3><p>Day-to-day running of your store: catalog, pricing, inventory and the pages that sell it.</p><ul>
 <li>Product catalog, variants, pricing and inventory accuracy</li>
 <li>Product pages and listing optimization</li>
 <li>Noon marketplace sheet kept in sync with the store</li>
@@ -846,7 +871,7 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
           <div class="panel" id="p-7"><h3>CV writing</h3>
 <p>A CV written for the job you are actually applying to, not a template with your name swapped in.</p>
 <div class="svc-offer">
-  <p class="svc-badge">Christmas offer · 42% off</p>
+  <p class="svc-badge">New Year offer · 42% off</p>
   <p class="svc-scope">CV only</p>
   <p class="svc-price"><strong>350 EGP</strong> <s>600 EGP</s></p>
   <p class="svc-save">Save 250 EGP</p>
@@ -860,12 +885,12 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 <ul>
 <li>Written for the role and the market you are applying to</li>
 <li>One page, built from your real experience, with nothing invented</li>
-<li>Delivered in Word, PDF and JPG, ready to send</li>
+<li>Delivered in Word and PDF, ready to send</li>
 <li>Sample: the general CV I send for my own applications</li>
 </ul>
 <p class="svc-cv">Delivered within 24 hours</p>
 <p class="svc-cv">Three revisions included. Any extra revision is 50 EGP.</p>
-<p class="svc-pay"><span class="svc-pay-w">Pay by</span><span class="pay-chip">Vodafone Cash</span><span class="svc-pay-w">or</span><span class="pay-chip pay-chip-img"><img src="assets/pay-instapay.png" alt="InstaPay" width="140" height="18" loading="lazy"></span><span class="svc-pay-w">to</span><strong class="pay-num">+201044615914</strong></p>
+<p class="svc-pay"><span class="svc-pay-w">Pay by</span> <span class="pay-chip">Vodafone Cash</span> <span class="svc-pay-w">or</span> <span class="pay-chip pay-chip-img"><img src="assets/pay-instapay.png" alt="InstaPay" width="140" height="18" loading="lazy"></span> <span class="svc-pay-w">to</span> <strong class="pay-num">+201044615914</strong></p>
 <p class="svc-cv-btn"><a class="btn btn-light" href="/cv/cv-general.pdf" download>See the sample CV (PDF)</a></p>
 <p class="svc-cv-btn"><a class="btn btn-primary" href="https://wa.me/201044615914?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B9%D9%85%D9%84%20cv%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></p>
 </div>
@@ -883,7 +908,26 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
       <p class="label">Experience</p>
       <h2>Where I have worked</h2>
 
-      <details class="cardx"><summary><span class="t">Vendor Relations Coordinator</span><span class="s">Dec 2026 – Present · TUT Ecommerce Company (TUT – Made in Egypt) · Full-time · On-site, Maadi, Cairo</span></summary><div class="cardx-body"><p>Connecting authentic Egyptian brands and manufacturers with global markets through TUT – Made in Egypt. Focus on brand discovery and qualification across Home Decor, Handmade Crafts, Fashion, and Food &amp; Gourmet; auditing brand websites, catalogs, and export readiness; building B2B outreach and onboarding pipelines onto tut-egypt.com; and aligning cross-border operational requirements with internal teams.</p></div></details><details class="cardx"><summary><span class="t">E-commerce Operations Specialist</span><span class="s">Dec 2025 – Dec 2026 · 2N Agency · Full-time · On-site, Cairo</span></summary><div class="cardx-body"><p>Shopify store operations for two stores selling into Egypt, the UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from.</p></div></details><details class="cardx"><summary><span class="t">Team Leader - Festival Management, Operations &amp; Coordination</span><span class="s">Nov 2026 – Dec 2026 · Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo</span></summary><div class="cardx-body"><p>Promoted to Team Leader of Festival Management, Operations &amp; Coordination, directing large-scale event operations for a global summit featuring 10,000+ delegates and representatives from 70+ countries. Orchestrated on-ground logistics across 12 concurrent tracks, enforcing high-level VIP protocol and ensuring seamless crowd dynamics. Led real-time crisis management to eliminate operational bottlenecks and maintain strict schedule adherence for global business leaders. Awarded Outstanding Operations &amp; Coordination Contribution, GEF 2026, by the Global Entrepreneurship Festival Board.</p></div></details><details class="cardx"><summary><span class="t">Vice Team Leader - Event Management</span><span class="s">Jan 2026 – Nov 2026 · Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo</span></summary><div class="cardx-body"><p>Co-directed the initial operational planning and scheduling across 12 concurrent tracks, laying the logistical foundation for the global summit. Managed on-ground volunteer crews and facilitated VIP logistics, consistently meeting high-pressure execution milestones that led to a direct promotion to Team Leader.</p></div></details><details class="cardx"><summary><span class="t">CX Strategist &amp; PR Specialist → Social Media Moderator &amp; CX Specialist</span><span class="s">Nov 2025 – Jul 2026 · Erabi Group · Multi-Branch F&amp;B · Remote</span></summary><div class="cardx-body"><p>Two roles at the same multi-branch F&amp;B group. As CX Strategist and PR Specialist: customer experience strategy and public relations, reputation, crisis de-escalation and operational feedback loops. As Social Media Moderator and Customer Experience Specialist from Jan 2026: front-line digital customer experience and moderation, building the moderator playbook, holding sub-15-minute response times and feeding customer insights back to management.</p></div></details><details class="cardx"><summary><span class="t">Customer Service &amp; Success Guide</span><span class="s">Aug 2025 – Nov 2025 · Interior Zone Academy · Cairo</span></summary><div class="cardx-body"><p>Supported 120+ clients daily by chat and phone, resolved platform access issues, booked consultations and segmented clients into programs using Funnels Fusion CRM.</p></div></details><details class="cardx"><summary><span class="t">Customer Service Team Lead</span><span class="s">Jun 2025 – Aug 2025 · Qpol Fawry · Cairo</span></summary><div class="cardx-body"><p>Supervised a 10-person support team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and resolving 150+ scheduling and application cases personally each month.</p></div></details><details class="cardx"><summary><span class="t">Customer Service Representative — Enterprise Accounts</span><span class="s">Jan 2025 – Jun 2025 · Vodafone Business (Vodafone Egypt) · On-site, Cairo</span></summary><div class="cardx-body"><p>Tier-1 and tier-2 B2B support for enterprise clients across technical, billing and service requests, with CRM case management and SLA compliance.</p></div></details><details class="cardx"><summary><span class="t">Content Creator &amp; Moderator</span><span class="s">Jan 2024 – Dec 2024 · 2N Agency · Full-time · Hybrid, Cairo</span></summary><div class="cardx-body"><p>Created, edited and scheduled content for Facebook and Instagram, moderated community interactions and supported campaign strategy with platform analytics.</p></div></details><details class="cardx"><summary><span class="t">Operations Team Member &amp; Program Coordinator</span><span class="s">May 2023 – May 2024 · Science Land · Cairo</span></summary><div class="cardx-body"><p>Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programs.</p></div></details><details class="cardx"><summary><span class="t">Sales, Marketing &amp; Data Coordinator</span><span class="s">May 2022 – Feb 2026 · OBM Education · Seasonal · Cairo</span></summary><div class="cardx-body"><p>Campaign coordination and direct outreach that secured 3,700+ individual subscriptions, plus data and support operations for the Universities section of the Taleb app.</p></div></details><details class="cardx"><summary><span class="t">Event Organizer &amp; Marketing Specialist</span><span class="s">Jun 2022 – Present · Freelance &amp; National Projects · Hybrid, Cairo</span></summary><div class="cardx-body"><p>Independent project manager and marketing specialist on national events and campaigns with stakeholders including the Ministry of Youth, ALX and OBM: full-cycle logistics, venue coordination, registration systems, speaker and sponsor management, and post-event analysis.</p></div></details>
+      <details class="cardx"><summary><span class="t">Vendor Relations Coordinator</span><span class="s">Dec 2026 – Present · TUT Ecommerce Company (TUT – Made in Egypt) · Full-time · On-site, Maadi, Cairo</span></summary><div class="cardx-body"><p>Connecting authentic Egyptian brands and manufacturers with global markets through TUT – Made in Egypt. Focus on brand discovery and qualification across Home Decor, Handmade Crafts, Fashion, and Food &amp; Gourmet; auditing brand websites, catalogs, and export readiness; building B2B outreach and onboarding pipelines onto tut-egypt.com; and aligning cross-border operational requirements with internal teams.</p></div></details>
+
+      <details class="cardx"><summary><span class="t">E-commerce Operations Specialist</span><span class="s">Dec 2025 – Dec 2026 · 2N Agency · Full-time · On-site, Cairo</span></summary><div class="cardx-body"><p>Shopify store operations for two stores selling into Egypt, the UAE and Saudi: catalog, pricing, inventory, product pages, Noon sheet, bot and fraud checks. Led GCC logistics research and carrier negotiation and prepared the comparison reports management worked from.</p></div></details>
+
+      <details class="cardx"><summary><span class="t">Vice Team Leader → Team Leader — Festival Management, Operations &amp; Coordination</span><span class="s">Vice Team Leader Jan 2026 – Nov 2026 · Team Leader Nov 2026 – Dec 2026 · Global Entrepreneurship Festival · Seasonal · Hybrid, Cairo</span></summary><div class="cardx-body"><p>Joined as Vice Team Leader, co-directing the initial operational planning and scheduling across 12 concurrent tracks, running on-ground volunteer crews and VIP logistics, and was promoted to Team Leader of Festival Management, Operations &amp; Coordination. As Team Leader I directed event operations for a global summit with 10,000+ delegates and representatives from 70+ countries: on-ground logistics across 12 concurrent tracks, VIP protocol, crowd dynamics, and real-time crisis management to keep the schedule for global business leaders. Awarded Outstanding Operations &amp; Coordination Contribution, GEF 2026, by the Global Entrepreneurship Festival Board.</p></div></details>
+
+      <details class="cardx"><summary><span class="t">CX Strategist &amp; PR Specialist → Social Media Moderator &amp; CX Specialist</span><span class="s">Nov 2025 – Jul 2026 · Erabi Group · Multi-Branch F&amp;B · Remote</span></summary><div class="cardx-body"><p>Two roles at the same multi-branch F&amp;B group. As CX Strategist and PR Specialist: customer experience strategy and public relations, reputation, crisis de-escalation and operational feedback loops. As Social Media Moderator and Customer Experience Specialist from Jan 2026: front-line digital customer experience and moderation, building the moderator playbook, holding sub-15-minute response times and feeding customer insights back to management.</p></div></details>
+
+      <details class="cardx">
+        <summary><span class="t">Earlier foundation and customer support</span><span class="s">Seven earlier roles · customer support, content and event operations</span></summary>
+        <div class="cardx-body">
+          <div class="exp-item"><h3>Customer Service &amp; Success Guide</h3><p class="exp-meta">Aug 2025 – Nov 2025 · Interior Zone Academy · Cairo</p><p>Supported 120+ clients daily by chat and phone, resolved platform access issues, booked consultations and segmented clients into programs using Funnels Fusion CRM.</p></div>
+          <div class="exp-item"><h3>Customer Service Team Lead</h3><p class="exp-meta">Jun 2025 – Aug 2025 · Qpol Fawry · Cairo</p><p>Supervised a 10-person support team across phone, WhatsApp and social media, overseeing 700+ monthly interactions and resolving 150+ scheduling and application cases personally each month.</p></div>
+          <div class="exp-item"><h3>Customer Service Representative — Enterprise Accounts</h3><p class="exp-meta">Jan 2025 – Jun 2025 · Vodafone Business (Vodafone Egypt) · On-site, Cairo</p><p>Tier-1 and tier-2 B2B support for enterprise clients across technical, billing and service requests, with CRM case management and SLA compliance.</p></div>
+          <div class="exp-item"><h3>Content Creator &amp; Moderator</h3><p class="exp-meta">Jan 2024 – Dec 2024 · 2N Agency · Full-time · Hybrid, Cairo</p><p>Created, edited and scheduled content for Facebook and Instagram, moderated community interactions and supported campaign strategy with platform analytics.</p></div>
+          <div class="exp-item"><h3>Operations Team Member &amp; Program Coordinator</h3><p class="exp-meta">May 2023 – May 2024 · Science Land · Cairo</p><p>Logistics, spreadsheet data management and operational support for educational initiatives, including the Egypt International Science and Technology Fair and applied entrepreneurship programs.</p></div>
+          <div class="exp-item"><h3>Sales, Marketing &amp; Data Coordinator</h3><p class="exp-meta">May 2022 – Feb 2026 · OBM Education · Seasonal · Cairo</p><p>Campaign coordination and direct outreach that secured 3,700+ individual subscriptions, plus data and support operations for the Universities section of the Taleb app.</p></div>
+          <div class="exp-item"><h3>Event Organizer &amp; Marketing Specialist</h3><p class="exp-meta">Jun 2022 – Present · Freelance &amp; National Projects · Hybrid, Cairo</p><p>Independent project manager and marketing specialist on national events and campaigns with stakeholders including the Ministry of Youth, ALX and OBM: full-cycle logistics, venue coordination, registration systems, speaker and sponsor management, and post-event analysis.</p></div>
+        </div>
+      </details>
 
     </div>
   </section>
@@ -891,8 +935,8 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
   <section id="certificates" class="section section-alt">
     <div class="wrap">
       <p class="label">Certificates</p>
-      <h2>Every certificate, with the document itself</h2>
-      <p class="section-intro">Tap any certificate to open it. Where the only copy I have is a low-resolution scan, the card says so and I send the original on request.</p>
+      <h2>Certificates, with the document itself</h2>
+      <p class="section-intro">The eight that matter most, each opening to the document itself. Everything else is one click below. Where the only copy I have is a low-resolution scan, the card says so and I send the original on request.</p>
       <div class="cert-grid">
         <p class="cert-group">Programs and certifications</p>
         <a href="#lb-alx-founder-academy" class="cert lb-open"><img src="assets/thumbs/alx-founder-academy.jpg" width="340" height="191" alt="ALX Ventures Founder Academy certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>ALX Ventures Founder Academy</strong><span>6-week Deep Dive · Nov 2024 · ID PEzR6ypnL9</span></span></a>
@@ -909,33 +953,38 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 
         <a href="#lb-party-marketing" class="cert lb-open"><img src="assets/thumbs/party-marketing.jpg" width="340" height="255" alt="Digital Marketing Essentials certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Digital Marketing Essentials</strong><span>Nation's Future Party · Jan 2024 · low-resolution copy</span></span></a>
 
-        <a href="#lb-science-land-pox" class="cert lb-open"><img src="assets/thumbs/science-land-pox.jpg" width="340" height="233" alt="Applied Entrepreneurship &amp; Design Thinking certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Applied Entrepreneurship &amp; Design Thinking</strong><span>Science Land · Apr 2023 · low-resolution copy</span></span></a>
-
-        <a href="#lb-egbank" class="cert lb-open"><img src="assets/thumbs/egbank.jpg" width="340" height="235" alt="Financial Literacy &amp; Entrepreneurship certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Financial Literacy &amp; Entrepreneurship</strong><span>EGBANK · May 2022 · low-resolution copy</span></span></a>
-
         <a href="#lb-innovegypt" class="cert lb-open"><img src="assets/thumbs/innovegypt.jpg" width="340" height="240" alt="Innovation &amp; Entrepreneurship certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Innovation &amp; Entrepreneurship</strong><span>ITIDA · Jul 2023 · ID C0385S23T1694</span></span></a>
+      </div>
 
+      <details class="cert-more">
+        <summary>Show all certificates (12 more)</summary>
+        <div class="cert-grid">
+          <p class="cert-group">Short courses, workshops and participation</p>
+          <a href="#lb-voltra-beyond" class="cert lb-open"><img src="assets/thumbs/voltra-beyond.jpg" width="340" height="239" alt="Voltra x Beyond Healthcare Hackathon certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Voltra x Beyond Healthcare Hackathon</strong><span>Certificate of Appreciation · Oct 2026</span></span></a>
 
-        <p class="cert-group">Short courses, workshops and participation</p>
-        <a href="#lb-voltra-beyond" class="cert lb-open"><img src="assets/thumbs/voltra-beyond.jpg" width="340" height="239" alt="Voltra x Beyond Healthcare Hackathon certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Voltra x Beyond Healthcare Hackathon</strong><span>Certificate of Appreciation · Oct 2026</span></span></a>
+          <a href="#lb-next-scholar-summit" class="cert lb-open"><img src="assets/thumbs/next-scholar-summit.jpg" width="340" height="240" alt="Next Scholar Summit certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Next Scholar Summit</strong><span>Volunteer · ScholarX x EU JEEL CONNECT · Jul 2026</span></span></a>
 
-        <a href="#lb-next-scholar-summit" class="cert lb-open"><img src="assets/thumbs/next-scholar-summit.jpg" width="340" height="240" alt="Next Scholar Summit certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Next Scholar Summit</strong><span>Volunteer · ScholarX x EU JEEL CONNECT · Jul 2026</span></span></a>
+          <a href="#lb-global-actors" class="cert lb-open"><img src="assets/thumbs/global-actors.jpg" width="340" height="240" alt="Digital Leverage Masterclass certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Digital Leverage Masterclass</strong><span>Global Actors Network · Aug 2025</span></span></a>
 
-        <a href="#lb-global-actors" class="cert lb-open"><img src="assets/thumbs/global-actors.jpg" width="340" height="240" alt="Digital Leverage Masterclass certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Digital Leverage Masterclass</strong><span>Global Actors Network · Aug 2025</span></span></a>
+          <a href="#lb-design-mastery" class="cert lb-open"><img src="assets/thumbs/design-mastery.jpg" width="340" height="235" alt="Design Mastery Summit certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Design Mastery Summit</strong><span>Interior Zone Academy · Jan 2025</span></span></a>
 
-        <a href="#lb-design-mastery" class="cert lb-open"><img src="assets/thumbs/design-mastery.jpg" width="340" height="235" alt="Design Mastery Summit certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Design Mastery Summit</strong><span>Interior Zone Academy · Jan 2025</span></span></a>
+          <a href="#lb-cairo-job-fair" class="cert lb-open"><img src="assets/thumbs/cairo-job-fair.jpg" width="340" height="204" alt="Cairo Job Fair 2024 certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Cairo Job Fair 2024</strong><span>Certificate of Appreciation · ALX · 2024</span></span></a>
 
-        <a href="#lb-cairo-job-fair" class="cert lb-open"><img src="assets/thumbs/cairo-job-fair.jpg" width="340" height="204" alt="Cairo Job Fair 2024 certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Cairo Job Fair 2024</strong><span>Certificate of Appreciation · ALX · 2024</span></span></a>
+          <a href="#lb-explorex" class="cert lb-open"><img src="assets/thumbs/explorex.jpg" width="340" height="240" alt="ExploreX 2024 — Organizer certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>ExploreX 2024 — Organizer</strong><span>OBM Education · 4th Edition</span></span></a>
 
-        <a href="#lb-explorex" class="cert lb-open"><img src="assets/thumbs/explorex.jpg" width="340" height="240" alt="ExploreX 2024 — Organizer certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>ExploreX 2024 — Organizer</strong><span>OBM Education · 4th Edition</span></span></a>
+          <a href="#lb-gew-2023" class="cert lb-open"><img src="assets/thumbs/gew-2023.jpg" width="340" height="191" alt="Global Entrepreneurship Week 2023 certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Global Entrepreneurship Week 2023</strong><span>Certificate of Participation · Nov 2023</span></span></a>
 
-        <a href="#lb-gew-2023" class="cert lb-open"><img src="assets/thumbs/gew-2023.jpg" width="340" height="191" alt="Global Entrepreneurship Week 2023 certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Global Entrepreneurship Week 2023</strong><span>Certificate of Participation · Nov 2023</span></span></a>
+          <a href="#lb-first-aid-cpr" class="cert lb-open"><img src="assets/thumbs/first-aid-cpr.jpg" width="340" height="476" alt="First Aid, CPR &amp; AED certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>First Aid, CPR &amp; AED</strong><span>18-hour certified course</span></span></a>
 
-        <a href="#lb-first-aid-cpr" class="cert lb-open"><img src="assets/thumbs/first-aid-cpr.jpg" width="340" height="476" alt="First Aid, CPR &amp; AED certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>First Aid, CPR &amp; AED</strong><span>18-hour certified course</span></span></a>
+          <a href="#lb-ministry-first-aid" class="cert lb-open"><img src="assets/thumbs/ministry-first-aid.jpg" width="340" height="255" alt="First Aid Programme certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>First Aid Programme</strong><span>FEKR Foundation for Training · 25 hours</span></span></a>
 
-        <a href="#lb-ministry-first-aid" class="cert lb-open"><img src="assets/thumbs/ministry-first-aid.jpg" width="340" height="255" alt="First Aid Programme certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>First Aid Programme</strong><span>FEKR Foundation for Training · 25 hours</span></span></a>
+          <a href="#lb-udemy-brand-growth" class="cert lb-open"><img src="assets/thumbs/udemy-brand-growth.jpg" width="340" height="252" alt="From Unknown to Popular certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>From Unknown to Popular</strong><span>Udemy · Dec 2024 · 1.5 hours</span></span></a>
+          <p class="cert-group">More programs and certifications</p>
+          <a href="#lb-science-land-pox" class="cert lb-open"><img src="assets/thumbs/science-land-pox.jpg" width="340" height="233" alt="Applied Entrepreneurship &amp; Design Thinking certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Applied Entrepreneurship &amp; Design Thinking</strong><span>Science Land · Apr 2023 · low-resolution copy</span></span></a>
 
-        <a href="#lb-udemy-brand-growth" class="cert lb-open"><img src="assets/thumbs/udemy-brand-growth.jpg" width="340" height="252" alt="From Unknown to Popular certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>From Unknown to Popular</strong><span>Udemy · Dec 2024 · 1.5 hours</span></span></a>
+          <a href="#lb-egbank" class="cert lb-open"><img src="assets/thumbs/egbank.jpg" width="340" height="235" alt="Financial Literacy &amp; Entrepreneurship certificate" loading="lazy" decoding="async"><span class="cert-body"><strong>Financial Literacy &amp; Entrepreneurship</strong><span>EGBANK · May 2022 · low-resolution copy</span></span></a>
+        </div>
+      </details>
 
       </div>
     </div>
