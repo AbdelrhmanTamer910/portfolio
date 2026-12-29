@@ -4,14 +4,14 @@
   <div class="wrap head-inner">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AD</span><span class="brand-text">{{meta.name}}</span></a>
     <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#case-studies">Case studies</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
+      <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact" class="nav-cta">Contact</a>
     </nav>
     <div class="nav-m">
       <input type="checkbox" id="nav-m-toggle" class="nav-m-input" aria-label="Open menu">
       <label class="nav-m-btn nav-m-open" for="nav-m-toggle">Menu</label>
       <label class="nav-m-btn nav-m-shut" for="nav-m-toggle">Close</label>
       <nav class="nav-m-panel" aria-label="Sections (mobile)">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#case-studies">Case studies</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
         <label class="nav-m-close" for="nav-m-toggle">Close menu</label>
       </nav>
     </div>
@@ -95,6 +95,46 @@
     </div>
   </section>
 
+  <section id="work" class="section section-alt">
+    <div class="wrap">
+      <p class="label">Selected work</p>
+      <h2>{{work.heading}}</h2>
+
+      <details class="cardx" open><summary><span class="t">{{work.items[0].title}}</span><span class="s">{{work.items[0].tag}}</span><span class="m">{{work.items[0].metric}}</span></summary><div class="cardx-body"><p>{{work.items[0].text}}</p><p class="cardx-link"><a class="btn btn-light" href="/cx-diagnostic-case-study/">Read the case study</a></p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{work.items[1].title}}</span><span class="s">{{work.items[1].tag}}</span><span class="m">{{work.items[1].metric}}</span></summary><div class="cardx-body"><p>{{work.items[1].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{work.items[2].title}}</span><span class="s">{{work.items[2].tag}}</span><span class="m">{{work.items[2].metric}}</span></summary><div class="cardx-body"><p>{{work.items[2].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{work.items[3].title}}</span><span class="s">{{work.items[3].tag}}</span><span class="m">{{work.items[3].metric}}</span></summary><div class="cardx-body"><p>{{work.items[3].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{work.items[4].title}}</span><span class="s">{{work.items[4].tag}}</span><span class="m">{{work.items[4].metric}}</span></summary><div class="cardx-body"><p>{{work.items[4].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{work.items[5].title}}</span><span class="s">{{work.items[5].tag}}</span><span class="m">{{work.items[5].metric}}</span></summary><div class="cardx-body"><p>{{work.items[5].text}}</p></div></details>
+
+      <details class="cardx"><summary><span class="t">{{work.items[6].title}}</span><span class="s">{{work.items[6].tag}}</span><span class="m">{{work.items[6].metric}}</span></summary><div class="cardx-body"><p>{{work.items[6].text}}</p></div></details>
+
+    </div>
+  </section>
+
+  <section class="section" id="case-studies">
+    <div class="wrap">
+      <h2>{{caseStudies.heading}}</h2>
+      <p class="section-intro">{{caseStudies.intro}}</p>
+      <div class="case-list">
+        {{#each caseStudies.items}}
+        <article class="case-card">
+          <p class="case-tag">{{tag}}</p>
+          <h3>{{title}}</h3>
+          <p>{{summary}}</p>
+          <p class="case-method-line">{{method}}</p>
+          <p class="case-metric">{{metric}}</p>
+          <p class="case-cta-row"><a class="btn btn-primary" href="{{href}}">{{cta}}</a></p>
+        </article>
+        {{/each}}
+      </div>
+    </div>
+  </section>
 
   <section id="services" class="section section-alt">
     <div class="wrap">
@@ -208,31 +248,7 @@
     </div>
   </section>
 
-
-  <section id="work" class="section">
-    <div class="wrap">
-      <p class="label">Selected work</p>
-      <h2>{{work.heading}}</h2>
-
-      <details class="cardx" open><summary><span class="t">{{work.items[0].title}}</span><span class="s">{{work.items[0].tag}}</span><span class="m">{{work.items[0].metric}}</span></summary><div class="cardx-body"><p>{{work.items[0].text}}</p><p class="cardx-link"><a class="btn btn-light" href="/cx-diagnostic-case-study/">Read the case study</a></p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{work.items[1].title}}</span><span class="s">{{work.items[1].tag}}</span><span class="m">{{work.items[1].metric}}</span></summary><div class="cardx-body"><p>{{work.items[1].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{work.items[2].title}}</span><span class="s">{{work.items[2].tag}}</span><span class="m">{{work.items[2].metric}}</span></summary><div class="cardx-body"><p>{{work.items[2].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{work.items[3].title}}</span><span class="s">{{work.items[3].tag}}</span><span class="m">{{work.items[3].metric}}</span></summary><div class="cardx-body"><p>{{work.items[3].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{work.items[4].title}}</span><span class="s">{{work.items[4].tag}}</span><span class="m">{{work.items[4].metric}}</span></summary><div class="cardx-body"><p>{{work.items[4].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{work.items[5].title}}</span><span class="s">{{work.items[5].tag}}</span><span class="m">{{work.items[5].metric}}</span></summary><div class="cardx-body"><p>{{work.items[5].text}}</p></div></details>
-
-      <details class="cardx"><summary><span class="t">{{work.items[6].title}}</span><span class="s">{{work.items[6].tag}}</span><span class="m">{{work.items[6].metric}}</span></summary><div class="cardx-body"><p>{{work.items[6].text}}</p></div></details>
-
-    </div>
-  </section>
-
-
-  <section id="experience" class="section section-alt">
+  <section id="experience" class="section">
     <div class="wrap">
       <p class="label">Experience</p>
       <h2>{{experience.heading}}</h2>
@@ -241,28 +257,8 @@
 
     </div>
   </section>
-  <section class="section" id="case-studies">
-    <div class="wrap">
-      <h2>{{caseStudies.heading}}</h2>
-      <p class="section-intro">{{caseStudies.intro}}</p>
-      <div class="case-list">
-        {{#each caseStudies.items}}
-        <article class="case-card">
-          <p class="case-tag">{{tag}}</p>
-          <h3>{{title}}</h3>
-          <p>{{summary}}</p>
-          <p class="case-method-line">{{method}}</p>
-          <p class="case-metric">{{metric}}</p>
-          <p class="case-cta-row"><a class="btn btn-primary" href="{{href}}">{{cta}}</a></p>
-        </article>
-        {{/each}}
-      </div>
-    </div>
-  </section>
 
-
-
-  <section id="certificates" class="section">
+  <section id="certificates" class="section section-alt">
     <div class="wrap">
       <p class="label">Certificates</p>
       <h2>{{certificates.heading}}</h2>
@@ -316,7 +312,7 @@
   </section>
 
 
-  <section id="awards" class="section section-alt">
+  <section id="awards" class="section">
     <div class="wrap">
       <p class="label">Awards</p>
       <h2>{{awards.heading}}</h2>
@@ -341,7 +337,7 @@
   </section>
 
 
-  <section id="education" class="section">
+  <section id="education" class="section section-alt">
     <div class="wrap">
       <p class="label">Education and skills</p>
 
@@ -380,7 +376,7 @@
   </section>
 
 
-  <section id="contact" class="section section-alt">
+  <section id="contact" class="section">
     <div class="wrap contact-wrap">
       <p class="label">Contact</p>
       <h2>{{contact.heading}}</h2>

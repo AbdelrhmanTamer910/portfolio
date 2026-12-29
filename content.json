@@ -42,8 +42,8 @@
       "label": "Subscriptions delivered by the 15-person team I led over one six-month cycle"
     },
     {
-      "value": "3,700+",
-      "label": "Individual subscriptions secured through campaigns and direct outreach"
+      "value": "500+",
+      "label": "SKUs a day across catalog, pricing, inventory and Noon sync"
     },
     {
       "value": "Under 15 min",
@@ -212,13 +212,6 @@
     "heading": "What I have actually shipped",
     "items": [
       {
-        "tag": "Erabi Group · CX & PR · Nov 2025 – Jul 2026",
-        "title": "Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each",
-        "text": "Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call center customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.",
-        "metric": "11 documented gaps · fix plan per gap",
-        "feature": true
-      },
-      {
         "tag": "Shopify · Egypt, UAE, Saudi Arabia",
         "title": "Two GCC and Egypt Shopify stores",
         "text": "Ran daily store operations for two brands at 2N Agency: catalog management, listings, pricing, inventory and product page fixes at a floor of 500 SKUs a day, with the Noon sheet kept in sync with the store. Monitored for bot attacks and fraudulent orders and prepared the carrier and pricing comparison reports management used to make decisions.",
@@ -229,6 +222,13 @@
         "title": "GCC carrier benchmark and rate negotiation",
         "text": "Benchmarked 13 last-mile and fulfillment carriers, shortlisted 5, and negotiated the UAE same-day domestic rate from AED 30 to AED 15 per shipment with the contract ready to sign. Ran supplier and distributor sourcing in both markets and evaluated Salla Pro against the current setup.",
         "metric": "13 carriers · 5 shortlisted · AED 30 → AED 15 negotiated"
+      },
+      {
+        "tag": "Erabi Group · CX & PR · Nov 2025 – Jul 2026",
+        "title": "Strategic CX Diagnostic Report: eleven documented operational gaps and the fix plan proposed for each",
+        "text": "Turned hundreds of raw customer complaints into a structured diagnosis: eleven documented operational gaps, from delivery delays and cold food to price against perceived value and a call center customers could not reach, each paired with the fix proposed to executive management as a roadmap for product consistency and brand image. Alongside it: crisis management that de-escalated high-priority complaints and kept VIP clients, influencer and PR coordination, and converting digital enquiries into delivery sales.",
+        "metric": "11 documented gaps · fix plan per gap",
+        "feature": true
       },
       {
         "tag": "Customer experience · Multi-branch F&B",
@@ -286,7 +286,7 @@
       {
         "role": "CX Strategist & PR Specialist → Social Media Moderator & CX Specialist",
         "when": "Nov 2025 – Jul 2026",
-        "org": "Erabi Group · Multi-Branch F&B · Full-time · Remote",
+        "org": "Erabi Group · Multi-Branch F&B · Remote",
         "text": "Two roles at the same multi-branch F&B group. As CX Strategist and PR Specialist: customer experience strategy and public relations, reputation, crisis de-escalation and operational feedback loops. As Social Media Moderator and Customer Experience Specialist from Jan 2026: front-line digital customer experience and moderation, building the moderator playbook, holding sub-15-minute response times and feeding customer insights back to management."
       },
       {
