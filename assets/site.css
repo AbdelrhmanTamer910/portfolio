@@ -592,3 +592,24 @@ label[for=svc-7]{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 /* contact callout for Made-in-Egypt brands */
 .contact-callout{max-width:640px;margin:0 0 26px;padding:16px 18px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:#fff;color:var(--ink);font-weight:600}
 @media (max-width:520px){.contact-callout{padding:14px 15px}}
+
+/* ---- about pillars: open by default, not accordions ---- */
+.pillars{margin:18px 0 4px}
+.pillar{border-left:3px solid rgba(194,65,12,.4);padding:2px 0 2px 14px;margin:0 0 16px}
+.pillar:last-child{margin-bottom:0}
+.pillar-t{font-size:1.06rem;line-height:1.35;margin:0 0 5px;color:#14181c}
+.pillar p{margin:0;font-size:.98rem;color:#3a424a}
+
+/* ---- certificates: eight shown, the rest behind the toggle ---- */
+details.cert-more{margin-top:20px}
+details.cert-more>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:1px solid rgba(20,24,28,.28);border-radius:999px;background:#fff;font-weight:650;font-size:1rem;color:#14181c;transition:border-color .2s ease,color .2s ease,box-shadow .2s ease}
+details.cert-more>summary::-webkit-details-marker{display:none}
+details.cert-more>summary:hover{border-color:#c2410c;color:#c2410c;box-shadow:0 10px 22px rgba(0,0,0,.08)}
+details.cert-more[open]>summary{margin-bottom:18px}
+
+/* ---- earlier roles inside the collapsed experience block ---- */
+.exp-item{padding:0 0 14px;margin:0 0 14px;border-bottom:1px solid rgba(20,24,28,.08)}
+.exp-item:last-child{padding-bottom:0;margin-bottom:0;border-bottom:0}
+.exp-item h3{font-size:1rem;line-height:1.35;margin:0 0 3px;color:#14181c}
+.exp-item .exp-meta{font-size:.85rem;color:#4b5563;margin:0 0 6px}
+.exp-item p:last-child{margin:0;font-size:.95rem;color:#3a424a}
