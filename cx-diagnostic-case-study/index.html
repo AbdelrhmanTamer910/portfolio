@@ -759,6 +759,13 @@ details.cert-more[open]>summary{margin-bottom:18px}
 .foot-note{max-width:62ch;font-size:.8rem;margin:8px 0 0;opacity:.9}
 
 .case-sec code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: rgba(16,21,26,.06); padding: .05em .32em; border-radius: 3px; }
+
+/* numbers table on narrow phones: keep "80 to 180" on one line */
+@media (max-width:560px){
+  .case-nums th,.case-nums td{padding-right:10px}
+  .case-nums .num{font-size:1.02rem}
+  .case-nums thead th{font-size:.72rem}
+}
 </style>
 <style>
 .case-nums{width:100%;border-collapse:collapse;margin:24px 0 0;max-width:660px;font-size:.98rem}
