@@ -66,7 +66,12 @@
 
 /* numbers table on narrow phones: keep "80 to 180" on one line */
 @media (max-width:560px){
-  .case-nums th,.case-nums td{padding-right:10px}
-  .case-nums .num{font-size:1.02rem}
+  .case-nums{table-layout:fixed}
+  .case-nums th:first-child,.case-nums td:first-child{width:32%}
+  .case-nums th:nth-child(2),.case-nums td:nth-child(2){width:30%}
+  .case-nums th:nth-child(3),.case-nums td:nth-child(3){width:38%}
+  .case-nums th,.case-nums td{padding-right:8px}
+  .case-nums .num{font-size:.98rem}
+  .case-nums .sub{font-size:.8rem}
   .case-nums thead th{font-size:.72rem}
 }
